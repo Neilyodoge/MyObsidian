@@ -6,12 +6,12 @@ tags:
   - 渲染/项目设置
 cssclasses:
   - action-note
-updated: 2026-10-30
+updated: 2026-11-16
 ---
 
 适用 **Unity 2022.3**，URP 相关入口以对应包版本为准。先看可操作的关键设置，再展开设置细节、合批条件和 Shader 变体管理。最终以目标设备上的 Frame Debugger / Profiler 结果为准。
 
-快速跳转：[[#一、关键设置与验证|关键设置]] · [[#二、设置位置与平台细节|设置位置与平台]] · [[#三、合批原理与常见断批|合批]] · [[#四、Shader 变体收集、预热与裁剪|变体管理]]
+快速跳转：[[#一、关键设置与验证|关键设置]] · [[#二、设置位置与平台细节|设置位置与平台]] · [[#2.5 DPI 与分辨率缩放|DPI与分辨率]] · [[#三、合批原理与常见断批|合批]] · [[#四、Shader 变体收集、预热与裁剪|变体管理]]
 
 ## 一、关键设置与验证
 
@@ -25,6 +25,7 @@ updated: 2026-10-30
 - **纹理质量**：在 `Quality` 中设置 Mipmap Limit、各向异性与 Texture Streaming；需要 Streaming 的纹理还要在导入设置中开启 Mip Streaming。[[#2.3 纹理层级与流送|查看纹理层级与流送]]
 - **LOD与帧率**：在 `Quality` 中设置 LOD Bias、Maximum LOD Level 和 VSync。Bias 越高越晚降级；VSync 会影响帧率上限与输入延迟。[[#2.2 质量设置细节|查看质量设置细节]]
 - **阴影与抗锯齿**：Built-in 看 `Quality`；URP 主要看当前质量档绑定的 URP Asset。URP 的 Render Scale、HDR、MSAA、灯光和阴影也在 Asset 中调整。[[#2.1 渲染管线与设置位置|查看URP设置位置]]
+- **移动端 DPI / 分辨率**：在 `Player > Resolution and Presentation > Resolution Scaling` 开启 **Fixed DPI**、设置 Target DPI，再用 `Quality` 的 Fixed DPI Factor 调整倍率。降低分辨率可省 GPU 像素开销，但需检查 UI 清晰度与坐标适配。[[#2.5 DPI 与分辨率缩放|查看细节与Render Scale区别]]
 - **Shader包含与预热**：`Graphics` 中的 Always Included Shaders 仅添加确实需要强制包含的 Shader；需要预热时使用 ShaderVariantCollection，并放入 Preloaded Shaders 或在加载流程中调用预热。[[#4.2 变体收集与预热|查看变体收集与预热]]
 - **着色器变体裁剪**：根据项目实际使用的功能配置 Graphics / URP Global Settings；发布包通常可剔除调试变体，需要 Player 中的 Rendering Debugger 时保留。动态加载和运行时切换的变体要单独检查。[[#4.3 变体裁剪|查看变体裁剪]]
 
@@ -87,6 +88,7 @@ Quality 档决定平台的质量配置与 Pipeline Asset；纹理、LOD、帧率
 > - **LOD**：LOD Bias、Maximum LOD Level；**注意**：Bias 越高越晚降级；Maximum LOD 还可能影响构建时的 LOD 裁剪
 > - **VSync**：与屏幕刷新率同步；**注意**：会影响帧率上限和输入延迟
 > - **Shadows / Anti Aliasing**：Built-in 的阴影和抗锯齿；**注意**：URP 下主要看该档绑定的 URP Asset
+> - **Resolution Scaling Fixed DPI Factor**：当前质量档的 DPI 倍率；**注意**：需在 Player 中开启 Fixed DPI，仅改 Factor 不会启用该模式，见[[#2.5 DPI 与分辨率缩放|DPI与分辨率缩放]]
 > - **Async Upload**：控制纹理、Mesh 上传时间片和缓冲区；**注意**：缓冲过小易卡顿，过大会增加内存
 >
 > [[#一、关键设置与验证|返回关键设置]]
@@ -121,9 +123,26 @@ Player 的图形 API、Color Space、线程与数据编码按目标平台配置�
 > - **GPU Skinning**：将蒙皮计算交给 GPU；**注意**：仅在对应平台支持时出现，需比较 CPU、GPU 和内存
 > - **Lightmap / HDR Cubemap Encoding**：控制烘焙数据编码质量；**注意**：按平台生效，修改后重新构建验证
 > - **Mipmap Stripping / Virtual Texturing**：剔除不用的 Mip，或启用虚拟纹理；**注意**：仅部分平台显示；错误配置可能造成远近景模糊或纹理缺级
-> - **Resolution and Presentation**：分辨率、方向、全屏和显示缓冲；**注意**：移动端与桌面端字段不同
+> - **Resolution and Presentation**：分辨率、方向、全屏和显示缓冲；**注意**：移动端与桌面端字段不同；Fixed DPI 见[[#2.5 DPI 与分辨率缩放|设置与UI影响]]
 >
 > [[#一、关键设置与验证|返回关键设置]]
+
+### 2.5 DPI 与分辨率缩放
+
+**Fixed DPI 降低应用整体渲染分辨率，用清晰度换 GPU 像素开销。** 若想保留屏幕 UI 清晰度，优先评估 **URP Render Scale**；它通常让场景降分辨率、Overlay UI 保持最终输出分辨率。
+
+> [!note]- 展开：开启方式、计算示例与 UI 注意事项
+> - **开启位置**：Android / iOS 的 `Player > Resolution and Presentation > Resolution Scaling`，选择 `Fixed DPI` 后设置 **Target DPI**。
+> - **质量档倍率**：`Quality > Resolution Scaling Fixed DPI Factor`；运行时可用 `QualitySettings.resolutionScalingFixedDPIFactor` 调整。**只改倍率不会开启 Fixed DPI。**
+> - **计算方式**：宽、高缩放比例 = `min(Target DPI × Factor ÷ 设备 DPI, 1)`。例如 2400×1080、480 DPI 的设备，Target DPI = 320、Factor = 1，渲染约为 1600×720，像素数量约为原来的 44%；FPS 收益取决于实际瓶颈。
+> - **UI 大小与清晰度**：`Scale With Screen Size` 在宽高同比缩小、宽高比不变时通常保持布局与屏幕占比，但文字、细线可能变模糊；`Constant Pixel Size` 的 UI 占比可能变大。
+> - **程序侧重点**：检查拖拽、摇杆、头顶血条、安全区和原生 SDK 的坐标转换，避免把屏幕像素直接赋给 UI 局部坐标或写死缩放倍率；可用 `RectTransformUtility.ScreenPointToLocalPointInRectangle` 转换。标准 UGUI 点击通常无需再手动乘 DPI 比例。
+> - **不要混用 DPI**：Target DPI 不会改变设备的物理 DPI；Canvas Scaler 的 `Constant Physical Size` 使用设备报告的 `Screen.dpi`，Android 的值可能是逻辑密度档位，需真机核对。
+> - **与 Render Scale 的区别**：URP Render Scale 不要求开启 Fixed DPI；常规 `Screen Space Overlay` UI 保留最终输出分辨率，画进相机或 RenderTexture 的 UI 要单独检查。两者同时使用会叠加缩放。
+>
+> 官方资料：[Android 设置与公式](https://docs.unity3d.com/2022.3/Documentation/Manual/class-PlayerSettingsAndroid.html) · [iOS 设置](https://docs.unity3d.com/2022.3/Documentation/Manual/class-PlayerSettingsiOS.html) · [Canvas Scaler](https://docs.unity3d.com/2022.3/Documentation/Manual/script-CanvasScaler.html) · [URP Render Scale](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@14.0/manual/universalrp-asset.html)。
+>
+> [[#1.1 项目设置速查|返回项目设置速查]]
 
 ---
 
