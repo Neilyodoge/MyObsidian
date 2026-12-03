@@ -9,3 +9,7 @@
 .DS_Store
 Thumbs.db
 Desktop.ini
+# Large binary captures and packages
+*.rdc
+*.apk
+截帧分析/rdc/*.zip
