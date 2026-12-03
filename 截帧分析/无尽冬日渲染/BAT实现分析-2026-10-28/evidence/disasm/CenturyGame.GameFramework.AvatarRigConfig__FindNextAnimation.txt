@@ -1,0 +1,77 @@
+CenturyGame.GameFramework.AvatarRigConfig$$FindNextAnimation
+bool CenturyGame_GameFramework_AvatarRigConfig__FindNextAnimation (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* animName, System_String_o** nextAnimName, const MethodInfo* method);
+0x1ff95a4 .. 0x1ff96cc
+01ff95a4: stp      x30, x23, [sp, #-0x30]!
+01ff95a8: stp      x22, x21, [sp, #0x10]
+01ff95ac: stp      x20, x19, [sp, #0x20]
+01ff95b0: adrp     x22, #0x34ed000
+01ff95b4: ldrb     w8, [x22, #0x822]
+01ff95b8: mov      x19, x2
+01ff95bc: mov      x20, x1
+01ff95c0: mov      x21, x0
+01ff95c4: tbnz     w8, #0, #0x1ff95dc
+01ff95c8: adrp     x0, #0x32bf000
+01ff95cc: ldr      x0, [x0, #0x1b8]
+01ff95d0: bl       #0x1373024
+01ff95d4: mov      w8, #1
+01ff95d8: strb     w8, [x22, #0x822]
+01ff95dc: mov      w0, #0x56b6
+01ff95e0: mov      x1, xzr
+01ff95e4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff95e8: tbz      w0, #0, #0x1ff961c
+01ff95ec: mov      w0, #0x56b6
+01ff95f0: mov      x1, xzr
+01ff95f4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff95f8: cbz      x0, #0x1ff96c4
+01ff95fc: mov      x1, x21
+01ff9600: mov      x2, x20
+01ff9604: mov      x3, x19
+01ff9608: ldp      x20, x19, [sp, #0x20]
+01ff960c: ldp      x22, x21, [sp, #0x10]
+01ff9610: mov      x4, xzr
+01ff9614: ldp      x30, x23, [sp], #0x30
+01ff9618: b        #0x211be70 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_109
+01ff961c: ldr      x8, [x21, #0x38]
+01ff9620: cbz      x8, #0x1ff9678
+01ff9624: ldr      x9, [x8, #0x18]
+01ff9628: cbz      x9, #0x1ff9678
+01ff962c: cmp      w9, #1
+01ff9630: b.lt     #0x1ff9678
+01ff9634: mov      w22, wzr
+01ff9638: cmp      w22, w9
+01ff963c: b.hs     #0x1ff96c8
+01ff9640: add      x8, x8, w22, sxtw #3
+01ff9644: ldr      x23, [x8, #0x20]
+01ff9648: cbz      x23, #0x1ff96c4
+01ff964c: ldr      x0, [x23, #0x10]
+01ff9650: mov      x1, x20
+01ff9654: mov      x2, xzr
+01ff9658: bl       #0x2ca7734 ; System.String$$Equals
+01ff965c: tbnz     w0, #0, #0x1ff96ac
+01ff9660: ldr      x8, [x21, #0x38]
+01ff9664: cbz      x8, #0x1ff96c4
+01ff9668: ldr      w9, [x8, #0x18]
+01ff966c: add      w22, w22, #1
+01ff9670: cmp      w22, w9
+01ff9674: b.lt     #0x1ff9638
+01ff9678: adrp     x8, #0x32bf000
+01ff967c: ldr      x8, [x8, #0x1b8]
+01ff9680: mov      x0, x19
+01ff9684: ldr      x8, [x8]
+01ff9688: ldr      x8, [x8, #0xb8]
+01ff968c: ldr      x1, [x8]
+01ff9690: str      x1, [x19]
+01ff9694: bl       #0x1372fd0
+01ff9698: mov      w0, wzr
+01ff969c: ldp      x20, x19, [sp, #0x20]
+01ff96a0: ldp      x22, x21, [sp, #0x10]
+01ff96a4: ldp      x30, x23, [sp], #0x30
+01ff96a8: ret      
+01ff96ac: ldr      x1, [x23, #0x18]
+01ff96b0: mov      x0, x19
+01ff96b4: str      x1, [x19]
+01ff96b8: bl       #0x1372fd0
+01ff96bc: mov      w0, #1
+01ff96c0: b        #0x1ff969c
+01ff96c4: bl       #0x13732c0
+01ff96c8: bl       #0x13732c8

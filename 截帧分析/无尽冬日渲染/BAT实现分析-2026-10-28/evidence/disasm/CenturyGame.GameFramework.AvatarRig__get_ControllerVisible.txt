@@ -1,0 +1,21 @@
+CenturyGame.GameFramework.AvatarRig$$get_ControllerVisible
+bool CenturyGame_GameFramework_AvatarRig__get_ControllerVisible (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff922c .. 0x1ff9274
+01ff922c: stp      x30, x19, [sp, #-0x10]!
+01ff9230: mov      x19, x0
+01ff9234: mov      w0, #0x56b3
+01ff9238: mov      x1, xzr
+01ff923c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9240: tbz      w0, #0, #0x1ff9264
+01ff9244: mov      w0, #0x56b3
+01ff9248: mov      x1, xzr
+01ff924c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9250: cbz      x0, #0x1ff9270
+01ff9254: mov      x1, x19
+01ff9258: mov      x2, xzr
+01ff925c: ldp      x30, x19, [sp], #0x10
+01ff9260: b        #0x2118624 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_46
+01ff9264: ldrb     w0, [x19, #0xd0]
+01ff9268: ldp      x30, x19, [sp], #0x10
+01ff926c: ret      
+01ff9270: bl       #0x13732c0

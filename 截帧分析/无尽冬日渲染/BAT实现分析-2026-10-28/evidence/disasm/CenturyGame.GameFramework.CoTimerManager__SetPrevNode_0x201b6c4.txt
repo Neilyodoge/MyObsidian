@@ -1,0 +1,64 @@
+CenturyGame.GameFramework.CoTimerManager$$SetPrevNode
+void CenturyGame_GameFramework_CoTimerManager__SetPrevNode (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, CenturyGame_GameFramework_ICoTimer_o* node, const MethodInfo* method);
+0x201b6c4 .. 0x201b7b8
+0201b6c4: str      x30, [sp, #-0x30]!
+0201b6c8: stp      x22, x21, [sp, #0x10]
+0201b6cc: stp      x20, x19, [sp, #0x20]
+0201b6d0: adrp     x22, #0x34ed000
+0201b6d4: ldrb     w8, [x22, #0x92f]
+0201b6d8: mov      x19, x2
+0201b6dc: mov      x20, x1
+0201b6e0: mov      x21, x0
+0201b6e4: tbnz     w8, #0, #0x201b6fc
+0201b6e8: adrp     x0, #0x3305000
+0201b6ec: ldr      x0, [x0, #0xae8]
+0201b6f0: bl       #0x1373024 ; 
+0201b6f4: mov      w8, #1
+0201b6f8: strb     w8, [x22, #0x92f]
+0201b6fc: mov      w0, #0x57e5
+0201b700: mov      x1, xzr
+0201b704: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201b708: tbz      w0, #0, #0x201b73c
+0201b70c: mov      w0, #0x57e5
+0201b710: mov      x1, xzr
+0201b714: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201b718: cbz      x0, #0x201b7b4
+0201b71c: mov      x1, x21
+0201b720: mov      x2, x20
+0201b724: mov      x3, x19
+0201b728: ldp      x20, x19, [sp, #0x20]
+0201b72c: ldp      x22, x21, [sp, #0x10]
+0201b730: mov      x4, xzr
+0201b734: ldr      x30, [sp], #0x30
+0201b738: b        #0x2119f90 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_77
+0201b73c: cbz      x20, #0x201b7b4
+0201b740: adrp     x10, #0x3305000
+0201b744: ldr      x8, [x20]
+0201b748: ldr      x10, [x10, #0xae8]
+0201b74c: ldrh     w9, [x8, #0x12e]
+0201b750: ldr      x1, [x10]
+0201b754: cbz      x9, #0x201b778
+0201b758: ldr      x10, [x8, #0xb0]
+0201b75c: add      x10, x10, #8
+0201b760: ldur     x11, [x10, #-8]
+0201b764: cmp      x11, x1
+0201b768: b.eq     #0x201b788
+0201b76c: subs     x9, x9, #1
+0201b770: add      x10, x10, #0x10
+0201b774: b.ne     #0x201b760
+0201b778: mov      w2, #3
+0201b77c: mov      x0, x20
+0201b780: bl       #0x13df77c ; 
+0201b784: b        #0x201b798 ; 
+0201b788: ldr      w9, [x10]
+0201b78c: add      w9, w9, #3
+0201b790: add      x8, x8, w9, sxtw #4
+0201b794: add      x0, x8, #0x138
+0201b798: ldp      x3, x2, [x0]
+0201b79c: mov      x0, x20
+0201b7a0: mov      x1, x19
+0201b7a4: ldp      x20, x19, [sp, #0x20]
+0201b7a8: ldp      x22, x21, [sp, #0x10]
+0201b7ac: ldr      x30, [sp], #0x30
+0201b7b0: br       x3
+0201b7b4: bl       #0x13732c0 ; 

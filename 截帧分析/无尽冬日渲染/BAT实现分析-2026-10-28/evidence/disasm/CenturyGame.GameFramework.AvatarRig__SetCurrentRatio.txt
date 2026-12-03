@@ -1,0 +1,35 @@
+CenturyGame.GameFramework.AvatarRig$$SetCurrentRatio
+void CenturyGame_GameFramework_AvatarRig__SetCurrentRatio (CenturyGame_GameFramework_AvatarRig_o* __this, float ratio, const MethodInfo* method);
+0x1ff9ea4 .. 0x1ff9f24
+01ff9ea4: str      d8, [sp, #-0x20]!
+01ff9ea8: stp      x30, x19, [sp, #0x10]
+01ff9eac: mov      x19, x0
+01ff9eb0: mov      w0, #0x56b7
+01ff9eb4: mov      x1, xzr
+01ff9eb8: mov      v8.16b, v0.16b
+01ff9ebc: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9ec0: tbz      w0, #0, #0x1ff9eec
+01ff9ec4: mov      w0, #0x56b7
+01ff9ec8: mov      x1, xzr
+01ff9ecc: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9ed0: cbz      x0, #0x1ff9f20
+01ff9ed4: mov      x1, x19
+01ff9ed8: ldp      x30, x19, [sp, #0x10]
+01ff9edc: mov      v0.16b, v8.16b
+01ff9ee0: mov      x2, xzr
+01ff9ee4: ldr      d8, [sp], #0x20
+01ff9ee8: b        #0x211634c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_5
+01ff9eec: ldr      x8, [x19, #0x70]
+01ff9ef0: cbz      x8, #0x1ff9f14
+01ff9ef4: strb     wzr, [x19, #0x94]
+01ff9ef8: ldr      s0, [x8, #0x18]
+01ff9efc: mov      x0, x19
+01ff9f00: fmul     s0, s0, s8
+01ff9f04: str      s0, [x19, #0x8c]
+01ff9f08: ldp      x30, x19, [sp, #0x10]
+01ff9f0c: ldr      d8, [sp], #0x20
+01ff9f10: b        #0x1ff96cc ; CenturyGame.GameFramework.AvatarRig$$UpdateAnimation
+01ff9f14: ldp      x30, x19, [sp, #0x10]
+01ff9f18: ldr      d8, [sp], #0x20
+01ff9f1c: ret      
+01ff9f20: bl       #0x13732c0

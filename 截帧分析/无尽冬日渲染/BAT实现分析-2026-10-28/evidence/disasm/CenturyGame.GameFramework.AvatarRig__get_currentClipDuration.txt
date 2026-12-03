@@ -1,0 +1,25 @@
+CenturyGame.GameFramework.AvatarRig$$get_currentClipDuration
+float CenturyGame_GameFramework_AvatarRig__get_currentClipDuration (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff861c .. 0x1ff8674
+01ff861c: stp      x30, x19, [sp, #-0x10]!
+01ff8620: mov      x19, x0
+01ff8624: mov      w0, #0x23c
+01ff8628: mov      x1, xzr
+01ff862c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff8630: tbz      w0, #0, #0x1ff8654
+01ff8634: mov      w0, #0x23c
+01ff8638: mov      x1, xzr
+01ff863c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff8640: cbz      x0, #0x1ff8670
+01ff8644: mov      x1, x19
+01ff8648: mov      x2, xzr
+01ff864c: ldp      x30, x19, [sp], #0x10
+01ff8650: b        #0x2116b54 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_14
+01ff8654: ldr      x8, [x19, #0x70]
+01ff8658: cbz      x8, #0x1ff8664
+01ff865c: ldr      s0, [x8, #0x18]
+01ff8660: b        #0x1ff8668
+01ff8664: fmov     s0, wzr
+01ff8668: ldp      x30, x19, [sp], #0x10
+01ff866c: ret      
+01ff8670: bl       #0x13732c0

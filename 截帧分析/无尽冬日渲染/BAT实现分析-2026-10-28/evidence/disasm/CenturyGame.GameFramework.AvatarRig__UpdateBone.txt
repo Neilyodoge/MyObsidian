@@ -1,0 +1,67 @@
+CenturyGame.GameFramework.AvatarRig$$UpdateBone
+void CenturyGame_GameFramework_AvatarRig__UpdateBone (CenturyGame_GameFramework_AvatarRig_o* __this, float offset, const MethodInfo* method);
+0x1ffa1dc .. 0x1ffa2dc
+01ffa1dc: str      d8, [sp, #-0x20]!
+01ffa1e0: stp      x30, x19, [sp, #0x10]
+01ffa1e4: mov      x19, x0
+01ffa1e8: mov      w0, #0x6a9
+01ffa1ec: mov      x1, xzr
+01ffa1f0: mov      v8.16b, v0.16b
+01ffa1f4: str      xzr, [sp, #8]
+01ffa1f8: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa1fc: tbz      w0, #0, #0x1ffa224
+01ffa200: mov      w0, #0x6a9
+01ffa204: mov      x1, xzr
+01ffa208: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa20c: cbz      x0, #0x1ffa2d8
+01ffa210: mov      x1, x19
+01ffa214: mov      v0.16b, v8.16b
+01ffa218: mov      x2, xzr
+01ffa21c: bl       #0x211634c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_5
+01ffa220: b        #0x1ffa2c8
+01ffa224: ldr      x8, [x19, #0x40]
+01ffa228: cbz      x8, #0x1ffa2d8
+01ffa22c: ldr      x8, [x8, #0x18]
+01ffa230: cbz      x8, #0x1ffa2c8
+01ffa234: add      x1, sp, #0xc
+01ffa238: add      x2, sp, #8
+01ffa23c: mov      x0, x19
+01ffa240: mov      v0.16b, v8.16b
+01ffa244: bl       #0x1ff9a60 ; CenturyGame.GameFramework.AvatarRig$$ComputeBoneXY
+01ffa248: ldrb     w8, [x19, #0xd1]
+01ffa24c: cbz      w8, #0x1ffa2bc
+01ffa250: ldr      x14, [x19, #0xb8]
+01ffa254: cbz      x14, #0x1ffa2d8
+01ffa258: ldr      w8, [x14, #0x18]
+01ffa25c: lsl      x9, x8, #0x20
+01ffa260: cmp      x9, #1
+01ffa264: b.lt     #0x1ffa2c8
+01ffa268: ldp      w12, w15, [sp, #8]
+01ffa26c: ldr      w13, [x19, #0x80]
+01ffa270: ldr      x10, [x19, #0xb0]
+01ffa274: mov      x9, xzr
+01ffa278: sxtw     x11, w8
+01ffa27c: madd     w12, w13, w12, w15
+01ffa280: add      x13, x10, #0x20
+01ffa284: add      x14, x14, #0x20
+01ffa288: cbz      x10, #0x1ffa2d8
+01ffa28c: ldr      w15, [x10, #0x18]
+01ffa290: cmp      x9, x15
+01ffa294: b.hs     #0x1ffa2d4
+01ffa298: cmp      x9, x8
+01ffa29c: b.hs     #0x1ffa2d4
+01ffa2a0: ldr      w15, [x13, x9, lsl #2]
+01ffa2a4: add      w15, w12, w15
+01ffa2a8: str      w15, [x14, x9, lsl #2]
+01ffa2ac: add      x9, x9, #1
+01ffa2b0: cmp      x9, x11
+01ffa2b4: b.lt     #0x1ffa288
+01ffa2b8: b        #0x1ffa2c8
+01ffa2bc: ldp      w2, w1, [sp, #8]
+01ffa2c0: mov      x0, x19
+01ffa2c4: bl       #0x1ff9d00 ; CenturyGame.GameFramework.AvatarRig$$UpdateBones
+01ffa2c8: ldp      x30, x19, [sp, #0x10]
+01ffa2cc: ldr      d8, [sp], #0x20
+01ffa2d0: ret      
+01ffa2d4: bl       #0x13732c8
+01ffa2d8: bl       #0x13732c0

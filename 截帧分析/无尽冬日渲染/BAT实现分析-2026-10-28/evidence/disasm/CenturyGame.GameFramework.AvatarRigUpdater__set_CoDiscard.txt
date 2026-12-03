@@ -1,0 +1,6 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$set_CoDiscard
+void CenturyGame_GameFramework_AvatarRigUpdater__set_CoDiscard (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, bool value, const MethodInfo* method);
+0x1ffe698 .. 0x1ffe6a4
+01ffe698: and      w8, w1, #1
+01ffe69c: strb     w8, [x0, #0x3c]
+01ffe6a0: ret      

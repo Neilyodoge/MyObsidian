@@ -1,0 +1,464 @@
+SPIR-V 1.4 module, <id> bound of 439
+
+Generator: ANGLE Shader Compiler from Google - Contact Shahbaz Youssefi, syoussefi@google.com
+Generator Version: 1
+
+Capability(Shader);
+
+
+
+MemoryModel(Logical, GLSL450);
+
+EntryPoint(Vertex, _2, "main", {
+    _75, 
+    _79, 
+    _62, 
+    _85, 
+    _63, 
+    _64, 
+    _65, 
+    _66, 
+    _67, 
+    _90, 
+    _92, 
+    _93, 
+    _94, 
+    _95, 
+    _97, 
+    _98, 
+    _99, 
+    _100, 
+    _101, 
+    _102, 
+    _103, 
+    _104, 
+    _106, 
+    _107, 
+    _110, 
+    _111, 
+    _113, 
+    _116, 
+    _42, 
+    _25, 
+    _157
+  });
+
+
+Source(GLSL, 450);
+
+
+
+
+struct _71 {
+  float4[4] _child0 : [[Offset(0)]] : [[ArrayStride(16)]];
+  float4[4] _child1 : [[Offset(64)]] : [[ArrayStride(16)]];
+}
+struct _60 : [[Block]] {
+  struct71[128] _child0 : [[Offset(0)]] : [[ArrayStride(128)]];
+}
+struct _76 {
+  float4 _child0 : [[Offset(0)]];
+}
+struct _61 : [[Block]] {
+  struct76[128] _child0 : [[Offset(0)]] : [[ArrayStride(16)]];
+}
+struct _36 : [[Block]] {
+  float4[4] _child0 : [[Offset(0)]] : [[ArrayStride(16)]];
+  int _child1 : [[Offset(64)]];
+  float4 _child2 : [[Offset(80)]];
+  float4 _child3 : [[Offset(96)]];
+}
+struct _35 : [[Block]] {
+  uint2 _child0 : [[Offset(0)]];
+  float2 _child1 : [[Offset(8)]];
+  uint _child2 : [[Offset(16)]];
+  uint _child3 : [[Offset(20)]];
+  uint _child4 : [[Offset(24)]];
+  uint _child5 : [[Offset(28)]];
+}
+struct _34 : [[Block]] {
+  float4 _child0 : [[BuiltIn(Position)]];
+}
+Uniform struct60* _75 : [[DescriptorSet(2), Binding(0)]];
+Uniform struct61* _79 : [[DescriptorSet(2), Binding(1)]];
+UniformConstant SampledImage<float, 2D>* _62 : [[DescriptorSet(1), Binding(0)]];
+Private float4[4]* _85;
+Input float4* _63 : [[Location(0)]];
+Input float2* _64 : [[Location(1)]];
+Input float4* _65 : [[Location(2)]];
+Input float4* _66 : [[Location(3)]];
+Output float2* _67 : [[Location(0)]];
+Private float4* _90;
+Private int* _92;
+Private float4* _93;
+Private float4* _94;
+Private float4* _95;
+Private float3* _97;
+Private float4* _98;
+Private float4* _99;
+Private float4* _100;
+Private float4* _101;
+Private float4* _102;
+Private float4* _103;
+Private float4* _104;
+Private float* _106;
+Private float* _107;
+Private bool* _110;
+Private float* _111;
+Uniform struct36* _113 : [[DescriptorSet(0), Binding(0)]];
+PushConstant struct35* _116;
+Private float4* _42;
+Output struct34* _25;
+Input int* _157 : [[BuiltIn(InstanceIndex)]];
+
+float4 _22(float4 _118) {
+  uint* _123 = &_116._child5;
+  uint _124 = *_123;
+  uint _125 = _124 & 1;
+  bool _126 = _125 != uint(Null);
+  float2 _128 = _118.yx;
+  float2 _129 = _118.xy;
+  float2 _130 = Select(_126, _128, _129);
+  uint* _132 = &_116._child3;
+  uint _133 = *_132;
+  float4 _134 = GLSL.std.450::UnpackSnorm4x8(_133);
+  float2 _135 = _134.zw;
+  float2 _136 = _130 * _135;
+  float _137 = _118.z;
+  float _138 = _118.w;
+  float _139 = _136.x;
+  float _140 = _136.y;
+  float4 _141 = CompositeConstruct({_139, _140, _137, _138});
+  return _141;
+}
+
+void _2() {
+  int* _186 = 0;
+  float4* _149 = &_85[0];
+  *_149 = {1.0000, 0.0000, 0.0000, 0.0000};
+  float4* _151 = &_85[1];
+  *_151 = {0.0000, 1.0000, 0.0000, 0.0000};
+  float4* _154 = &_85[2];
+  *_154 = {0.0000, 0.0000, 1.0000, 0.0000};
+  float4* _156 = &_85[3];
+  *_156 = {0.0000, 0.0000, 0.0000, 1.0000};
+  int _158 = *_157;
+  int* _160 = &_113._child1;
+  int _161 = *_160;
+  int _162 = _158 + _161;
+  *_92 = _162;
+  int _163 = *_92;
+  float4* _165 = &_79._child0[_163]._child0;
+  float4 _166 = *_165;
+  float2 _167 = _166.yy;
+  float4 _168 = *_93;
+  float4 _169 = float4(_168.x, _167.x, _168.z, _167.y);
+  *_93 = _169;
+  int _170 = *_92;
+  float4* _171 = &_79._child0[_170]._child0;
+  float4 _172 = *_171;
+  float2 _173 = _172.yw;
+  float4 _174 = *_94;
+  float4 _175 = float4(_174.x, _174.y, _173.x, _173.y);
+  *_94 = _175;
+  int _176 = *_92;
+  float4* _177 = &_79._child0[_176]._child0;
+  float4 _178 = *_177;
+  float2 _179 = _178.ww;
+  float4 _180 = *_95;
+  float4 _181 = float4(_180.x, _179.x, _180.z, _179.y);
+  *_95 = _181;
+  float* _182 = &_97.x;
+  *_182 = 0.0000;
+  float* _183 = &_97.y;
+  *_183 = 0.0000;
+  float* _184 = &_97.z;
+  *_184 = 0.0000;
+
+  while(true) {
+    int _193 = *_186;
+    bool _194 = _193 < 4;
+    if(!_194) break;
+    int _195 = *_186;
+    float4 _196 = *_66;
+    float4* _197 = &_85[_195];
+    float4 _198 = *_197;
+    float _199 = Dot(_196, _198);
+    *_106 = _199;
+    float _200 = *_106;
+    bool _201 = 0.0000 < _200;
+    *_110 = _201;
+    bool _202 = *_110;
+    
+    if(_202) {
+      int _205 = *_186;
+      float4 _206 = *_65;
+      float4* _207 = &_85[_205];
+      float4 _208 = *_207;
+      float _209 = Dot(_206, _208);
+      *_107 = _209;
+      float _211 = *_107;
+      float _212 = _211 * 3.0000;
+      *_111 = _212;
+      float _213 = *_111;
+      float2 _214 = CompositeConstruct({_213, _213});
+      float4* _215 = &_113._child2;
+      float4 _216 = *_215;
+      float2 _217 = _216.xx;
+      float2 _218 = _214 * _217;
+      int _219 = *_92;
+      float4* _220 = &_79._child0[_219]._child0;
+      float4 _221 = *_220;
+      float2 _222 = _221.xz;
+      float2 _223 = _218 + _222;
+      float4 _224 = *_94;
+      float4 _225 = float4(_223.x, _223.y, _224.z, _224.w);
+      *_94 = _225;
+      SampledImage<float, 2D> _226 = *_62;
+      float4 _227 = *_94;
+      float2 _228 = _227.xz;
+      float4 _229 = ImageSampleExplicitLod(_226, _228, Lod(0.0000));
+      *_98 = _229;
+      float _230 = *_107;
+      float4 _231 = CompositeConstruct({_230, _230, _230, _230});
+      float4 _233 = _231 * {3.0000, 3.0000, 3.0000, 3.0000};
+      float4 _236 = _233 + {1.0000, 2.0000, 1.0000, 2.0000};
+      *_99 = _236;
+      float4 _237 = *_99;
+      float4* _238 = &_113._child2;
+      float4 _239 = *_238;
+      float4 _240 = _239.xxxx;
+      float4 _241 = _237 * _240;
+      int _242 = *_92;
+      float4* _243 = &_79._child0[_242]._child0;
+      float4 _244 = *_243;
+      float4 _245 = _244.xxzz;
+      float4 _246 = _241 + _245;
+      *_99 = _246;
+      float4 _247 = *_99;
+      float2 _248 = _247.xy;
+      float4 _249 = *_93;
+      float4 _250 = float4(_248.x, _249.y, _248.y, _249.w);
+      *_93 = _250;
+      SampledImage<float, 2D> _251 = *_62;
+      float4 _252 = *_93;
+      float2 _253 = _252.xy;
+      float4 _254 = ImageSampleExplicitLod(_251, _253, Lod(0.0000));
+      *_100 = _254;
+      SampledImage<float, 2D> _255 = *_62;
+      float4 _256 = *_93;
+      float2 _257 = _256.zw;
+      float4 _258 = ImageSampleExplicitLod(_255, _257, Lod(0.0000));
+      *_101 = _258;
+      SampledImage<float, 2D> _259 = *_62;
+      float4 _260 = *_94;
+      float2 _261 = _260.yw;
+      float4 _262 = ImageSampleExplicitLod(_259, _261, Lod(0.0000));
+      *_102 = _262;
+      float4 _263 = *_99;
+      float2 _264 = _263.zw;
+      float4 _265 = *_95;
+      float4 _266 = float4(_264.x, _265.y, _264.y, _265.w);
+      *_95 = _266;
+      SampledImage<float, 2D> _267 = *_62;
+      float4 _268 = *_95;
+      float2 _269 = _268.xy;
+      float4 _270 = ImageSampleExplicitLod(_267, _269, Lod(0.0000));
+      *_99 = _270;
+      SampledImage<float, 2D> _271 = *_62;
+      float4 _272 = *_95;
+      float2 _273 = _272.zw;
+      float4 _274 = ImageSampleExplicitLod(_271, _273, Lod(0.0000));
+      *_103 = _274;
+      float4 _275 = *_100;
+      float4 _276 = *_102;
+      float4 _277 = _276.yyyy;
+      float4 _278 = _275 * _277;
+      *_104 = _278;
+      float4 _279 = *_102;
+      float4 _280 = _279.xxxx;
+      float4 _281 = *_98;
+      float4 _282 = _280 * _281;
+      float4 _283 = *_104;
+      float4 _284 = _282 + _283;
+      *_104 = _284;
+      float4 _285 = *_102;
+      float4 _286 = _285.zzzz;
+      float4 _287 = *_101;
+      float4 _288 = _286 * _287;
+      float4 _289 = *_104;
+      float4 _290 = _288 + _289;
+      *_104 = _290;
+      float4 _291 = *_102;
+      float4 _292 = _291.wwww;
+      float4 _293 = _292 * {0.0000, 0.0000, 0.0000, 1.0000};
+      float4 _294 = *_104;
+      float4 _295 = _293 + _294;
+      *_102 = _295;
+      float4 _296 = *_100;
+      float4 _297 = *_99;
+      float4 _298 = _297.yyyy;
+      float4 _299 = _296 * _298;
+      *_104 = _299;
+      float4 _300 = *_99;
+      float4 _301 = _300.xxxx;
+      float4 _302 = *_98;
+      float4 _303 = _301 * _302;
+      float4 _304 = *_104;
+      float4 _305 = _303 + _304;
+      *_104 = _305;
+      float4 _306 = *_99;
+      float4 _307 = _306.zzzz;
+      float4 _308 = *_101;
+      float4 _309 = _307 * _308;
+      float4 _310 = *_104;
+      float4 _311 = _309 + _310;
+      *_104 = _311;
+      float4 _312 = *_99;
+      float4 _313 = _312.wwww;
+      float4 _314 = _313 * {0.0000, 0.0000, 0.0000, 1.0000};
+      float4 _315 = *_104;
+      float4 _316 = _314 + _315;
+      *_99 = _316;
+      float4 _317 = *_100;
+      float4 _318 = *_103;
+      float4 _319 = _318.yyyy;
+      float4 _320 = _317 * _319;
+      *_100 = _320;
+      float4 _321 = *_103;
+      float4 _322 = _321.xxxx;
+      float4 _323 = *_98;
+      float4 _324 = _322 * _323;
+      float4 _325 = *_100;
+      float4 _326 = _324 + _325;
+      *_98 = _326;
+      float4 _327 = *_103;
+      float4 _328 = _327.zzzz;
+      float4 _329 = *_101;
+      float4 _330 = _328 * _329;
+      float4 _331 = *_98;
+      float4 _332 = _330 + _331;
+      *_98 = _332;
+      float4 _333 = *_103;
+      float4 _334 = _333.wwww;
+      float4 _335 = _334 * {0.0000, 0.0000, 0.0000, 1.0000};
+      float4 _336 = *_98;
+      float4 _337 = _335 + _336;
+      *_98 = _337;
+      float4 _338 = *_102;
+      float4 _339 = *_63;
+      float _340 = Dot(_338, _339);
+      float* _341 = &_100.x;
+      *_341 = _340;
+      float4 _342 = *_99;
+      float4 _343 = *_63;
+      float _344 = Dot(_342, _343);
+      float* _345 = &_100.y;
+      *_345 = _344;
+      float4 _346 = *_98;
+      float4 _347 = *_63;
+      float _348 = Dot(_346, _347);
+      float* _349 = &_100.z;
+      *_349 = _348;
+      float _350 = *_106;
+      float3 _351 = CompositeConstruct({_350, _350, _350});
+      float4 _352 = *_100;
+      float3 _353 = _352.xyz;
+      float3 _354 = _353 * _351;
+      float3 _355 = *_97;
+      float3 _356 = _354 + _355;
+      *_97 = _356;
+    }
+
+    int _357 = *_186;
+    int _358 = _357 + 1;
+    *_186 = _358;
+  }
+
+  int _359 = *_92;
+  int _360 = _359 << 3;
+  *_92 = _360;
+  int _362 = *_92;
+  int _363 = _362 / 8;
+  float3 _364 = *_97;
+  float4 _365 = _364.yyyy;
+  float4* _366 = &_75._child0[_363]._child0[1];
+  float4 _367 = *_366;
+  float4 _368 = _365 * _367;
+  *_93 = _368;
+  int _369 = *_92;
+  int _370 = _369 / 8;
+  float4* _371 = &_75._child0[_370]._child0[0];
+  float4 _372 = *_371;
+  float3 _373 = *_97;
+  float4 _374 = _373.xxxx;
+  float4 _375 = _372 * _374;
+  float4 _376 = *_93;
+  float4 _377 = _375 + _376;
+  *_93 = _377;
+  int _378 = *_92;
+  int _379 = _378 / 8;
+  float4* _380 = &_75._child0[_379]._child0[2];
+  float4 _381 = *_380;
+  float3 _382 = *_97;
+  float4 _383 = _382.zzzz;
+  float4 _384 = _381 * _383;
+  float4 _385 = *_93;
+  float4 _386 = _384 + _385;
+  *_93 = _386;
+  int _387 = *_92;
+  int _388 = _387 / 8;
+  float4 _389 = *_93;
+  float4* _390 = &_75._child0[_388]._child0[3];
+  float4 _391 = *_390;
+  float4 _392 = _389 + _391;
+  *_90 = _392;
+  float4 _393 = *_90;
+  float4 _394 = _393.yyyy;
+  float4* _395 = &_113._child0[1];
+  float4 _396 = *_395;
+  float4 _397 = _394 * _396;
+  *_93 = _397;
+  float4* _398 = &_113._child0[0];
+  float4 _399 = *_398;
+  float4 _400 = *_90;
+  float4 _401 = _400.xxxx;
+  float4 _402 = _399 * _401;
+  float4 _403 = *_93;
+  float4 _404 = _402 + _403;
+  *_93 = _404;
+  float4* _405 = &_113._child0[2];
+  float4 _406 = *_405;
+  float4 _407 = *_90;
+  float4 _408 = _407.zzzz;
+  float4 _409 = _406 * _408;
+  float4 _410 = *_93;
+  float4 _411 = _409 + _410;
+  *_93 = _411;
+  float4* _412 = &_113._child0[3];
+  float4 _413 = *_412;
+  float4 _414 = *_90;
+  float4 _415 = _414.wwww;
+  float4 _416 = _413 * _415;
+  float4 _417 = *_93;
+  float4 _418 = _416 + _417;
+  float4* _419 = &_25._child0;
+  *_419 = _418;
+  float2 _420 = *_64;
+  float4* _421 = &_113._child3;
+  float4 _422 = *_421;
+  float2 _423 = _422.xy;
+  float2 _424 = _420 * _423;
+  float4* _425 = &_113._child3;
+  float4 _426 = *_425;
+  float2 _427 = _426.zw;
+  float2 _428 = _424 + _427;
+  *_67 = _428;
+  float4* _436 = &_25._child0;
+  float4 _437 = *_436;
+  float4 _438 = _22(_437);
+  *_436 = _438;
+  return;
+}
+
+

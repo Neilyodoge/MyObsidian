@@ -1,0 +1,46 @@
+CenturyGame.GameFramework.AvatarRig$$CheckBlock
+void CenturyGame_GameFramework_AvatarRig__CheckBlock (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ffa00c .. 0x1ffa0b8
+01ffa00c: str      x30, [sp, #-0x20]!
+01ffa010: stp      x20, x19, [sp, #0x10]
+01ffa014: adrp     x20, #0x34ed000
+01ffa018: ldrb     w8, [x20, #0x7e6]
+01ffa01c: mov      x19, x0
+01ffa020: tbnz     w8, #0, #0x1ffa038
+01ffa024: adrp     x0, #0x32bf000
+01ffa028: ldr      x0, [x0, #0x498]
+01ffa02c: bl       #0x1373024
+01ffa030: mov      w8, #1
+01ffa034: strb     w8, [x20, #0x7e6]
+01ffa038: mov      w0, #0x6a8
+01ffa03c: mov      x1, xzr
+01ffa040: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa044: tbz      w0, #0, #0x1ffa06c
+01ffa048: mov      w0, #0x6a8
+01ffa04c: mov      x1, xzr
+01ffa050: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa054: cbz      x0, #0x1ffa0b4
+01ffa058: mov      x1, x19
+01ffa05c: ldp      x20, x19, [sp, #0x10]
+01ffa060: mov      x2, xzr
+01ffa064: ldr      x30, [sp], #0x20
+01ffa068: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ffa06c: ldr      x8, [x19, #0x78]!
+01ffa070: cbz      x8, #0x1ffa080
+01ffa074: ldp      x20, x19, [sp, #0x10]
+01ffa078: ldr      x30, [sp], #0x20
+01ffa07c: ret      
+01ffa080: adrp     x8, #0x32bf000
+01ffa084: ldr      x8, [x8, #0x498]
+01ffa088: ldr      x0, [x8]
+01ffa08c: bl       #0x13732b0
+01ffa090: mov      x1, xzr
+01ffa094: mov      x20, x0
+01ffa098: bl       #0x3033810 ; UnityEngine.MaterialPropertyBlock$$.ctor
+01ffa09c: str      x20, [x19]
+01ffa0a0: mov      x0, x19
+01ffa0a4: mov      x1, x20
+01ffa0a8: ldp      x20, x19, [sp, #0x10]
+01ffa0ac: ldr      x30, [sp], #0x20
+01ffa0b0: b        #0x1372fd0
+01ffa0b4: bl       #0x13732c0

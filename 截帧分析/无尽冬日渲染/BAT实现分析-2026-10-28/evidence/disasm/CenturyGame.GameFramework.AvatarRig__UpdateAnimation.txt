@@ -1,0 +1,61 @@
+CenturyGame.GameFramework.AvatarRig$$UpdateAnimation
+void CenturyGame_GameFramework_AvatarRig__UpdateAnimation (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff96cc .. 0x1ff97b4
+01ff96cc: str      d8, [sp, #-0x20]!
+01ff96d0: str      x30, [sp, #8]
+01ff96d4: stp      x20, x19, [sp, #0x10]
+01ff96d8: adrp     x20, #0x34ed000
+01ff96dc: ldrb     w8, [x20, #0x7dd]
+01ff96e0: mov      x19, x0
+01ff96e4: tbnz     w8, #0, #0x1ff96fc
+01ff96e8: adrp     x0, #0x3304000
+01ff96ec: ldr      x0, [x0, #0xde8]
+01ff96f0: bl       #0x1373024
+01ff96f4: mov      w8, #1
+01ff96f8: strb     w8, [x20, #0x7dd]
+01ff96fc: mov      w0, #0x6a6
+01ff9700: mov      x1, xzr
+01ff9704: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9708: tbz      w0, #0, #0x1ff9734
+01ff970c: mov      w0, #0x6a6
+01ff9710: mov      x1, xzr
+01ff9714: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9718: cbz      x0, #0x1ff97b0
+01ff971c: mov      x1, x19
+01ff9720: ldp      x20, x19, [sp, #0x10]
+01ff9724: ldr      x30, [sp, #8]
+01ff9728: mov      x2, xzr
+01ff972c: ldr      d8, [sp], #0x20
+01ff9730: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ff9734: ldr      x8, [x19, #0x70]
+01ff9738: cbz      x8, #0x1ff97b0
+01ff973c: ldr      s0, [x19, #0x8c]
+01ff9740: ldr      s1, [x8, #0x18]
+01ff9744: ldp      s3, s2, [x8, #0x20]
+01ff9748: adrp     x20, #0x3304000
+01ff974c: fdiv     s8, s0, s1
+01ff9750: fmul     s0, s8, s2
+01ff9754: fadd     s3, s0, s3
+01ff9758: str      s3, [x19, #0xa4]
+01ff975c: ldr      x20, [x20, #0xde8]
+01ff9760: ldr      x0, [x20]
+01ff9764: ldr      w8, [x0, #0xe0]
+01ff9768: cbnz     w8, #0x1ff9778
+01ff976c: bl       #0x137319c
+01ff9770: ldr      x0, [x20]
+01ff9774: ldr      s3, [x19, #0xa4]
+01ff9778: ldr      x8, [x0, #0xb8]
+01ff977c: ldp      s0, s1, [x19, #0x98]
+01ff9780: ldr      s2, [x19, #0xa0]
+01ff9784: mov      x0, x19
+01ff9788: ldr      w1, [x8]
+01ff978c: bl       #0x1ffa0b8 ; CenturyGame.GameFramework.AvatarRig$$SetBlockVectorValue
+01ff9790: mov      x0, x19
+01ff9794: mov      v0.16b, v8.16b
+01ff9798: bl       #0x1ffa1dc ; CenturyGame.GameFramework.AvatarRig$$UpdateBone
+01ff979c: mov      x0, x19
+01ff97a0: ldp      x20, x19, [sp, #0x10]
+01ff97a4: ldr      x30, [sp, #8]
+01ff97a8: ldr      d8, [sp], #0x20
+01ff97ac: b        #0x1ff9428 ; CenturyGame.GameFramework.AvatarRig$$UpdateEvent
+01ff97b0: bl       #0x13732c0

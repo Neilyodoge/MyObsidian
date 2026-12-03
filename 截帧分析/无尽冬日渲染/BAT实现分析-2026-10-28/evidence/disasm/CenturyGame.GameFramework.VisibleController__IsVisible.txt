@@ -1,0 +1,114 @@
+CenturyGame.GameFramework.VisibleController$$IsVisible
+bool CenturyGame_GameFramework_VisibleController__IsVisible (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, const MethodInfo* method);
+0x2026664 .. 0x2026820
+02026664: stp      x30, x21, [sp, #-0x20]!
+02026668: stp      x20, x19, [sp, #0x10]
+0202666c: adrp     x21, #0x34ed000
+02026670: ldrb     w8, [x21, #0x98a]
+02026674: mov      x19, x1
+02026678: mov      x20, x0
+0202667c: tbnz     w8, #0, #0x20266b8
+02026680: adrp     x0, #0x32be000
+02026684: ldr      x0, [x0, #0xd88]
+02026688: bl       #0x1373024
+0202668c: adrp     x0, #0x3305000
+02026690: ldr      x0, [x0, #0xe58]
+02026694: bl       #0x1373024
+02026698: adrp     x0, #0x32be000
+0202669c: ldr      x0, [x0, #0x598]
+020266a0: bl       #0x1373024
+020266a4: adrp     x0, #0x32be000
+020266a8: ldr      x0, [x0, #0xd48]
+020266ac: bl       #0x1373024
+020266b0: mov      w8, #1
+020266b4: strb     w8, [x21, #0x98a]
+020266b8: mov      w0, #0x1c1d
+020266bc: mov      x1, xzr
+020266c0: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+020266c4: tbz      w0, #0, #0x20266f0
+020266c8: mov      w0, #0x1c1d
+020266cc: mov      x1, xzr
+020266d0: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+020266d4: cbz      x0, #0x202681c
+020266d8: mov      x1, x20
+020266dc: mov      x2, x19
+020266e0: ldp      x20, x19, [sp, #0x10]
+020266e4: mov      x3, xzr
+020266e8: ldp      x30, x21, [sp], #0x20
+020266ec: b        #0x21193fc ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_59
+020266f0: adrp     x8, #0x32be000
+020266f4: ldr      x8, [x8, #0x598]
+020266f8: ldr      x0, [x8]
+020266fc: ldr      w8, [x0, #0xe0]
+02026700: cbnz     w8, #0x2026708
+02026704: bl       #0x137319c
+02026708: mov      x0, x19
+0202670c: mov      x1, xzr
+02026710: mov      x2, xzr
+02026714: bl       #0x3064e88 ; UnityEngine.Object$$op_Inequality
+02026718: tbz      w0, #0, #0x20267c4
+0202671c: adrp     x21, #0x3305000
+02026720: ldr      x21, [x21, #0xe58]
+02026724: mov      x0, x19
+02026728: ldr      x1, [x21]
+0202672c: bl       #0x13731a0
+02026730: cbz      x0, #0x2026778
+02026734: ldr      x8, [x0]
+02026738: ldr      x1, [x21]
+0202673c: mov      x20, x0
+02026740: ldrh     w9, [x8, #0x12e]
+02026744: cbz      x9, #0x2026768
+02026748: ldr      x10, [x8, #0xb0]
+0202674c: add      x10, x10, #8
+02026750: ldur     x11, [x10, #-8]
+02026754: cmp      x11, x1
+02026758: b.eq     #0x20267d4
+0202675c: subs     x9, x9, #1
+02026760: add      x10, x10, #0x10
+02026764: b.ne     #0x2026750
+02026768: mov      x0, x20
+0202676c: mov      w2, wzr
+02026770: bl       #0x13df77c
+02026774: b        #0x20267e0
+02026778: cbz      x19, #0x20267c4
+0202677c: adrp     x8, #0x32be000
+02026780: ldr      x8, [x8, #0xd88]
+02026784: ldr      x9, [x8]
+02026788: ldr      x8, [x19]
+0202678c: cmp      x8, x9
+02026790: b.eq     #0x20267f4
+02026794: adrp     x9, #0x32be000
+02026798: ldr      x9, [x9, #0xd48]
+0202679c: ldrb     w11, [x8, #0x130]
+020267a0: ldr      x9, [x9]
+020267a4: ldrb     w10, [x9, #0x130]
+020267a8: cmp      w11, w10
+020267ac: b.lo     #0x20267c4
+020267b0: ldr      x8, [x8, #0xc8]
+020267b4: add      x8, x8, x10, lsl #3
+020267b8: ldur     x8, [x8, #-8]
+020267bc: cmp      x8, x9
+020267c0: b.eq     #0x20267fc
+020267c4: ldp      x20, x19, [sp, #0x10]
+020267c8: mov      w0, wzr
+020267cc: ldp      x30, x21, [sp], #0x20
+020267d0: ret      
+020267d4: ldrsw    x9, [x10]
+020267d8: add      x8, x8, x9, lsl #4
+020267dc: add      x0, x8, #0x138
+020267e0: ldp      x2, x1, [x0]
+020267e4: mov      x0, x20
+020267e8: ldp      x20, x19, [sp, #0x10]
+020267ec: ldp      x30, x21, [sp], #0x20
+020267f0: br       x2
+020267f4: mov      x0, x19
+020267f8: b        #0x202680c
+020267fc: mov      x0, x19
+02026800: mov      x1, xzr
+02026804: bl       #0x3063894 ; UnityEngine.Component$$get_gameObject
+02026808: cbz      x0, #0x202681c
+0202680c: ldp      x20, x19, [sp, #0x10]
+02026810: mov      x1, xzr
+02026814: ldp      x30, x21, [sp], #0x20
+02026818: b        #0x30655c4 ; UnityEngine.GameObject$$get_activeSelf
+0202681c: bl       #0x13732c0

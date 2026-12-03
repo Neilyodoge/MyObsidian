@@ -1,0 +1,98 @@
+CenturyGame.GameFramework.AvatarRig$$UpdateEvent
+void CenturyGame_GameFramework_AvatarRig__UpdateEvent (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff9428 .. 0x1ff95a4
+01ff9428: str      x30, [sp, #-0x40]!
+01ff942c: stp      x24, x23, [sp, #0x10]
+01ff9430: stp      x22, x21, [sp, #0x20]
+01ff9434: stp      x20, x19, [sp, #0x30]
+01ff9438: adrp     x20, #0x34ed000
+01ff943c: ldrb     w8, [x20, #0x7e2]
+01ff9440: mov      x19, x0
+01ff9444: tbnz     w8, #0, #0x1ff9474
+01ff9448: adrp     x0, #0x3304000
+01ff944c: ldr      x0, [x0, #0xce0]
+01ff9450: bl       #0x1373024
+01ff9454: adrp     x0, #0x3304000
+01ff9458: ldr      x0, [x0, #0xd00]
+01ff945c: bl       #0x1373024
+01ff9460: adrp     x0, #0x3304000
+01ff9464: ldr      x0, [x0, #0xd08]
+01ff9468: bl       #0x1373024
+01ff946c: mov      w8, #1
+01ff9470: strb     w8, [x20, #0x7e2]
+01ff9474: mov      w0, #0x6ae
+01ff9478: mov      x1, xzr
+01ff947c: str      xzr, [sp, #8]
+01ff9480: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9484: tbz      w0, #0, #0x1ff94a8
+01ff9488: mov      w0, #0x6ae
+01ff948c: mov      x1, xzr
+01ff9490: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9494: cbz      x0, #0x1ff95a0
+01ff9498: mov      x1, x19
+01ff949c: mov      x2, xzr
+01ff94a0: bl       #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ff94a4: b        #0x1ff958c
+01ff94a8: ldrb     w8, [x19, #0xd2]
+01ff94ac: cbz      w8, #0x1ff958c
+01ff94b0: ldr      x8, [x19, #0x70]
+01ff94b4: cbz      x8, #0x1ff95a0
+01ff94b8: ldr      x0, [x19, #0xc8]
+01ff94bc: cbz      x0, #0x1ff95a0
+01ff94c0: ldr      x1, [x8, #0x10]
+01ff94c4: adrp     x8, #0x3304000
+01ff94c8: ldr      x8, [x8, #0xce0]
+01ff94cc: add      x2, sp, #8
+01ff94d0: ldr      x3, [x8]
+01ff94d4: bl       #0x2616438 ; System.Collections.Generic.Dictionary<object, object>$$TryGetValue
+01ff94d8: tbz      w0, #0, #0x1ff9550
+01ff94dc: ldr      x1, [sp, #8]
+01ff94e0: cbz      x1, #0x1ff95a0
+01ff94e4: ldp      s0, s1, [x19, #0x8c]
+01ff94e8: ldr      w21, [x19, #0xc0]
+01ff94ec: ldr      w8, [x1, #0x18]
+01ff94f0: fcmp     s0, s1
+01ff94f4: csel     w20, wzr, w21, mi
+01ff94f8: csel     w23, w8, w21, mi
+01ff94fc: cmp      w20, w8
+01ff9500: b.ge     #0x1ff955c
+01ff9504: adrp     x24, #0x3304000
+01ff9508: ldr      x24, [x24, #0xd08]
+01ff950c: mov      w22, w20
+01ff9510: ldr      x2, [x24]
+01ff9514: mov      x0, x1
+01ff9518: mov      w1, w22
+01ff951c: bl       #0x2839348 ; System.Collections.Generic.List<object>$$get_Item
+01ff9520: cbz      x0, #0x1ff95a0
+01ff9524: ldr      s1, [x0, #0x10]
+01ff9528: ldr      s0, [x19, #0x8c]
+01ff952c: ldr      x1, [sp, #8]
+01ff9530: fcmp     s1, s0
+01ff9534: b.gt     #0x1ff9560
+01ff9538: cbz      x1, #0x1ff95a0
+01ff953c: ldr      w8, [x1, #0x18]
+01ff9540: add      w22, w22, #1
+01ff9544: cmp      w22, w8
+01ff9548: b.lt     #0x1ff9510
+01ff954c: b        #0x1ff9560
+01ff9550: ldr      s0, [x19, #0x8c]
+01ff9554: str      s0, [x19, #0x90]
+01ff9558: b        #0x1ff958c
+01ff955c: mov      w22, w20
+01ff9560: mov      x0, x19
+01ff9564: mov      w2, w21
+01ff9568: mov      w3, w23
+01ff956c: str      w22, [x19, #0xc0]
+01ff9570: str      s0, [x19, #0x90]
+01ff9574: bl       #0x1ffa4e4 ; CenturyGame.GameFramework.AvatarRig$$InvokeEvents
+01ff9578: ldr      x1, [sp, #8]
+01ff957c: mov      x0, x19
+01ff9580: mov      w2, w20
+01ff9584: mov      w3, w22
+01ff9588: bl       #0x1ffa4e4 ; CenturyGame.GameFramework.AvatarRig$$InvokeEvents
+01ff958c: ldp      x20, x19, [sp, #0x30]
+01ff9590: ldp      x22, x21, [sp, #0x20]
+01ff9594: ldp      x24, x23, [sp, #0x10]
+01ff9598: ldr      x30, [sp], #0x40
+01ff959c: ret      
+01ff95a0: bl       #0x13732c0

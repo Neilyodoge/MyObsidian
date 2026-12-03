@@ -1,0 +1,10 @@
+[
+  {
+    "group": "0x75d5c76b6480",
+    "texture": "0x75d5c731e800",
+    "rigTexels": 1884,
+    "rigPointer": "0x75d410024c90",
+    "allocator": 1,
+    "dumpFile": "cpu-bone-texture-1884.bin"
+  }
+]

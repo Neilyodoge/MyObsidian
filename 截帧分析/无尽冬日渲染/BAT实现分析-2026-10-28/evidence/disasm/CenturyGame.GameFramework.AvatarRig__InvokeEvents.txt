@@ -1,0 +1,64 @@
+CenturyGame.GameFramework.AvatarRig$$InvokeEvents
+void CenturyGame_GameFramework_AvatarRig__InvokeEvents (CenturyGame_GameFramework_AvatarRig_o* __this, System_Collections_Generic_List_AvatarRig_EventData__o* events, int32_t indexStart, int32_t indexEnd, const MethodInfo* method);
+0x1ffa4e4 .. 0x1ffa5d8
+01ffa4e4: stp      x30, x23, [sp, #-0x30]!
+01ffa4e8: stp      x22, x21, [sp, #0x10]
+01ffa4ec: stp      x20, x19, [sp, #0x20]
+01ffa4f0: adrp     x23, #0x34ed000
+01ffa4f4: ldrb     w8, [x23, #0x7e3]
+01ffa4f8: mov      w19, w3
+01ffa4fc: mov      w20, w2
+01ffa500: mov      x21, x1
+01ffa504: mov      x22, x0
+01ffa508: tbnz     w8, #0, #0x1ffa520
+01ffa50c: adrp     x0, #0x3304000
+01ffa510: ldr      x0, [x0, #0xd08]
+01ffa514: bl       #0x1373024
+01ffa518: mov      w8, #1
+01ffa51c: strb     w8, [x23, #0x7e3]
+01ffa520: mov      w0, #0x6b0
+01ffa524: mov      x1, xzr
+01ffa528: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa52c: tbz      w0, #0, #0x1ffa564
+01ffa530: mov      w0, #0x6b0
+01ffa534: mov      x1, xzr
+01ffa538: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa53c: cbz      x0, #0x1ffa5d4
+01ffa540: mov      x1, x22
+01ffa544: mov      x2, x21
+01ffa548: mov      w3, w20
+01ffa54c: mov      w4, w19
+01ffa550: ldp      x20, x19, [sp, #0x20]
+01ffa554: ldp      x22, x21, [sp, #0x10]
+01ffa558: mov      x5, xzr
+01ffa55c: ldp      x30, x23, [sp], #0x30
+01ffa560: b        #0x2129414 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_331
+01ffa564: cmp      w20, w19
+01ffa568: b.ge     #0x1ffa5c4
+01ffa56c: cbz      x21, #0x1ffa5d4
+01ffa570: adrp     x23, #0x3304000
+01ffa574: ldr      x23, [x23, #0xd08]
+01ffa578: mov      x22, xzr
+01ffa57c: ldr      x2, [x23]
+01ffa580: mov      x0, x21
+01ffa584: mov      w1, w20
+01ffa588: bl       #0x2839348 ; System.Collections.Generic.List<object>$$get_Item
+01ffa58c: cbz      x0, #0x1ffa5d4
+01ffa590: ldr      x8, [x0, #0x20]
+01ffa594: cmp      x8, #0
+01ffa598: csel     x22, x22, x8, eq
+01ffa59c: cbz      x8, #0x1ffa5b8
+01ffa5a0: cbz      x22, #0x1ffa5d4
+01ffa5a4: ldr      x1, [x0, #0x18]
+01ffa5a8: ldr      x8, [x22, #0x18]
+01ffa5ac: ldr      x0, [x22, #0x40]
+01ffa5b0: ldr      x2, [x22, #0x28]
+01ffa5b4: blr      x8
+01ffa5b8: add      w20, w20, #1
+01ffa5bc: cmp      w19, w20
+01ffa5c0: b.ne     #0x1ffa57c
+01ffa5c4: ldp      x20, x19, [sp, #0x20]
+01ffa5c8: ldp      x22, x21, [sp, #0x10]
+01ffa5cc: ldp      x30, x23, [sp], #0x30
+01ffa5d0: ret      
+01ffa5d4: bl       #0x13732c0

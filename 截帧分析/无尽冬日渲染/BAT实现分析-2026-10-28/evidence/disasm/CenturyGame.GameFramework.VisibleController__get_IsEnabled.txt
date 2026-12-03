@@ -1,0 +1,31 @@
+CenturyGame.GameFramework.VisibleController$$get_IsEnabled
+bool CenturyGame_GameFramework_VisibleController__get_IsEnabled (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);
+0x2025b68 .. 0x2025bd8
+02025b68: stp      x30, x19, [sp, #-0x10]!
+02025b6c: mov      x19, x0
+02025b70: mov      w0, #0x1c1e
+02025b74: mov      x1, xzr
+02025b78: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02025b7c: tbz      w0, #0, #0x2025ba0
+02025b80: mov      w0, #0x1c1e
+02025b84: mov      x1, xzr
+02025b88: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02025b8c: cbz      x0, #0x2025bd4
+02025b90: mov      x1, x19
+02025b94: mov      x2, xzr
+02025b98: ldp      x30, x19, [sp], #0x10
+02025b9c: b        #0x2118624 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_46
+02025ba0: mov      x0, x19
+02025ba4: mov      x1, xzr
+02025ba8: bl       #0x3062d28 ; UnityEngine.Behaviour$$get_enabled
+02025bac: tbz      w0, #0, #0x2025bc8
+02025bb0: bl       #0x2025bd8 ; CenturyGame.GameFramework.GameSettingData$$get_Instance
+02025bb4: cbz      x0, #0x2025bd4
+02025bb8: ldrb     w8, [x0, #0x9e]
+02025bbc: cmp      w8, #0
+02025bc0: cset     w0, ne
+02025bc4: b        #0x2025bcc
+02025bc8: mov      w0, wzr
+02025bcc: ldp      x30, x19, [sp], #0x10
+02025bd0: ret      
+02025bd4: bl       #0x13732c0

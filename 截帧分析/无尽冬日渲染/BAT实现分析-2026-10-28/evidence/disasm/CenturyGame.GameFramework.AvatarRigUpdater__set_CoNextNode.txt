@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$set_CoNextNode
+void CenturyGame_GameFramework_AvatarRigUpdater__set_CoNextNode (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_ICoTimer_o* value, const MethodInfo* method);
+0x1ffe61c .. 0x1ffe624
+01ffe61c: str      x1, [x0, #0x28]!
+01ffe620: b        #0x1372fd0

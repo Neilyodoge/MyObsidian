@@ -1,0 +1,64 @@
+CenturyGame.GameFramework.CoTimerManager$$SetDiscard
+void CenturyGame_GameFramework_CoTimerManager__SetDiscard (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, bool discard, const MethodInfo* method);
+0x201b894 .. 0x201b988
+0201b894: str      x30, [sp, #-0x30]!
+0201b898: stp      x22, x21, [sp, #0x10]
+0201b89c: stp      x20, x19, [sp, #0x20]
+0201b8a0: adrp     x22, #0x34ed000
+0201b8a4: ldrb     w8, [x22, #0x931]
+0201b8a8: mov      w20, w2
+0201b8ac: mov      x19, x1
+0201b8b0: mov      x21, x0
+0201b8b4: tbnz     w8, #0, #0x201b8cc
+0201b8b8: adrp     x0, #0x3305000
+0201b8bc: ldr      x0, [x0, #0xae8]
+0201b8c0: bl       #0x1373024 ; 
+0201b8c4: mov      w8, #1
+0201b8c8: strb     w8, [x22, #0x931]
+0201b8cc: mov      w0, #0x57e7
+0201b8d0: mov      x1, xzr
+0201b8d4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201b8d8: tbz      w0, #0, #0x201b90c
+0201b8dc: mov      w0, #0x57e7
+0201b8e0: mov      x1, xzr
+0201b8e4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201b8e8: cbz      x0, #0x201b984
+0201b8ec: and      w3, w20, #1
+0201b8f0: mov      x1, x21
+0201b8f4: mov      x2, x19
+0201b8f8: ldp      x20, x19, [sp, #0x20]
+0201b8fc: ldp      x22, x21, [sp, #0x10]
+0201b900: mov      x4, xzr
+0201b904: ldr      x30, [sp], #0x30
+0201b908: b        #0x2117134 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_21
+0201b90c: cbz      x19, #0x201b984
+0201b910: adrp     x10, #0x3305000
+0201b914: ldr      x8, [x19]
+0201b918: ldr      x10, [x10, #0xae8]
+0201b91c: ldrh     w9, [x8, #0x12e]
+0201b920: ldr      x1, [x10]
+0201b924: cbz      x9, #0x201b948
+0201b928: ldr      x10, [x8, #0xb0]
+0201b92c: add      x10, x10, #8
+0201b930: ldur     x11, [x10, #-8]
+0201b934: cmp      x11, x1
+0201b938: b.eq     #0x201b958
+0201b93c: subs     x9, x9, #1
+0201b940: add      x10, x10, #0x10
+0201b944: b.ne     #0x201b930
+0201b948: mov      w2, #8
+0201b94c: mov      x0, x19
+0201b950: bl       #0x13df77c ; 
+0201b954: b        #0x201b968 ; 
+0201b958: ldr      w9, [x10]
+0201b95c: add      w9, w9, #8
+0201b960: add      x8, x8, w9, sxtw #4
+0201b964: add      x0, x8, #0x138
+0201b968: ldp      x3, x2, [x0]
+0201b96c: and      w1, w20, #1
+0201b970: mov      x0, x19
+0201b974: ldp      x20, x19, [sp, #0x20]
+0201b978: ldp      x22, x21, [sp, #0x10]
+0201b97c: ldr      x30, [sp], #0x30
+0201b980: br       x3
+0201b984: bl       #0x13732c0 ; 

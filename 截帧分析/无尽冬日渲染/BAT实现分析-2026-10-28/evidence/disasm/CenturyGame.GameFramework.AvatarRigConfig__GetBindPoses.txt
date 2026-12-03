@@ -1,0 +1,61 @@
+CenturyGame.GameFramework.AvatarRigConfig$$GetBindPoses
+UnityEngine_Vector2_o CenturyGame_GameFramework_AvatarRigConfig__GetBindPoses (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* bindPosesName, const MethodInfo* method);
+0x1ff9f24 .. 0x1ffa00c
+01ff9f24: str      x30, [sp, #-0x30]!
+01ff9f28: stp      x22, x21, [sp, #0x10]
+01ff9f2c: stp      x20, x19, [sp, #0x20]
+01ff9f30: mov      x19, x1
+01ff9f34: mov      x20, x0
+01ff9f38: mov      w0, #0x56a6
+01ff9f3c: mov      x1, xzr
+01ff9f40: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9f44: tbz      w0, #0, #0x1ff9f6c
+01ff9f48: mov      w0, #0x56a6
+01ff9f4c: mov      x1, xzr
+01ff9f50: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9f54: cbz      x0, #0x1ff9fb8
+01ff9f58: mov      x1, x20
+01ff9f5c: mov      x2, x19
+01ff9f60: mov      x3, xzr
+01ff9f64: bl       #0x2116980 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_12
+01ff9f68: b        #0x1ff9ff8
+01ff9f6c: ldr      x8, [x20, #0x30]
+01ff9f70: cbz      x8, #0x1ff9fb8
+01ff9f74: mov      x21, xzr
+01ff9f78: ldr      w9, [x8, #0x18]
+01ff9f7c: cmp      w21, w9
+01ff9f80: b.ge     #0x1ff9fbc
+01ff9f84: cmp      w21, w9
+01ff9f88: b.hs     #0x1ffa008
+01ff9f8c: add      x8, x8, x21, lsl #3
+01ff9f90: ldr      x22, [x8, #0x20]
+01ff9f94: cbz      x22, #0x1ff9fb8
+01ff9f98: ldr      x0, [x22, #0x10]
+01ff9f9c: mov      x1, x19
+01ff9fa0: mov      x2, xzr
+01ff9fa4: bl       #0x2ca7734 ; System.String$$Equals
+01ff9fa8: tbnz     w0, #0, #0x1ff9ff4
+01ff9fac: ldr      x8, [x20, #0x30]
+01ff9fb0: add      x21, x21, #1
+01ff9fb4: cbnz     x8, #0x1ff9f78
+01ff9fb8: bl       #0x13732c0
+01ff9fbc: adrp     x19, #0x34e8000
+01ff9fc0: ldrb     w8, [x19, #0x520]
+01ff9fc4: cbnz     w8, #0x1ff9fdc
+01ff9fc8: adrp     x0, #0x32be000
+01ff9fcc: ldr      x0, [x0, #0x850]
+01ff9fd0: bl       #0x1373024
+01ff9fd4: mov      w8, #1
+01ff9fd8: strb     w8, [x19, #0x520]
+01ff9fdc: adrp     x8, #0x32be000
+01ff9fe0: ldr      x8, [x8, #0x850]
+01ff9fe4: ldr      x8, [x8]
+01ff9fe8: ldr      x8, [x8, #0xb8]
+01ff9fec: ldp      s0, s1, [x8]
+01ff9ff0: b        #0x1ff9ff8
+01ff9ff4: ldp      s0, s1, [x22, #0x18]
+01ff9ff8: ldp      x20, x19, [sp, #0x20]
+01ff9ffc: ldp      x22, x21, [sp, #0x10]
+01ffa000: ldr      x30, [sp], #0x30
+01ffa004: ret      
+01ffa008: bl       #0x13732c8

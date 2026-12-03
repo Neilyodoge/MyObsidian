@@ -1,0 +1,6 @@
+CenturyGame.GameFramework.AvatarRig$$set_AutoPlayNextAnimation
+void CenturyGame_GameFramework_AvatarRig__set_AutoPlayNextAnimation (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);
+0x1ff8708 .. 0x1ff8714
+01ff8708: and      w8, w1, #1
+01ff870c: strb     w8, [x0, #0xd3]
+01ff8710: ret      

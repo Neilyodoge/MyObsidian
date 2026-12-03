@@ -1,0 +1,65 @@
+CenturyGame.GameFramework.ExTimer$$Dump
+void CenturyGame_GameFramework_ExTimer__Dump (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);
+0x201ade0 .. 0x201aed8
+0201ade0: stp      x30, x21, [sp, #-0x20]!
+0201ade4: stp      x20, x19, [sp, #0x10]
+0201ade8: adrp     x20, #0x34ed000
+0201adec: ldrb     w8, [x20, #0x924]
+0201adf0: mov      x19, x0
+0201adf4: tbnz     w8, #0, #0x201ae24
+0201adf8: adrp     x0, #0x32bf000
+0201adfc: ldr      x0, [x0, #0x838]
+0201ae00: bl       #0x1373024
+0201ae04: adrp     x0, #0x3305000
+0201ae08: ldr      x0, [x0, #0xa90]
+0201ae0c: bl       #0x1373024
+0201ae10: adrp     x0, #0x3305000
+0201ae14: ldr      x0, [x0, #0xa98]
+0201ae18: bl       #0x1373024
+0201ae1c: mov      w8, #1
+0201ae20: strb     w8, [x20, #0x924]
+0201ae24: mov      w0, #0x57e0
+0201ae28: mov      x1, xzr
+0201ae2c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201ae30: tbz      w0, #0, #0x201ae58
+0201ae34: mov      w0, #0x57e0
+0201ae38: mov      x1, xzr
+0201ae3c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201ae40: cbz      x0, #0x201aed4
+0201ae44: mov      x1, x19
+0201ae48: ldp      x20, x19, [sp, #0x10]
+0201ae4c: mov      x2, xzr
+0201ae50: ldp      x30, x21, [sp], #0x20
+0201ae54: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+0201ae58: adrp     x8, #0x32bf000
+0201ae5c: ldr      x8, [x8, #0x838]
+0201ae60: ldr      x0, [x8]
+0201ae64: ldr      w8, [x0, #0xe0]
+0201ae68: cbnz     w8, #0x201ae70
+0201ae6c: bl       #0x137319c
+0201ae70: mov      w0, wzr
+0201ae74: bl       #0x2008608 ; CenturyGame.GameFramework.StringBuilderPool$$Get
+0201ae78: ldr      x8, [x19, #0x20]
+0201ae7c: cbz      x8, #0x201aed4
+0201ae80: adrp     x9, #0x3305000
+0201ae84: ldr      x9, [x9, #0xa98]
+0201ae88: mov      x20, x0
+0201ae8c: mov      x0, x8
+0201ae90: mov      x1, x20
+0201ae94: ldr      x2, [x9]
+0201ae98: bl       #0x2a7ac70 ; CenturyGame.GameFramework.TimerNodeManager<object>$$Dump
+0201ae9c: ldr      x0, [x19, #0x28]
+0201aea0: cbz      x0, #0x201aed4
+0201aea4: adrp     x21, #0x3305000
+0201aea8: ldr      x21, [x21, #0xa90]
+0201aeac: mov      x1, x20
+0201aeb0: ldr      x2, [x21]
+0201aeb4: bl       #0x2a7ac70 ; CenturyGame.GameFramework.TimerNodeManager<object>$$Dump
+0201aeb8: ldr      x0, [x19, #0x30]
+0201aebc: cbz      x0, #0x201aed4
+0201aec0: ldr      x2, [x21]
+0201aec4: mov      x1, x20
+0201aec8: ldp      x20, x19, [sp, #0x10]
+0201aecc: ldp      x30, x21, [sp], #0x20
+0201aed0: b        #0x2a7ac70 ; CenturyGame.GameFramework.TimerNodeManager<object>$$Dump
+0201aed4: bl       #0x13732c0

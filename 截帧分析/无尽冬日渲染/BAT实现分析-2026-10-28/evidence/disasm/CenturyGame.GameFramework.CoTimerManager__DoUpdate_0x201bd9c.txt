@@ -1,0 +1,53 @@
+CenturyGame.GameFramework.CoTimerManager$$DoUpdate
+void CenturyGame_GameFramework_CoTimerManager__DoUpdate (CenturyGame_GameFramework_CoTimerManager_o* __this, const MethodInfo* method);
+0x201bd9c .. 0x201be64
+0201bd9c: str      d8, [sp, #-0x20]!
+0201bda0: str      x30, [sp, #8]
+0201bda4: stp      x20, x19, [sp, #0x10]
+0201bda8: adrp     x20, #0x34ed000
+0201bdac: ldrb     w8, [x20, #0x933]
+0201bdb0: mov      x19, x0
+0201bdb4: tbnz     w8, #0, #0x201bdcc
+0201bdb8: adrp     x0, #0x3305000
+0201bdbc: ldr      x0, [x0, #0xaf0]
+0201bdc0: bl       #0x1373024 ; 
+0201bdc4: mov      w8, #1
+0201bdc8: strb     w8, [x20, #0x933]
+0201bdcc: mov      w0, #0x57e9
+0201bdd0: mov      x1, xzr
+0201bdd4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201bdd8: tbz      w0, #0, #0x201be04
+0201bddc: mov      w0, #0x57e9
+0201bde0: mov      x1, xzr
+0201bde4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201bde8: cbz      x0, #0x201be60
+0201bdec: mov      x1, x19
+0201bdf0: ldp      x20, x19, [sp, #0x10]
+0201bdf4: ldr      x30, [sp, #8]
+0201bdf8: mov      x2, xzr
+0201bdfc: ldr      d8, [sp], #0x20
+0201be00: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+0201be04: ldr      s8, [x19, #0x28]
+0201be08: mov      x0, xzr
+0201be0c: bl       #0x3070d0c ; UnityEngine.Time$$get_deltaTime
+0201be10: ldr      s1, [x19, #0x2c]
+0201be14: fadd     s0, s8, s0
+0201be18: str      s0, [x19, #0x28]
+0201be1c: fcmp     s0, s1
+0201be20: b.mi     #0x201be50
+0201be24: adrp     x8, #0x857000
+0201be28: ldr      d1, [x8, #0xb88]
+0201be2c: adrp     x8, #0x3305000
+0201be30: mov      x0, x19
+0201be34: str      d1, [x19, #0x28]
+0201be38: ldr      x8, [x8, #0xaf0]
+0201be3c: ldp      x20, x19, [sp, #0x10]
+0201be40: ldr      x30, [sp, #8]
+0201be44: ldr      x1, [x8]
+0201be48: ldr      d8, [sp], #0x20
+0201be4c: b        #0x2a7aa4c ; CenturyGame.GameFramework.TimerNodeManager<object>$$UpdateNodes
+0201be50: ldp      x20, x19, [sp, #0x10]
+0201be54: ldr      x30, [sp, #8]
+0201be58: ldr      d8, [sp], #0x20
+0201be5c: ret      
+0201be60: bl       #0x13732c0 ; 

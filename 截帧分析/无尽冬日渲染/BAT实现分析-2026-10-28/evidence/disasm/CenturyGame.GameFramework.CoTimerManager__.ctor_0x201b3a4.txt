@@ -1,0 +1,33 @@
+CenturyGame.GameFramework.CoTimerManager$$.ctor
+void CenturyGame_GameFramework_CoTimerManager___ctor (CenturyGame_GameFramework_CoTimerManager_o* __this, System_String_o* name, const MethodInfo* method);
+0x201b3a4 .. 0x201b41c
+0201b3a4: str      x30, [sp, #-0x30]!
+0201b3a8: stp      x22, x21, [sp, #0x10]
+0201b3ac: stp      x20, x19, [sp, #0x20]
+0201b3b0: adrp     x22, #0x34ed000
+0201b3b4: adrp     x21, #0x3305000
+0201b3b8: ldrb     w8, [x22, #0x92b]
+0201b3bc: ldr      x21, [x21, #0xad8]
+0201b3c0: mov      x19, x1
+0201b3c4: mov      x20, x0
+0201b3c8: tbnz     w8, #0, #0x201b3ec
+0201b3cc: adrp     x0, #0x3305000
+0201b3d0: ldr      x0, [x0, #0xad8]
+0201b3d4: bl       #0x1373024 ; 
+0201b3d8: adrp     x0, #0x3305000
+0201b3dc: ldr      x0, [x0, #0xae0]
+0201b3e0: bl       #0x1373024 ; 
+0201b3e4: mov      w8, #1
+0201b3e8: strb     w8, [x22, #0x92b]
+0201b3ec: mov      w8, #0x7f7fffff
+0201b3f0: str      w8, [x20, #0x2c]
+0201b3f4: ldr      x1, [x21]
+0201b3f8: mov      x0, x20
+0201b3fc: bl       #0x2a7ace8 ; CenturyGame.GameFramework.TimerNodeManager<object>$$.ctor
+0201b400: str      x19, [x20, #0x20]!
+0201b404: mov      x0, x20
+0201b408: mov      x1, x19
+0201b40c: ldp      x20, x19, [sp, #0x20]
+0201b410: ldp      x22, x21, [sp, #0x10]
+0201b414: ldr      x30, [sp], #0x30
+0201b418: b        #0x1372fd0 ; 

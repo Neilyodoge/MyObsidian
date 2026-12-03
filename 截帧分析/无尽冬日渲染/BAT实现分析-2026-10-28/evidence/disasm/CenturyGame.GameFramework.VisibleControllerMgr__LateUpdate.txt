@@ -1,0 +1,291 @@
+CenturyGame.GameFramework.VisibleControllerMgr$$LateUpdate
+void CenturyGame_GameFramework_VisibleControllerMgr__LateUpdate (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);
+0x20270b8 .. 0x2027538
+020270b8: sub      sp, sp, #0xc0
+020270bc: stp      x30, x27, [sp, #0x70]
+020270c0: stp      x26, x25, [sp, #0x80]
+020270c4: stp      x24, x23, [sp, #0x90]
+020270c8: stp      x22, x21, [sp, #0xa0]
+020270cc: stp      x20, x19, [sp, #0xb0]
+020270d0: adrp     x20, #0x34ed000
+020270d4: ldrb     w8, [x20, #0x991]
+020270d8: mov      x19, x0
+020270dc: tbnz     w8, #0, #0x202719c
+020270e0: adrp     x0, #0x3305000
+020270e4: ldr      x0, [x0, #0xeb8]
+020270e8: bl       #0x1373024
+020270ec: adrp     x0, #0x3305000
+020270f0: ldr      x0, [x0, #0xec0]
+020270f4: bl       #0x1373024
+020270f8: adrp     x0, #0x3305000
+020270fc: ldr      x0, [x0, #0xec8]
+02027100: bl       #0x1373024
+02027104: adrp     x0, #0x3305000
+02027108: ldr      x0, [x0, #0xed0]
+0202710c: bl       #0x1373024
+02027110: adrp     x0, #0x3305000
+02027114: ldr      x0, [x0, #0xed8]
+02027118: bl       #0x1373024
+0202711c: adrp     x0, #0x3305000
+02027120: ldr      x0, [x0, #0xee0]
+02027124: bl       #0x1373024
+02027128: adrp     x0, #0x3305000
+0202712c: ldr      x0, [x0, #0xee8]
+02027130: bl       #0x1373024
+02027134: adrp     x0, #0x3305000
+02027138: ldr      x0, [x0, #0xef0]
+0202713c: bl       #0x1373024
+02027140: adrp     x0, #0x3304000
+02027144: ldr      x0, [x0, #0x9a0]
+02027148: bl       #0x1373024
+0202714c: adrp     x0, #0x3304000
+02027150: ldr      x0, [x0, #0x9a8]
+02027154: bl       #0x1373024
+02027158: adrp     x0, #0x3304000
+0202715c: ldr      x0, [x0, #0x9b0]
+02027160: bl       #0x1373024
+02027164: adrp     x0, #0x3304000
+02027168: ldr      x0, [x0, #0x9b8]
+0202716c: bl       #0x1373024
+02027170: adrp     x0, #0x3304000
+02027174: ldr      x0, [x0, #0x9c0]
+02027178: bl       #0x1373024
+0202717c: adrp     x0, #0x32be000
+02027180: ldr      x0, [x0, #0x598]
+02027184: bl       #0x1373024
+02027188: adrp     x0, #0x3305000
+0202718c: ldr      x0, [x0, #0xef8]
+02027190: bl       #0x1373024
+02027194: mov      w8, #1
+02027198: strb     w8, [x20, #0x991]
+0202719c: mov      w0, #0x5875
+020271a0: mov      x1, xzr
+020271a4: stp      xzr, xzr, [sp, #0x60]
+020271a8: stp      xzr, xzr, [sp, #0x50]
+020271ac: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+020271b0: tbz      w0, #0, #0x20271d4
+020271b4: mov      w0, #0x5875
+020271b8: mov      x1, xzr
+020271bc: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+020271c0: cbz      x0, #0x202734c
+020271c4: mov      x1, x19
+020271c8: mov      x2, xzr
+020271cc: bl       #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+020271d0: b        #0x2027484
+020271d4: adrp     x21, #0x3305000
+020271d8: ldr      x21, [x21, #0xef8]
+020271dc: ldr      x0, [x21]
+020271e0: ldr      w8, [x0, #0xe0]
+020271e4: cbnz     w8, #0x20271f0
+020271e8: bl       #0x137319c
+020271ec: ldr      x0, [x21]
+020271f0: ldr      x8, [x0, #0xb8]
+020271f4: ldrb     w8, [x8, #8]
+020271f8: cbz      w8, #0x2027484
+020271fc: ldr      x8, [x19, #0x30]
+02027200: cbz      x8, #0x202734c
+02027204: ldr      w8, [x8, #0x24]
+02027208: cbz      w8, #0x2027484
+0202720c: mov      x0, x19
+02027210: bl       #0x2026cb4 ; CenturyGame.GameFramework.VisibleControllerMgr$$get_MainCamera
+02027214: adrp     x8, #0x32be000
+02027218: ldr      x8, [x8, #0x598]
+0202721c: mov      x20, x0
+02027220: ldr      x8, [x8]
+02027224: ldr      w9, [x8, #0xe0]
+02027228: cbnz     w9, #0x2027234
+0202722c: mov      x0, x8
+02027230: bl       #0x137319c
+02027234: mov      x0, x20
+02027238: mov      x1, xzr
+0202723c: mov      x2, xzr
+02027240: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+02027244: tbnz     w0, #0, #0x2027484
+02027248: ldr      x0, [x19, #0x28]
+0202724c: cbz      x0, #0x202734c
+02027250: adrp     x8, #0x3305000
+02027254: ldr      x8, [x8, #0xec0]
+02027258: ldr      x1, [x8]
+0202725c: bl       #0x25ddd14 ; System.Collections.Generic.Dictionary<int, object>$$get_Count
+02027260: adrp     x8, #0x858000
+02027264: ldr      s1, [x8, #0x41c]
+02027268: scvtf    s0, w0
+0202726c: mov      w8, #0x7f800000
+02027270: fmov     s2, w8
+02027274: fmul     s0, s0, s1
+02027278: mov      w9, #-0xffffffff80000000
+0202727c: ldr      x0, [x19, #0x30]
+02027280: fcvtzs   w8, s0
+02027284: fcmp     s0, s2
+02027288: csel     w8, w9, w8, eq
+0202728c: cmp      w8, #0xf
+02027290: mov      w9, #0xf
+02027294: csel     w8, w8, w9, gt
+02027298: cbz      x0, #0x202734c
+0202729c: ldr      w9, [x0, #0x24]
+020272a0: cmp      w8, w9
+020272a4: csel     w22, w8, w9, lt
+020272a8: cmp      w22, #1
+020272ac: b.lt     #0x2027350
+020272b0: adrp     x23, #0x3304000
+020272b4: adrp     x24, #0x3305000
+020272b8: adrp     x25, #0x3304000
+020272bc: adrp     x26, #0x3305000
+020272c0: adrp     x27, #0x3304000
+020272c4: ldr      x23, [x23, #0x9a0]
+020272c8: ldr      x24, [x24, #0xeb8]
+020272cc: ldr      x25, [x25, #0x9a8]
+020272d0: ldr      x26, [x26, #0xee0]
+020272d4: ldr      x27, [x27, #0x9b0]
+020272d8: ldr      w1, [x0, #0x1c]
+020272dc: ldr      x2, [x23]
+020272e0: bl       #0x28f87b4 ; CenturyGame.Framework.LiteLinkList<int>$$GetSlot
+020272e4: ldr      x8, [x19, #0x28]
+020272e8: cbz      x8, #0x202734c
+020272ec: ldr      w1, [x0]
+020272f0: ldr      x3, [x24]
+020272f4: add      x2, sp, #0x68
+020272f8: mov      x0, x8
+020272fc: bl       #0x25dfa34 ; System.Collections.Generic.Dictionary<int, object>$$TryGetValue
+02027300: ldr      x8, [x19, #0x30]
+02027304: cbz      x8, #0x202734c
+02027308: tbz      w0, #0, #0x2027330
+0202730c: ldr      x1, [x25]
+02027310: mov      x0, x8
+02027314: bl       #0x28f8948 ; CenturyGame.Framework.LiteLinkList<int>$$MoveHeadToTail
+02027318: ldr      x0, [x19, #0x38]
+0202731c: cbz      x0, #0x202734c
+02027320: ldr      x1, [sp, #0x68]
+02027324: ldr      x2, [x26]
+02027328: bl       #0x27529bc ; System.Collections.Generic.HashSet<object>$$Add
+0202732c: b        #0x202733c
+02027330: ldr      x1, [x27]
+02027334: mov      x0, x8
+02027338: bl       #0x28f8874 ; CenturyGame.Framework.LiteLinkList<int>$$RemoveHead
+0202733c: subs     w22, w22, #1
+02027340: b.eq     #0x2027350
+02027344: ldr      x0, [x19, #0x30]
+02027348: cbnz     x0, #0x20272d8
+0202734c: bl       #0x13732c0
+02027350: ldr      x0, [x21]
+02027354: ldr      w8, [x0, #0xe0]
+02027358: cbnz     w8, #0x2027364
+0202735c: bl       #0x137319c
+02027360: ldr      x0, [x21]
+02027364: ldr      x8, [x0, #0xb8]
+02027368: mov      x0, x20
+0202736c: mov      x2, xzr
+02027370: ldr      x1, [x8]
+02027374: bl       #0x30284d0 ; UnityEngine.GeometryUtility$$CalculateFrustumPlanes
+02027378: ldr      x0, [x19, #0x38]
+0202737c: cbz      x0, #0x202734c
+02027380: adrp     x8, #0x3305000
+02027384: ldr      x8, [x8, #0xef0]
+02027388: ldr      x1, [x8]
+0202738c: add      x8, sp, #0x18
+02027390: bl       #0x2752340 ; System.Collections.Generic.HashSet<object>$$GetEnumerator
+02027394: ldur     q0, [sp, #0x18]
+02027398: ldr      x8, [sp, #0x28]
+0202739c: adrp     x22, #0x3305000
+020273a0: str      q0, [sp, #0x50]
+020273a4: str      x8, [sp, #0x60]
+020273a8: ldr      x22, [x22, #0xed0]
+020273ac: ldr      x1, [x22]
+020273b0: add      x0, sp, #0x50
+020273b4: bl       #0x26a9f70 ; System.Collections.Generic.HashSet.Enumerator<object>$$MoveNext
+020273b8: tbz      w0, #0, #0x2027458
+020273bc: ldr      x20, [sp, #0x60]
+020273c0: cbz      x20, #0x20274a0
+020273c4: add      x8, sp, #0x18
+020273c8: mov      x0, x20
+020273cc: mov      x1, xzr
+020273d0: bl       #0x164f2f4
+020273d4: ldur     q0, [sp, #0x18]
+020273d8: ldr      x8, [sp, #0x28]
+020273dc: ldr      x0, [x21]
+020273e0: str      q0, [sp, #0x30]
+020273e4: str      x8, [sp, #0x40]
+020273e8: ldr      w8, [x0, #0xe0]
+020273ec: cbnz     w8, #0x20273f8
+020273f0: bl       #0x137319c
+020273f4: ldr      x0, [x21]
+020273f8: ldr      x8, [x0, #0xb8]
+020273fc: ldr      q0, [sp, #0x30]
+02027400: ldr      x9, [sp, #0x40]
+02027404: ldr      x0, [x8]
+02027408: str      q0, [sp]
+0202740c: str      x9, [sp, #0x10]
+02027410: mov      x1, sp
+02027414: mov      x2, xzr
+02027418: bl       #0x3028714 ; UnityEngine.GeometryUtility$$TestPlanesAABB
+0202741c: tbz      w0, #0, #0x202743c
+02027420: mov      x0, x20
+02027424: bl       #0x2025dcc ; CenturyGame.GameFramework.VisibleController$$get_isVisible
+02027428: tbnz     w0, #0, #0x20273ac
+0202742c: mov      w1, #1
+02027430: mov      x0, x20
+02027434: bl       #0x20262e4 ; CenturyGame.GameFramework.VisibleController$$SetVisible
+02027438: b        #0x20273ac
+0202743c: mov      x0, x20
+02027440: bl       #0x2025dcc ; CenturyGame.GameFramework.VisibleController$$get_isVisible
+02027444: tbz      w0, #0, #0x20273ac
+02027448: mov      x0, x20
+0202744c: mov      w1, wzr
+02027450: bl       #0x20262e4 ; CenturyGame.GameFramework.VisibleController$$SetVisible
+02027454: b        #0x20273ac
+02027458: adrp     x8, #0x3305000
+0202745c: ldr      x8, [x8, #0xec8]
+02027460: add      x0, sp, #0x50
+02027464: ldr      x1, [x8]
+02027468: bl       #0x26a9f6c ; System.Collections.Generic.HashSet.Enumerator<object>$$Dispose
+0202746c: ldr      x0, [x19, #0x38]
+02027470: cbz      x0, #0x202734c
+02027474: adrp     x8, #0x3305000
+02027478: ldr      x8, [x8, #0xee8]
+0202747c: ldr      x1, [x8]
+02027480: bl       #0x2751e6c ; System.Collections.Generic.HashSet<object>$$Clear
+02027484: ldp      x20, x19, [sp, #0xb0]
+02027488: ldp      x22, x21, [sp, #0xa0]
+0202748c: ldp      x24, x23, [sp, #0x90]
+02027490: ldp      x26, x25, [sp, #0x80]
+02027494: ldp      x30, x27, [sp, #0x70]
+02027498: add      sp, sp, #0xc0
+0202749c: ret      
+020274a0: bl       #0x13732c0
+020274a4: b        #0x20274c4
+020274a8: b        #0x20274c4
+020274ac: b        #0x20274c4
+020274b0: b        #0x20274c4
+020274b4: b        #0x20274c4
+020274b8: b        #0x20274c4
+020274bc: b        #0x20274c4
+020274c0: b        #0x20274c4
+020274c4: mov      x20, x0
+020274c8: cmp      w1, #1
+020274cc: b.ne     #0x2027500
+020274d0: mov      x0, x20
+020274d4: bl       #0x3132280
+020274d8: ldr      x21, [x0]
+020274dc: bl       #0x3132290
+020274e0: adrp     x8, #0x3305000
+020274e4: ldr      x8, [x8, #0xec8]
+020274e8: add      x0, sp, #0x50
+020274ec: ldr      x1, [x8]
+020274f0: bl       #0x26a9f6c ; System.Collections.Generic.HashSet.Enumerator<object>$$Dispose
+020274f4: cbz      x21, #0x202746c
+020274f8: mov      x0, x21
+020274fc: bl       #0x13732b8
+02027500: mov      x21, xzr
+02027504: b        #0x202750c
+02027508: mov      x20, x0
+0202750c: adrp     x8, #0x3305000
+02027510: ldr      x8, [x8, #0xec8]
+02027514: ldr      x1, [x8]
+02027518: add      x0, sp, #0x50
+0202751c: bl       #0x26a9f6c ; System.Collections.Generic.HashSet.Enumerator<object>$$Dispose
+02027520: cbnz     x21, #0x202752c
+02027524: mov      x0, x20
+02027528: bl       #0x1483b3c
+0202752c: mov      x0, x21
+02027530: bl       #0x13732b8
+02027534: bl       #0x1131178

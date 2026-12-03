@@ -1,0 +1,39 @@
+CenturyGame.GameFramework.VisibleController$$Awake
+void CenturyGame_GameFramework_VisibleController__Awake (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);
+0x2026208 .. 0x2026298
+02026208: str      x30, [sp, #-0x20]!
+0202620c: stp      x20, x19, [sp, #0x10]
+02026210: adrp     x20, #0x34ed000
+02026214: ldrb     w8, [x20, #0x985]
+02026218: mov      x19, x0
+0202621c: tbnz     w8, #0, #0x2026234
+02026220: adrp     x0, #0x32c1000
+02026224: ldr      x0, [x0, #0x4c8]
+02026228: bl       #0x1373024
+0202622c: mov      w8, #1
+02026230: strb     w8, [x20, #0x985]
+02026234: mov      w0, #0x586d
+02026238: mov      x1, xzr
+0202623c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02026240: tbz      w0, #0, #0x2026268
+02026244: mov      w0, #0x586d
+02026248: mov      x1, xzr
+0202624c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02026250: cbz      x0, #0x2026294
+02026254: mov      x1, x19
+02026258: ldp      x20, x19, [sp, #0x10]
+0202625c: mov      x2, xzr
+02026260: ldr      x30, [sp], #0x20
+02026264: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+02026268: adrp     x8, #0x32c1000
+0202626c: ldr      x8, [x8, #0x4c8]
+02026270: mov      x0, x19
+02026274: ldr      x1, [x8]
+02026278: bl       #0x255afc0 ; UnityEngine.Component$$GetComponent<object>
+0202627c: str      x0, [x19, #0x38]!
+02026280: mov      x1, x0
+02026284: mov      x0, x19
+02026288: ldp      x20, x19, [sp, #0x10]
+0202628c: ldr      x30, [sp], #0x20
+02026290: b        #0x1372fd0
+02026294: bl       #0x13732c0

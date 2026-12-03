@@ -1,0 +1,81 @@
+CenturyGame.GameFramework.AvatarRigBoneGroup$$.ctor
+void CenturyGame_GameFramework_AvatarRigBoneGroup___ctor (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);
+0x1ffb738 .. 0x1ffb870
+01ffb738: str      x30, [sp, #-0x50]!
+01ffb73c: stp      x26, x25, [sp, #0x10]
+01ffb740: stp      x24, x23, [sp, #0x20]
+01ffb744: stp      x22, x21, [sp, #0x30]
+01ffb748: stp      x20, x19, [sp, #0x40]
+01ffb74c: adrp     x26, #0x34ed000
+01ffb750: adrp     x25, #0x32bf000
+01ffb754: adrp     x20, #0x32bf000
+01ffb758: adrp     x24, #0x3304000
+01ffb75c: adrp     x23, #0x3304000
+01ffb760: adrp     x22, #0x3304000
+01ffb764: adrp     x21, #0x3304000
+01ffb768: ldr      x25, [x25, #0x118]
+01ffb76c: ldrb     w8, [x26, #0x7ee]
+01ffb770: ldr      x20, [x20, #0x120]
+01ffb774: ldr      x24, [x24, #0xef8]
+01ffb778: ldr      x23, [x23, #0xf00]
+01ffb77c: ldr      x22, [x22, #0xf08]
+01ffb780: ldr      x21, [x21, #0xf10]
+01ffb784: mov      x19, x0
+01ffb788: tbnz     w8, #0, #0x1ffb7dc
+01ffb78c: adrp     x0, #0x3304000
+01ffb790: ldr      x0, [x0, #0xf00]
+01ffb794: bl       #0x1373024
+01ffb798: adrp     x0, #0x3304000
+01ffb79c: ldr      x0, [x0, #0xf10]
+01ffb7a0: bl       #0x1373024
+01ffb7a4: adrp     x0, #0x3304000
+01ffb7a8: ldr      x0, [x0, #0xef8]
+01ffb7ac: bl       #0x1373024
+01ffb7b0: adrp     x0, #0x3304000
+01ffb7b4: ldr      x0, [x0, #0xf08]
+01ffb7b8: bl       #0x1373024
+01ffb7bc: adrp     x0, #0x32bf000
+01ffb7c0: ldr      x0, [x0, #0x120]
+01ffb7c4: bl       #0x1373024
+01ffb7c8: adrp     x0, #0x32bf000
+01ffb7cc: ldr      x0, [x0, #0x118]
+01ffb7d0: bl       #0x1373024
+01ffb7d4: mov      w8, #1
+01ffb7d8: strb     w8, [x26, #0x7ee]
+01ffb7dc: mov      w8, #3
+01ffb7e0: str      w8, [x19, #0x18]
+01ffb7e4: ldr      x0, [x25]
+01ffb7e8: bl       #0x13732b0
+01ffb7ec: ldr      x1, [x20]
+01ffb7f0: mov      x20, x0
+01ffb7f4: bl       #0x28202a8 ; System.Collections.Generic.List<int>$$.ctor
+01ffb7f8: mov      x0, x19
+01ffb7fc: str      x20, [x0, #0x28]!
+01ffb800: mov      x1, x20
+01ffb804: bl       #0x1372fd0
+01ffb808: ldr      x0, [x24]
+01ffb80c: bl       #0x13732b0
+01ffb810: ldr      x1, [x23]
+01ffb814: mov      x20, x0
+01ffb818: bl       #0x2614018 ; System.Collections.Generic.Dictionary<object, object>$$.ctor
+01ffb81c: mov      x0, x19
+01ffb820: str      x20, [x0, #0x30]!
+01ffb824: mov      x1, x20
+01ffb828: bl       #0x1372fd0
+01ffb82c: ldr      x0, [x22]
+01ffb830: bl       #0x13732b0
+01ffb834: ldr      x1, [x21]
+01ffb838: mov      x20, x0
+01ffb83c: bl       #0x25dd674 ; System.Collections.Generic.Dictionary<int, object>$$.ctor
+01ffb840: mov      x0, x19
+01ffb844: str      x20, [x0, #0x38]!
+01ffb848: mov      x1, x20
+01ffb84c: bl       #0x1372fd0
+01ffb850: mov      x0, x19
+01ffb854: ldp      x20, x19, [sp, #0x40]
+01ffb858: ldp      x22, x21, [sp, #0x30]
+01ffb85c: ldp      x24, x23, [sp, #0x20]
+01ffb860: ldp      x26, x25, [sp, #0x10]
+01ffb864: mov      x1, xzr
+01ffb868: ldr      x30, [sp], #0x50
+01ffb86c: b        #0x2de1824 ; System.Object$$.ctor

@@ -1,0 +1,21 @@
+CenturyGame.GameFramework.AvatarRig$$get_BoneOffsets
+System_Int32_array* CenturyGame_GameFramework_AvatarRig__get_BoneOffsets (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff85d4 .. 0x1ff861c
+01ff85d4: stp      x30, x19, [sp, #-0x10]!
+01ff85d8: mov      x19, x0
+01ff85dc: mov      w0, #0x56a2
+01ff85e0: mov      x1, xzr
+01ff85e4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff85e8: tbz      w0, #0, #0x1ff860c
+01ff85ec: mov      w0, #0x56a2
+01ff85f0: mov      x1, xzr
+01ff85f4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff85f8: cbz      x0, #0x1ff8618
+01ff85fc: mov      x1, x19
+01ff8600: mov      x2, xzr
+01ff8604: ldp      x30, x19, [sp], #0x10
+01ff8608: b        #0x2117734 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_28
+01ff860c: ldr      x0, [x19, #0xb8]
+01ff8610: ldp      x30, x19, [sp], #0x10
+01ff8614: ret      
+01ff8618: bl       #0x13732c0

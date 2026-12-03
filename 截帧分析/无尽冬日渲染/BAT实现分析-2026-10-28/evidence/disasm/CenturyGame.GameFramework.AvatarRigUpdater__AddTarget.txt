@@ -1,0 +1,74 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$AddTarget
+void CenturyGame_GameFramework_AvatarRigUpdater__AddTarget (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_IAvatarRig_o* target, const MethodInfo* method);
+0x1ff8e78 .. 0x1ff8f94
+01ff8e78: stp      x30, x21, [sp, #-0x20]!
+01ff8e7c: stp      x20, x19, [sp, #0x10]
+01ff8e80: adrp     x21, #0x34ed000
+01ff8e84: ldrb     w8, [x21, #0x803]
+01ff8e88: mov      x20, x1
+01ff8e8c: mov      x19, x0
+01ff8e90: tbnz     w8, #0, #0x1ff8ec0
+01ff8e94: adrp     x0, #0x32c6000
+01ff8e98: ldr      x0, [x0, #0xe78]
+01ff8e9c: bl       #0x1373024
+01ff8ea0: adrp     x0, #0x3304000
+01ff8ea4: ldr      x0, [x0, #0xdf8]
+01ff8ea8: bl       #0x1373024
+01ff8eac: adrp     x0, #0x3304000
+01ff8eb0: ldr      x0, [x0, #0xe00]
+01ff8eb4: bl       #0x1373024
+01ff8eb8: mov      w8, #1
+01ff8ebc: strb     w8, [x21, #0x803]
+01ff8ec0: mov      w0, #0x56a9
+01ff8ec4: mov      x1, xzr
+01ff8ec8: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff8ecc: tbz      w0, #0, #0x1ff8ef8
+01ff8ed0: mov      w0, #0x56a9
+01ff8ed4: mov      x1, xzr
+01ff8ed8: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff8edc: cbz      x0, #0x1ff8f90
+01ff8ee0: mov      x1, x19
+01ff8ee4: mov      x2, x20
+01ff8ee8: ldp      x20, x19, [sp, #0x10]
+01ff8eec: mov      x3, xzr
+01ff8ef0: ldp      x30, x21, [sp], #0x20
+01ff8ef4: b        #0x2116030 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_1
+01ff8ef8: ldr      x0, [x19, #0x10]
+01ff8efc: cbz      x0, #0x1ff8f90
+01ff8f00: adrp     x8, #0x3304000
+01ff8f04: ldr      x8, [x8, #0xe00]
+01ff8f08: mov      x1, x20
+01ff8f0c: ldr      x2, [x8]
+01ff8f10: bl       #0x2751ecc ; System.Collections.Generic.HashSet<object>$$Contains
+01ff8f14: tbz      w0, #0, #0x1ff8f24
+01ff8f18: ldp      x20, x19, [sp, #0x10]
+01ff8f1c: ldp      x30, x21, [sp], #0x20
+01ff8f20: ret      
+01ff8f24: ldr      x0, [x19, #0x10]
+01ff8f28: cbz      x0, #0x1ff8f90
+01ff8f2c: adrp     x8, #0x3304000
+01ff8f30: ldr      x8, [x8, #0xdf8]
+01ff8f34: mov      x1, x20
+01ff8f38: ldr      x2, [x8]
+01ff8f3c: bl       #0x27529bc ; System.Collections.Generic.HashSet<object>$$Add
+01ff8f40: cbz      x20, #0x1ff8f64
+01ff8f44: adrp     x8, #0x32c6000
+01ff8f48: ldr      x8, [x8, #0xe78]
+01ff8f4c: ldr      x9, [x20]
+01ff8f50: ldr      x8, [x8]
+01ff8f54: ldrb     w11, [x9, #0x130]
+01ff8f58: ldrb     w10, [x8, #0x130]
+01ff8f5c: cmp      w11, w10
+01ff8f60: b.hs     #0x1ff8f6c
+01ff8f64: mov      x1, xzr
+01ff8f68: b        #0x1ff8f80
+01ff8f6c: ldr      x9, [x9, #0xc8]
+01ff8f70: add      x9, x9, x10, lsl #3
+01ff8f74: ldur     x9, [x9, #-8]
+01ff8f78: cmp      x9, x8
+01ff8f7c: csel     x1, x20, xzr, eq
+01ff8f80: mov      x0, x19
+01ff8f84: ldp      x20, x19, [sp, #0x10]
+01ff8f88: ldp      x30, x21, [sp], #0x20
+01ff8f8c: b        #0x1ffdf7c ; CenturyGame.GameFramework.AvatarRigUpdater$$AddTargetBone
+01ff8f90: bl       #0x13732c0

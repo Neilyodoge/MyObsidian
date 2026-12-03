@@ -1,0 +1,99 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$UpdateAvatar
+void CenturyGame_GameFramework_AvatarRigUpdater__UpdateAvatar (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, float dt, const MethodInfo* method);
+0x1ffe364 .. 0x1ffe4e4
+01ffe364: sub      sp, sp, #0x50
+01ffe368: str      d8, [sp, #0x20]
+01ffe36c: stp      x30, x21, [sp, #0x30]
+01ffe370: stp      x20, x19, [sp, #0x40]
+01ffe374: adrp     x20, #0x34ed000
+01ffe378: ldrb     w8, [x20, #0x805]
+01ffe37c: mov      v8.16b, v0.16b
+01ffe380: mov      x19, x0
+01ffe384: tbnz     w8, #0, #0x1ffe3cc
+01ffe388: adrp     x0, #0x3305000
+01ffe38c: ldr      x0, [x0, #0x88]
+01ffe390: bl       #0x1373024
+01ffe394: adrp     x0, #0x3305000
+01ffe398: ldr      x0, [x0, #0x90]
+01ffe39c: bl       #0x1373024
+01ffe3a0: adrp     x0, #0x3305000
+01ffe3a4: ldr      x0, [x0, #0x98]
+01ffe3a8: bl       #0x1373024
+01ffe3ac: adrp     x0, #0x3305000
+01ffe3b0: ldr      x0, [x0, #0xa0]
+01ffe3b4: bl       #0x1373024
+01ffe3b8: adrp     x0, #0x3305000
+01ffe3bc: ldr      x0, [x0, #0xa8]
+01ffe3c0: bl       #0x1373024
+01ffe3c4: mov      w8, #1
+01ffe3c8: strb     w8, [x20, #0x805]
+01ffe3cc: mov      w0, #0x56cf
+01ffe3d0: mov      x1, xzr
+01ffe3d4: stp      xzr, xzr, [sp, #8]
+01ffe3d8: str      xzr, [sp, #0x18]
+01ffe3dc: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffe3e0: tbz      w0, #0, #0x1ffe408
+01ffe3e4: mov      w0, #0x56cf
+01ffe3e8: mov      x1, xzr
+01ffe3ec: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffe3f0: cbz      x0, #0x1ffe4e0
+01ffe3f4: mov      x1, x19
+01ffe3f8: mov      v0.16b, v8.16b
+01ffe3fc: mov      x2, xzr
+01ffe400: bl       #0x211634c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_5
+01ffe404: b        #0x1ffe4cc
+01ffe408: ldr      x0, [x19, #0x10]
+01ffe40c: cbz      x0, #0x1ffe4e0
+01ffe410: adrp     x8, #0x3305000
+01ffe414: ldr      x8, [x8, #0xa0]
+01ffe418: ldr      x1, [x8]
+01ffe41c: add      x8, sp, #8
+01ffe420: bl       #0x2752340 ; System.Collections.Generic.HashSet<object>$$GetEnumerator
+01ffe424: adrp     x20, #0x3305000
+01ffe428: ldr      x20, [x20, #0x90]
+01ffe42c: add      x0, sp, #8
+01ffe430: ldr      x1, [x20]
+01ffe434: bl       #0x26a9f70 ; System.Collections.Generic.HashSet.Enumerator<object>$$MoveNext
+01ffe438: tbz      w0, #0, #0x1ffe4b8
+01ffe43c: adrp     x21, #0x3305000
+01ffe440: ldr      x21, [x21, #0xa8]
+01ffe444: ldr      x19, [sp, #0x18]
+01ffe448: cbz      x19, #0x1ffe4a8
+01ffe44c: ldr      x8, [x19]
+01ffe450: ldr      x1, [x21]
+01ffe454: ldrh     w9, [x8, #0x12e]
+01ffe458: cbz      x9, #0x1ffe47c
+01ffe45c: ldr      x10, [x8, #0xb0]
+01ffe460: add      x10, x10, #8
+01ffe464: ldur     x11, [x10, #-8]
+01ffe468: cmp      x11, x1
+01ffe46c: b.eq     #0x1ffe48c
+01ffe470: subs     x9, x9, #1
+01ffe474: add      x10, x10, #0x10
+01ffe478: b.ne     #0x1ffe464
+01ffe47c: mov      x0, x19
+01ffe480: mov      w2, wzr
+01ffe484: bl       #0x13df77c
+01ffe488: b        #0x1ffe498
+01ffe48c: ldrsw    x9, [x10]
+01ffe490: add      x8, x8, x9, lsl #4
+01ffe494: add      x0, x8, #0x138
+01ffe498: ldp      x8, x1, [x0]
+01ffe49c: mov      x0, x19
+01ffe4a0: mov      v0.16b, v8.16b
+01ffe4a4: blr      x8
+01ffe4a8: ldr      x1, [x20]
+01ffe4ac: add      x0, sp, #8
+01ffe4b0: bl       #0x26a9f70 ; System.Collections.Generic.HashSet.Enumerator<object>$$MoveNext
+01ffe4b4: tbnz     w0, #0, #0x1ffe444
+01ffe4b8: adrp     x8, #0x3305000
+01ffe4bc: ldr      x8, [x8, #0x88]
+01ffe4c0: add      x0, sp, #8
+01ffe4c4: ldr      x1, [x8]
+01ffe4c8: bl       #0x26a9f6c ; System.Collections.Generic.HashSet.Enumerator<object>$$Dispose
+01ffe4cc: ldp      x20, x19, [sp, #0x40]
+01ffe4d0: ldp      x30, x21, [sp, #0x30]
+01ffe4d4: ldr      d8, [sp, #0x20]
+01ffe4d8: add      sp, sp, #0x50
+01ffe4dc: ret      
+01ffe4e0: bl       #0x13732c0

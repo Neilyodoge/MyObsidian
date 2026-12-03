@@ -1,0 +1,218 @@
+CenturyGame.GameFramework.AvatarRig$$RefreshBoneTransform
+void CenturyGame_GameFramework_AvatarRig__RefreshBoneTransform (CenturyGame_GameFramework_AvatarRig_o* __this, UnityEngine_Transform_o* bone, int32_t x, int32_t y, const MethodInfo* method);
+0x1ffa5d8 .. 0x1ffa934
+01ffa5d8: sub      sp, sp, #0x80
+01ffa5dc: stp      d15, d14, [sp, #0x10]
+01ffa5e0: stp      d13, d12, [sp, #0x20]
+01ffa5e4: stp      d11, d10, [sp, #0x30]
+01ffa5e8: stp      d9, d8, [sp, #0x40]
+01ffa5ec: stp      x30, x23, [sp, #0x50]
+01ffa5f0: stp      x22, x21, [sp, #0x60]
+01ffa5f4: stp      x20, x19, [sp, #0x70]
+01ffa5f8: adrp     x23, #0x34ed000
+01ffa5fc: ldrb     w8, [x23, #0x7e5]
+01ffa600: mov      w21, w3
+01ffa604: mov      w22, w2
+01ffa608: mov      x19, x1
+01ffa60c: mov      x20, x0
+01ffa610: tbnz     w8, #0, #0x1ffa628
+01ffa614: adrp     x0, #0x32be000
+01ffa618: ldr      x0, [x0, #0x598]
+01ffa61c: bl       #0x1373024
+01ffa620: mov      w8, #1
+01ffa624: strb     w8, [x23, #0x7e5]
+01ffa628: mov      w0, #0x6ad
+01ffa62c: mov      x1, xzr
+01ffa630: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa634: tbz      w0, #0, #0x1ffa680
+01ffa638: mov      w0, #0x6ad
+01ffa63c: mov      x1, xzr
+01ffa640: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa644: cbz      x0, #0x1ffa930
+01ffa648: mov      x1, x20
+01ffa64c: mov      x2, x19
+01ffa650: mov      w3, w22
+01ffa654: mov      w4, w21
+01ffa658: ldp      x20, x19, [sp, #0x70]
+01ffa65c: ldp      x22, x21, [sp, #0x60]
+01ffa660: ldp      x30, x23, [sp, #0x50]
+01ffa664: ldp      d9, d8, [sp, #0x40]
+01ffa668: ldp      d11, d10, [sp, #0x30]
+01ffa66c: ldp      d13, d12, [sp, #0x20]
+01ffa670: ldp      d15, d14, [sp, #0x10]
+01ffa674: mov      x5, xzr
+01ffa678: add      sp, sp, #0x80
+01ffa67c: b        #0x2129414 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_331
+01ffa680: ldr      x8, [x20, #0x20]
+01ffa684: cbz      x8, #0x1ffa930
+01ffa688: adrp     x9, #0x32be000
+01ffa68c: ldr      x9, [x9, #0x598]
+01ffa690: ldr      x23, [x8, #0x18]
+01ffa694: ldr      x0, [x9]
+01ffa698: ldr      w9, [x0, #0xe0]
+01ffa69c: cbnz     w9, #0x1ffa6a4
+01ffa6a0: bl       #0x137319c
+01ffa6a4: mov      x0, x23
+01ffa6a8: mov      x1, xzr
+01ffa6ac: mov      x2, xzr
+01ffa6b0: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+01ffa6b4: tbz      w0, #0, #0x1ffa6dc
+01ffa6b8: ldp      x20, x19, [sp, #0x70]
+01ffa6bc: ldp      x22, x21, [sp, #0x60]
+01ffa6c0: ldp      x30, x23, [sp, #0x50]
+01ffa6c4: ldp      d9, d8, [sp, #0x40]
+01ffa6c8: ldp      d11, d10, [sp, #0x30]
+01ffa6cc: ldp      d13, d12, [sp, #0x20]
+01ffa6d0: ldp      d15, d14, [sp, #0x10]
+01ffa6d4: add      sp, sp, #0x80
+01ffa6d8: ret      
+01ffa6dc: cbz      x23, #0x1ffa930
+01ffa6e0: mov      x0, x23
+01ffa6e4: mov      w1, w22
+01ffa6e8: mov      w2, w21
+01ffa6ec: mov      x3, xzr
+01ffa6f0: bl       #0x304fac4 ; UnityEngine.Texture2D$$GetPixel
+01ffa6f4: add      w1, w22, #1
+01ffa6f8: mov      x0, x23
+01ffa6fc: mov      w2, w21
+01ffa700: mov      x3, xzr
+01ffa704: str      s0, [sp, #0xc]
+01ffa708: mov      v11.16b, v1.16b
+01ffa70c: mov      v12.16b, v2.16b
+01ffa710: mov      v15.16b, v3.16b
+01ffa714: bl       #0x304fac4 ; UnityEngine.Texture2D$$GetPixel
+01ffa718: add      w1, w22, #2
+01ffa71c: mov      x0, x23
+01ffa720: mov      w2, w21
+01ffa724: mov      x3, xzr
+01ffa728: str      s0, [sp, #8]
+01ffa72c: mov      v13.16b, v1.16b
+01ffa730: mov      v14.16b, v2.16b
+01ffa734: mov      v10.16b, v3.16b
+01ffa738: bl       #0x304fac4 ; UnityEngine.Texture2D$$GetPixel
+01ffa73c: str      s0, [sp, #4]
+01ffa740: stp      s15, s10, [x20, #0xd8]
+01ffa744: str      s3, [x20, #0xe0]
+01ffa748: cbz      x19, #0x1ffa930
+01ffa74c: mov      v8.16b, v1.16b
+01ffa750: mov      v9.16b, v2.16b
+01ffa754: mov      x0, x19
+01ffa758: mov      v0.16b, v15.16b
+01ffa75c: mov      v1.16b, v10.16b
+01ffa760: mov      v2.16b, v3.16b
+01ffa764: mov      x1, xzr
+01ffa768: bl       #0x30727e0 ; UnityEngine.Transform$$set_localPosition
+01ffa76c: mov      v0.16b, v12.16b
+01ffa770: mov      v1.16b, v14.16b
+01ffa774: mov      v2.16b, v9.16b
+01ffa778: mov      v3.16b, v11.16b
+01ffa77c: mov      v4.16b, v13.16b
+01ffa780: mov      v5.16b, v8.16b
+01ffa784: mov      x0, xzr
+01ffa788: stp      s11, s13, [x20, #0xd8]
+01ffa78c: stp      s8, s12, [x20, #0xe0]
+01ffa790: stp      s14, s9, [x20, #0xe8]
+01ffa794: bl       #0x305c9b4 ; UnityEngine.Quaternion$$LookRotation
+01ffa798: mov      x0, x19
+01ffa79c: mov      x1, xzr
+01ffa7a0: bl       #0x3073afc ; UnityEngine.Transform$$set_localRotation
+01ffa7a4: adrp     x22, #0x34e8000
+01ffa7a8: ldrb     w8, [x22, #0x627]
+01ffa7ac: cbnz     w8, #0x1ffa7c4
+01ffa7b0: adrp     x0, #0x32be000
+01ffa7b4: ldr      x0, [x0, #0x958]
+01ffa7b8: bl       #0x1373024
+01ffa7bc: mov      w8, #1
+01ffa7c0: strb     w8, [x22, #0x627]
+01ffa7c4: adrp     x21, #0x32be000
+01ffa7c8: ldr      x21, [x21, #0x958]
+01ffa7cc: ldp      s10, s9, [x20, #0xe4]
+01ffa7d0: ldr      s8, [x20, #0xec]
+01ffa7d4: ldr      x0, [x21]
+01ffa7d8: ldr      w8, [x0, #0xe0]
+01ffa7dc: cbz      w8, #0x1ffa800
+01ffa7e0: fmul     s0, s10, s10
+01ffa7e4: fmul     s1, s9, s9
+01ffa7e8: fadd     s0, s0, s1
+01ffa7ec: fmul     s1, s8, s8
+01ffa7f0: fadd     s0, s0, s1
+01ffa7f4: fsqrt    s0, s0
+01ffa7f8: str      s0, [x20, #0xec]
+01ffa7fc: b        #0x1ffa83c
+01ffa800: bl       #0x137319c
+01ffa804: ldrb     w8, [x22, #0x627]
+01ffa808: fmul     s0, s10, s10
+01ffa80c: fmul     s1, s9, s9
+01ffa810: fadd     s0, s0, s1
+01ffa814: fmul     s1, s8, s8
+01ffa818: fadd     s0, s0, s1
+01ffa81c: fsqrt    s0, s0
+01ffa820: str      s0, [x20, #0xec]
+01ffa824: cbnz     w8, #0x1ffa83c
+01ffa828: adrp     x0, #0x32be000
+01ffa82c: ldr      x0, [x0, #0x958]
+01ffa830: bl       #0x1373024
+01ffa834: mov      w8, #1
+01ffa838: strb     w8, [x22, #0x627]
+01ffa83c: ldr      x0, [x21]
+01ffa840: ldp      s10, s9, [x20, #0xd8]
+01ffa844: ldr      s8, [x20, #0xe0]
+01ffa848: ldr      w8, [x0, #0xe0]
+01ffa84c: cbz      w8, #0x1ffa880
+01ffa850: fmul     s0, s10, s10
+01ffa854: fmul     s1, s9, s9
+01ffa858: fmul     s2, s8, s8
+01ffa85c: ldp      s9, s8, [sp, #8]
+01ffa860: ldr      s10, [sp, #4]
+01ffa864: fadd     s0, s0, s1
+01ffa868: fadd     s0, s0, s2
+01ffa86c: fsqrt    s0, s0
+01ffa870: stp      s8, s9, [x20, #0xd8]
+01ffa874: str      s0, [x20, #0xe8]
+01ffa878: str      s10, [x20, #0xe0]
+01ffa87c: b        #0x1ffa8d4
+01ffa880: bl       #0x137319c
+01ffa884: ldrb     w8, [x22, #0x627]
+01ffa888: fmul     s0, s10, s10
+01ffa88c: fmul     s1, s9, s9
+01ffa890: fmul     s2, s8, s8
+01ffa894: ldp      s9, s8, [sp, #8]
+01ffa898: ldr      s10, [sp, #4]
+01ffa89c: fadd     s0, s0, s1
+01ffa8a0: fadd     s0, s0, s2
+01ffa8a4: fsqrt    s0, s0
+01ffa8a8: stp      s8, s9, [x20, #0xd8]
+01ffa8ac: str      s0, [x20, #0xe8]
+01ffa8b0: str      s10, [x20, #0xe0]
+01ffa8b4: cbnz     w8, #0x1ffa8d4
+01ffa8b8: adrp     x0, #0x32be000
+01ffa8bc: ldr      x0, [x0, #0x958]
+01ffa8c0: bl       #0x1373024
+01ffa8c4: mov      w8, #1
+01ffa8c8: strb     w8, [x22, #0x627]
+01ffa8cc: ldp      s8, s9, [x20, #0xd8]
+01ffa8d0: ldr      s10, [x20, #0xe0]
+01ffa8d4: ldr      x0, [x21]
+01ffa8d8: ldr      w8, [x0, #0xe0]
+01ffa8dc: cbnz     w8, #0x1ffa8e4
+01ffa8e0: bl       #0x137319c
+01ffa8e4: fmul     s0, s8, s8
+01ffa8e8: fmul     s3, s9, s9
+01ffa8ec: fadd     s0, s0, s3
+01ffa8f0: fmul     s3, s10, s10
+01ffa8f4: fadd     s0, s0, s3
+01ffa8f8: fsqrt    s0, s0
+01ffa8fc: ldp      s1, s2, [x20, #0xe8]
+01ffa900: str      s0, [x20, #0xe4]
+01ffa904: mov      x0, x19
+01ffa908: ldp      x20, x19, [sp, #0x70]
+01ffa90c: ldp      x22, x21, [sp, #0x60]
+01ffa910: ldp      x30, x23, [sp, #0x50]
+01ffa914: ldp      d9, d8, [sp, #0x40]
+01ffa918: ldp      d11, d10, [sp, #0x30]
+01ffa91c: ldp      d13, d12, [sp, #0x20]
+01ffa920: ldp      d15, d14, [sp, #0x10]
+01ffa924: mov      x1, xzr
+01ffa928: add      sp, sp, #0x80
+01ffa92c: b        #0x3074080 ; UnityEngine.Transform$$set_localScale
+01ffa930: bl       #0x13732c0

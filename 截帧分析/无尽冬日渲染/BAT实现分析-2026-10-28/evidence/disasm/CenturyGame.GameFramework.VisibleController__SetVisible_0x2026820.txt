@@ -1,0 +1,124 @@
+CenturyGame.GameFramework.VisibleController$$SetVisible
+void CenturyGame_GameFramework_VisibleController__SetVisible (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, bool visible, const MethodInfo* method);
+0x2026820 .. 0x2026a04
+02026820: str      x30, [sp, #-0x30]!
+02026824: stp      x22, x21, [sp, #0x10]
+02026828: stp      x20, x19, [sp, #0x20]
+0202682c: adrp     x22, #0x34ed000
+02026830: ldrb     w8, [x22, #0x98b]
+02026834: mov      w19, w2
+02026838: mov      x20, x1
+0202683c: mov      x21, x0
+02026840: tbnz     w8, #0, #0x202687c
+02026844: adrp     x0, #0x32be000
+02026848: ldr      x0, [x0, #0xd88]
+0202684c: bl       #0x1373024 ; 
+02026850: adrp     x0, #0x3305000
+02026854: ldr      x0, [x0, #0xe58]
+02026858: bl       #0x1373024 ; 
+0202685c: adrp     x0, #0x32be000
+02026860: ldr      x0, [x0, #0x598]
+02026864: bl       #0x1373024 ; 
+02026868: adrp     x0, #0x32be000
+0202686c: ldr      x0, [x0, #0xd48]
+02026870: bl       #0x1373024 ; 
+02026874: mov      w8, #1
+02026878: strb     w8, [x22, #0x98b]
+0202687c: mov      w0, #0x1c1f
+02026880: mov      x1, xzr
+02026884: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02026888: tbz      w0, #0, #0x20268bc
+0202688c: mov      w0, #0x1c1f
+02026890: mov      x1, xzr
+02026894: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02026898: cbz      x0, #0x2026a00
+0202689c: and      w3, w19, #1
+020268a0: mov      x1, x21
+020268a4: mov      x2, x20
+020268a8: ldp      x20, x19, [sp, #0x20]
+020268ac: ldp      x22, x21, [sp, #0x10]
+020268b0: mov      x4, xzr
+020268b4: ldr      x30, [sp], #0x30
+020268b8: b        #0x2117134 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_21
+020268bc: adrp     x8, #0x32be000
+020268c0: ldr      x8, [x8, #0x598]
+020268c4: ldr      x0, [x8]
+020268c8: ldr      w8, [x0, #0xe0]
+020268cc: cbnz     w8, #0x20268d4
+020268d0: bl       #0x137319c ; 
+020268d4: mov      x0, x20
+020268d8: mov      x1, xzr
+020268dc: mov      x2, xzr
+020268e0: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+020268e4: tbz      w0, #0, #0x20268f8
+020268e8: ldp      x20, x19, [sp, #0x20]
+020268ec: ldp      x22, x21, [sp, #0x10]
+020268f0: ldr      x30, [sp], #0x30
+020268f4: ret      
+020268f8: adrp     x22, #0x3305000
+020268fc: ldr      x22, [x22, #0xe58]
+02026900: mov      x0, x20
+02026904: ldr      x1, [x22]
+02026908: bl       #0x13731a0 ; 
+0202690c: cbz      x0, #0x2026954
+02026910: ldr      x8, [x0]
+02026914: ldr      x1, [x22]
+02026918: mov      x21, x0
+0202691c: ldrh     w9, [x8, #0x12e]
+02026920: cbz      x9, #0x2026944
+02026924: ldr      x10, [x8, #0xb0]
+02026928: add      x10, x10, #8
+0202692c: ldur     x11, [x10, #-8]
+02026930: cmp      x11, x1
+02026934: b.eq     #0x20269b8
+02026938: subs     x9, x9, #1
+0202693c: add      x10, x10, #0x10
+02026940: b.ne     #0x202692c
+02026944: mov      w2, #1
+02026948: mov      x0, x21
+0202694c: bl       #0x13df77c ; 
+02026950: b        #0x20269c8 ; 
+02026954: cbz      x20, #0x20268e8
+02026958: adrp     x8, #0x32be000
+0202695c: ldr      x8, [x8, #0xd88]
+02026960: ldr      x9, [x8]
+02026964: ldr      x8, [x20]
+02026968: cmp      x8, x9
+0202696c: b.eq     #0x20269e4
+02026970: adrp     x9, #0x32be000
+02026974: ldr      x9, [x9, #0xd48]
+02026978: ldrb     w11, [x8, #0x130]
+0202697c: ldr      x9, [x9]
+02026980: ldrb     w10, [x9, #0x130]
+02026984: cmp      w11, w10
+02026988: b.lo     #0x20268e8
+0202698c: ldr      x8, [x8, #0xc8]
+02026990: add      x8, x8, x10, lsl #3
+02026994: ldur     x8, [x8, #-8]
+02026998: cmp      x8, x9
+0202699c: b.ne     #0x20268e8
+020269a0: mov      x0, x20
+020269a4: mov      x1, xzr
+020269a8: bl       #0x3063894 ; UnityEngine.Component$$get_gameObject
+020269ac: cbz      x0, #0x2026a00
+020269b0: and      w1, w19, #1
+020269b4: b        #0x20269ec ; 
+020269b8: ldr      w9, [x10]
+020269bc: add      w9, w9, #1
+020269c0: add      x8, x8, w9, sxtw #4
+020269c4: add      x0, x8, #0x138
+020269c8: ldp      x3, x2, [x0]
+020269cc: and      w1, w19, #1
+020269d0: mov      x0, x21
+020269d4: ldp      x20, x19, [sp, #0x20]
+020269d8: ldp      x22, x21, [sp, #0x10]
+020269dc: ldr      x30, [sp], #0x30
+020269e0: br       x3
+020269e4: and      w1, w19, #1
+020269e8: mov      x0, x20
+020269ec: ldp      x20, x19, [sp, #0x20]
+020269f0: ldp      x22, x21, [sp, #0x10]
+020269f4: mov      x2, xzr
+020269f8: ldr      x30, [sp], #0x30
+020269fc: b        #0x3065580 ; UnityEngine.GameObject$$SetActive
+02026a00: bl       #0x13732c0 ; 

@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$set_CoPrevNode
+void CenturyGame_GameFramework_AvatarRigUpdater__set_CoPrevNode (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_ICoTimer_o* value, const MethodInfo* method);
+0x1ffe62c .. 0x1ffe634
+01ffe62c: str      x1, [x0, #0x30]!
+01ffe630: b        #0x1372fd0

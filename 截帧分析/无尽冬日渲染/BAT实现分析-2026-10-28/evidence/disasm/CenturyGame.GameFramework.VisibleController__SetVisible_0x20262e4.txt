@@ -1,0 +1,101 @@
+CenturyGame.GameFramework.VisibleController$$SetVisible
+void CenturyGame_GameFramework_VisibleController__SetVisible (CenturyGame_GameFramework_VisibleController_o* __this, bool visible, const MethodInfo* method);
+0x20262e4 .. 0x202646c
+020262e4: sub      sp, sp, #0x60
+020262e8: str      x30, [sp, #0x30]
+020262ec: stp      x22, x21, [sp, #0x40]
+020262f0: stp      x20, x19, [sp, #0x50]
+020262f4: adrp     x21, #0x34ed000
+020262f8: ldrb     w8, [x21, #0x989]
+020262fc: mov      w19, w1
+02026300: mov      x20, x0
+02026304: tbnz     w8, #0, #0x202634c
+02026308: adrp     x0, #0x3305000
+0202630c: ldr      x0, [x0, #0xe10]
+02026310: bl       #0x1373024 ; 
+02026314: adrp     x0, #0x3305000
+02026318: ldr      x0, [x0, #0xe18]
+0202631c: bl       #0x1373024 ; 
+02026320: adrp     x0, #0x3305000
+02026324: ldr      x0, [x0, #0xe20]
+02026328: bl       #0x1373024 ; 
+0202632c: adrp     x0, #0x3305000
+02026330: ldr      x0, [x0, #0xe28]
+02026334: bl       #0x1373024 ; 
+02026338: adrp     x0, #0x3305000
+0202633c: ldr      x0, [x0, #0xe30]
+02026340: bl       #0x1373024 ; 
+02026344: mov      w8, #1
+02026348: strb     w8, [x21, #0x989]
+0202634c: movi     v0.2d, #0000000000000000
+02026350: mov      w0, #0x1c25
+02026354: mov      x1, xzr
+02026358: str      xzr, [sp, #0x20]
+0202635c: stp      q0, q0, [sp]
+02026360: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02026364: tbz      w0, #0, #0x202638c
+02026368: mov      w0, #0x1c25
+0202636c: mov      x1, xzr
+02026370: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02026374: cbz      x0, #0x20263f4
+02026378: and      w2, w19, #1
+0202637c: mov      x1, x20
+02026380: mov      x3, xzr
+02026384: bl       #0x21165d0 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_8
+02026388: b        #0x2026454 ; 
+0202638c: and      w8, w19, #1
+02026390: mov      x0, x20
+02026394: strb     w8, [x20, #0x28]
+02026398: bl       #0x2025b68 ; CenturyGame.GameFramework.VisibleController$$get_IsEnabled
+0202639c: tbz      w0, #0, #0x2026454
+020263a0: ldr      x8, [x20, #0x20]
+020263a4: cbz      x8, #0x20263f4
+020263a8: ldr      x9, [x8, #0x18]
+020263ac: cmp      w9, #1
+020263b0: b.lt     #0x20263f8
+020263b4: and      x9, x9, #0xffffffff
+020263b8: mov      x21, xzr
+020263bc: sub      x22, x9, #1
+020263c0: ldr      w9, [x8, #0x18]
+020263c4: cmp      x21, x9
+020263c8: b.hs     #0x2026468
+020263cc: add      x8, x8, x21, lsl #3
+020263d0: ldr      x1, [x8, #0x20]
+020263d4: and      w2, w19, #1
+020263d8: mov      x0, x20
+020263dc: bl       #0x2026820 ; CenturyGame.GameFramework.VisibleController$$SetVisible
+020263e0: cmp      x22, x21
+020263e4: b.eq     #0x20263f8
+020263e8: ldr      x8, [x20, #0x20]
+020263ec: add      x21, x21, #1
+020263f0: cbnz     x8, #0x20263c0
+020263f4: bl       #0x13732c0 ; 
+020263f8: ldr      x0, [x20, #0x30]
+020263fc: cbz      x0, #0x2026454
+02026400: adrp     x8, #0x3305000
+02026404: ldr      x8, [x8, #0xe10]
+02026408: ldr      x1, [x8]
+0202640c: mov      x8, sp
+02026410: bl       #0x2604aa0 ; System.Collections.Generic.Dictionary<object, bool>$$GetEnumerator
+02026414: adrp     x21, #0x3305000
+02026418: ldr      x21, [x21, #0xe20]
+0202641c: ldr      x1, [x21]
+02026420: mov      x0, sp
+02026424: bl       #0x26c9d7c ; System.Collections.Generic.Dictionary.Enumerator<object, bool>$$MoveNext
+02026428: tbz      w0, #0, #0x2026440
+0202642c: ldr      x1, [sp, #0x10]
+02026430: and      w2, w19, #1
+02026434: mov      x0, x20
+02026438: bl       #0x2026820 ; CenturyGame.GameFramework.VisibleController$$SetVisible
+0202643c: b        #0x202641c ; 
+02026440: adrp     x8, #0x3305000
+02026444: ldr      x8, [x8, #0xe18]
+02026448: mov      x0, sp
+0202644c: ldr      x1, [x8]
+02026450: bl       #0x26c9ea4 ; System.Collections.Generic.Dictionary.Enumerator<object, bool>$$Dispose
+02026454: ldp      x20, x19, [sp, #0x50]
+02026458: ldp      x22, x21, [sp, #0x40]
+0202645c: ldr      x30, [sp, #0x30]
+02026460: add      sp, sp, #0x60
+02026464: ret      
+02026468: bl       #0x13732c8 ; 

@@ -1,0 +1,50 @@
+CenturyGame.GameFramework.VisibleControllerMgr$$get_MainCamera
+UnityEngine_Camera_o* CenturyGame_GameFramework_VisibleControllerMgr__get_MainCamera (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);
+0x2026cb4 .. 0x2026d70
+02026cb4: str      x30, [sp, #-0x20]!
+02026cb8: stp      x20, x19, [sp, #0x10]
+02026cbc: adrp     x20, #0x34ed000
+02026cc0: ldrb     w8, [x20, #0x98d]
+02026cc4: mov      x19, x0
+02026cc8: tbnz     w8, #0, #0x2026ce0
+02026ccc: adrp     x0, #0x32be000
+02026cd0: ldr      x0, [x0, #0x598]
+02026cd4: bl       #0x1373024
+02026cd8: mov      w8, #1
+02026cdc: strb     w8, [x20, #0x98d]
+02026ce0: mov      w0, #0x5871
+02026ce4: mov      x1, xzr
+02026ce8: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02026cec: tbz      w0, #0, #0x2026d14
+02026cf0: mov      w0, #0x5871
+02026cf4: mov      x1, xzr
+02026cf8: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02026cfc: cbz      x0, #0x2026d6c
+02026d00: mov      x1, x19
+02026d04: ldp      x20, x19, [sp, #0x10]
+02026d08: mov      x2, xzr
+02026d0c: ldr      x30, [sp], #0x20
+02026d10: b        #0x216b494 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_1533
+02026d14: adrp     x8, #0x32be000
+02026d18: ldr      x20, [x19, #0x20]!
+02026d1c: ldr      x8, [x8, #0x598]
+02026d20: ldr      x0, [x8]
+02026d24: ldr      w8, [x0, #0xe0]
+02026d28: cbnz     w8, #0x2026d30
+02026d2c: bl       #0x137319c
+02026d30: mov      x0, x20
+02026d34: mov      x1, xzr
+02026d38: mov      x2, xzr
+02026d3c: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+02026d40: tbz      w0, #0, #0x2026d5c
+02026d44: mov      x0, xzr
+02026d48: bl       #0x3024008 ; UnityEngine.Camera$$get_main
+02026d4c: mov      x1, x0
+02026d50: str      x0, [x19]
+02026d54: mov      x0, x19
+02026d58: bl       #0x1372fd0
+02026d5c: ldr      x0, [x19]
+02026d60: ldp      x20, x19, [sp, #0x10]
+02026d64: ldr      x30, [sp], #0x20
+02026d68: ret      
+02026d6c: bl       #0x13732c0

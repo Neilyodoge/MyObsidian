@@ -1,0 +1,2113 @@
+{
+  "满配.rdc": {
+    "replay": "<Result: 'Success'>",
+    "draws": 1591,
+    "dispatch": 0,
+    "candidates": [
+      {
+        "event": 159,
+        "indices": 1578,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::740825",
+            "width": 24,
+            "height": 81,
+            "mips": 1,
+            "payload_bytes": 15552,
+            "replay_byte_size": 24576,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 166,
+        "indices": 3243,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569346",
+            "width": 78,
+            "height": 391,
+            "mips": 1,
+            "payload_bytes": 243984,
+            "replay_byte_size": 327680,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 173,
+        "indices": 3201,
+        "instances": 9,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568175",
+            "width": 105,
+            "height": 411,
+            "mips": 1,
+            "payload_bytes": 345240,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 180,
+        "indices": 2628,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569539",
+            "width": 54,
+            "height": 73,
+            "mips": 1,
+            "payload_bytes": 31536,
+            "replay_byte_size": 57344,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 187,
+        "indices": 3174,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569486",
+            "width": 75,
+            "height": 193,
+            "mips": 1,
+            "payload_bytes": 115800,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 194,
+        "indices": 3825,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42731",
+            "width": 69,
+            "height": 375,
+            "mips": 1,
+            "payload_bytes": 207000,
+            "replay_byte_size": 221184,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 248,
+        "indices": 2169,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::741336",
+            "width": 45,
+            "height": 292,
+            "mips": 1,
+            "payload_bytes": 105120,
+            "replay_byte_size": 147456,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 255,
+        "indices": 1974,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::48362",
+            "width": 48,
+            "height": 436,
+            "mips": 1,
+            "payload_bytes": 167424,
+            "replay_byte_size": 196608,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 262,
+        "indices": 3678,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42728",
+            "width": 174,
+            "height": 272,
+            "mips": 1,
+            "payload_bytes": 378624,
+            "replay_byte_size": 540672,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 269,
+        "indices": 606,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 276,
+        "indices": 1758,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 283,
+        "indices": 1431,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 730,
+        "indices": 132,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::740142",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 737,
+        "indices": 741,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::740142",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1598,
+        "indices": 51,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788302",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1630,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1659,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568996",
+            "width": 102,
+            "height": 58,
+            "mips": 1,
+            "payload_bytes": 47328,
+            "replay_byte_size": 53248,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1682,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1706,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1747,
+        "indices": 1125,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568999",
+            "width": 405,
+            "height": 122,
+            "mips": 1,
+            "payload_bytes": 395280,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1753,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1806,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1812,
+        "indices": 1125,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788309",
+        "textures": [
+          {
+            "texture": "ResourceId::568999",
+            "width": 405,
+            "height": 122,
+            "mips": 1,
+            "payload_bytes": 395280,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 4909,
+        "indices": 2958,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::773301",
+            "width": 51,
+            "height": 121,
+            "mips": 1,
+            "payload_bytes": 49368,
+            "replay_byte_size": 57344,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 4916,
+        "indices": 4332,
+        "instances": 5,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::799499",
+            "width": 132,
+            "height": 363,
+            "mips": 1,
+            "payload_bytes": 383328,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 4924,
+        "indices": 2778,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::569953",
+        "textures": [
+          {
+            "texture": "ResourceId::775905",
+            "width": 183,
+            "height": 474,
+            "mips": 1,
+            "payload_bytes": 693936,
+            "replay_byte_size": 753664,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5067,
+        "indices": 540,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::788726",
+        "textures": [
+          {
+            "texture": "ResourceId::775905",
+            "width": 183,
+            "height": 474,
+            "mips": 1,
+            "payload_bytes": 693936,
+            "replay_byte_size": 753664,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5150,
+        "indices": 540,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::778796",
+        "textures": [
+          {
+            "texture": "ResourceId::775905",
+            "width": 183,
+            "height": 474,
+            "mips": 1,
+            "payload_bytes": 693936,
+            "replay_byte_size": 753664,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      }
+    ]
+  },
+  "低配大世界行军.rdc": {
+    "replay": "<Result: 'Success'>",
+    "draws": 1016,
+    "dispatch": 0,
+    "candidates": [
+      {
+        "event": 155,
+        "indices": 1578,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::740825",
+            "width": 24,
+            "height": 81,
+            "mips": 1,
+            "payload_bytes": 15552,
+            "replay_byte_size": 24576,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 162,
+        "indices": 3243,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569346",
+            "width": 78,
+            "height": 391,
+            "mips": 1,
+            "payload_bytes": 243984,
+            "replay_byte_size": 327680,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 169,
+        "indices": 3201,
+        "instances": 9,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568175",
+            "width": 105,
+            "height": 411,
+            "mips": 1,
+            "payload_bytes": 345240,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 176,
+        "indices": 2628,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569539",
+            "width": 54,
+            "height": 73,
+            "mips": 1,
+            "payload_bytes": 31536,
+            "replay_byte_size": 57344,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 183,
+        "indices": 3825,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42731",
+            "width": 69,
+            "height": 375,
+            "mips": 1,
+            "payload_bytes": 207000,
+            "replay_byte_size": 221184,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 228,
+        "indices": 2169,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::741336",
+            "width": 45,
+            "height": 292,
+            "mips": 1,
+            "payload_bytes": 105120,
+            "replay_byte_size": 147456,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 235,
+        "indices": 1974,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::48362",
+            "width": 48,
+            "height": 436,
+            "mips": 1,
+            "payload_bytes": 167424,
+            "replay_byte_size": 196608,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 242,
+        "indices": 3678,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42728",
+            "width": 174,
+            "height": 272,
+            "mips": 1,
+            "payload_bytes": 378624,
+            "replay_byte_size": 540672,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 249,
+        "indices": 606,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 256,
+        "indices": 1758,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 263,
+        "indices": 1431,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 679,
+        "indices": 132,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::740142",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 686,
+        "indices": 741,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::740142",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1158,
+        "indices": 51,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::740172",
+        "textures": [
+          {
+            "texture": "ResourceId::568665",
+            "width": 393,
+            "height": 565,
+            "mips": 1,
+            "payload_bytes": 1776360,
+            "replay_byte_size": 2048000,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1190,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1213,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1253,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1276,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1294,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1297,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 2676,
+        "indices": 4134,
+        "instances": 44,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::666435",
+            "width": 78,
+            "height": 339,
+            "mips": 1,
+            "payload_bytes": 211536,
+            "replay_byte_size": 245760,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      }
+    ]
+  },
+  "低配大世界1.rdc": {
+    "replay": "<Result: 'Success'>",
+    "draws": 2305,
+    "dispatch": 0,
+    "candidates": [
+      {
+        "event": 294,
+        "indices": 3243,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569346",
+            "width": 78,
+            "height": 391,
+            "mips": 1,
+            "payload_bytes": 243984,
+            "replay_byte_size": 327680,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 301,
+        "indices": 3201,
+        "instances": 10,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568175",
+            "width": 105,
+            "height": 411,
+            "mips": 1,
+            "payload_bytes": 345240,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 308,
+        "indices": 3924,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568358",
+            "width": 162,
+            "height": 357,
+            "mips": 1,
+            "payload_bytes": 462672,
+            "replay_byte_size": 516096,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 315,
+        "indices": 3174,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569486",
+            "width": 75,
+            "height": 193,
+            "mips": 1,
+            "payload_bytes": 115800,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 322,
+        "indices": 3825,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42731",
+            "width": 69,
+            "height": 375,
+            "mips": 1,
+            "payload_bytes": 207000,
+            "replay_byte_size": 221184,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 330,
+        "indices": 3540,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::569953",
+        "textures": [
+          {
+            "texture": "ResourceId::567769",
+            "width": 105,
+            "height": 506,
+            "mips": 1,
+            "payload_bytes": 425040,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 334,
+        "indices": 3540,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::569953",
+        "textures": [
+          {
+            "texture": "ResourceId::567769",
+            "width": 105,
+            "height": 506,
+            "mips": 1,
+            "payload_bytes": 425040,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 387,
+        "indices": 2169,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::48369",
+            "width": 45,
+            "height": 292,
+            "mips": 1,
+            "payload_bytes": 105120,
+            "replay_byte_size": 147456,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 394,
+        "indices": 3678,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42728",
+            "width": 174,
+            "height": 272,
+            "mips": 1,
+            "payload_bytes": 378624,
+            "replay_byte_size": 540672,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1669,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1724,
+        "indices": 1125,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568999",
+            "width": 405,
+            "height": 122,
+            "mips": 1,
+            "payload_bytes": 395280,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1749,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1778,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1830,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1875,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1919,
+        "indices": 1125,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568999",
+            "width": 405,
+            "height": 122,
+            "mips": 1,
+            "payload_bytes": 395280,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 1949,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 3343,
+        "indices": 1098,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::650202",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 3351,
+        "indices": 3132,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::653465",
+            "width": 168,
+            "height": 210,
+            "mips": 1,
+            "payload_bytes": 282240,
+            "replay_byte_size": 344064,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 3358,
+        "indices": 2562,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::637358",
+            "width": 120,
+            "height": 291,
+            "mips": 1,
+            "payload_bytes": 279360,
+            "replay_byte_size": 368640,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 3387,
+        "indices": 72,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::650209",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 3394,
+        "indices": 1542,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 3400,
+        "indices": 144,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5872,
+        "indices": 3243,
+        "instances": 2,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569346",
+            "width": 78,
+            "height": 391,
+            "mips": 1,
+            "payload_bytes": 243984,
+            "replay_byte_size": 327680,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5879,
+        "indices": 3201,
+        "instances": 10,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568175",
+            "width": 105,
+            "height": 411,
+            "mips": 1,
+            "payload_bytes": 345240,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5886,
+        "indices": 3924,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::568358",
+            "width": 162,
+            "height": 357,
+            "mips": 1,
+            "payload_bytes": 462672,
+            "replay_byte_size": 516096,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5893,
+        "indices": 3174,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::569486",
+            "width": 75,
+            "height": 193,
+            "mips": 1,
+            "payload_bytes": 115800,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5900,
+        "indices": 3825,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42731",
+            "width": 69,
+            "height": 375,
+            "mips": 1,
+            "payload_bytes": 207000,
+            "replay_byte_size": 221184,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5908,
+        "indices": 3540,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::569953",
+        "textures": [
+          {
+            "texture": "ResourceId::567769",
+            "width": 105,
+            "height": 506,
+            "mips": 1,
+            "payload_bytes": 425040,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5912,
+        "indices": 3540,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::569953",
+        "textures": [
+          {
+            "texture": "ResourceId::567769",
+            "width": 105,
+            "height": 506,
+            "mips": 1,
+            "payload_bytes": 425040,
+            "replay_byte_size": 458752,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5965,
+        "indices": 2169,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::48369",
+            "width": 45,
+            "height": 292,
+            "mips": 1,
+            "payload_bytes": 105120,
+            "replay_byte_size": 147456,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 5972,
+        "indices": 3678,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::42728",
+            "width": 174,
+            "height": 272,
+            "mips": 1,
+            "payload_bytes": 378624,
+            "replay_byte_size": 540672,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7247,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7302,
+        "indices": 1125,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568999",
+            "width": 405,
+            "height": 122,
+            "mips": 1,
+            "payload_bytes": 395280,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7327,
+        "indices": 204,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568993",
+            "width": 102,
+            "height": 250,
+            "mips": 1,
+            "payload_bytes": 204000,
+            "replay_byte_size": 212992,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7356,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7408,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7453,
+        "indices": 150,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568990",
+            "width": 75,
+            "height": 215,
+            "mips": 1,
+            "payload_bytes": 129000,
+            "replay_byte_size": 163840,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7497,
+        "indices": 1125,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568999",
+            "width": 405,
+            "height": 122,
+            "mips": 1,
+            "payload_bytes": 395280,
+            "replay_byte_size": 417792,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 7527,
+        "indices": 147,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::568987",
+            "width": 33,
+            "height": 185,
+            "mips": 1,
+            "payload_bytes": 48840,
+            "replay_byte_size": 81920,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 8921,
+        "indices": 1098,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::650202",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 8929,
+        "indices": 3132,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::653465",
+            "width": 168,
+            "height": 210,
+            "mips": 1,
+            "payload_bytes": 282240,
+            "replay_byte_size": 344064,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 8936,
+        "indices": 2562,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::42738",
+        "textures": [
+          {
+            "texture": "ResourceId::637358",
+            "width": 120,
+            "height": 291,
+            "mips": 1,
+            "payload_bytes": 279360,
+            "replay_byte_size": 368640,
+            "filter": "FilterMode.Point",
+            "magnify": "FilterMode.Point",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 8965,
+        "indices": 72,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::650209",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 8972,
+        "indices": 1542,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      },
+      {
+        "event": 8978,
+        "indices": 144,
+        "instances": 1,
+        "baseVertex": 0,
+        "indexOffset": 0,
+        "shader": "ResourceId::570794",
+        "textures": [
+          {
+            "texture": "ResourceId::650092",
+            "width": 222,
+            "height": 603,
+            "mips": 1,
+            "payload_bytes": 1070928,
+            "replay_byte_size": 1146880,
+            "filter": "FilterMode.Linear",
+            "magnify": "FilterMode.Linear",
+            "addressU": "AddressMode.Wrap",
+            "addressV": "AddressMode.Wrap"
+          }
+        ]
+      }
+    ]
+  }
+}

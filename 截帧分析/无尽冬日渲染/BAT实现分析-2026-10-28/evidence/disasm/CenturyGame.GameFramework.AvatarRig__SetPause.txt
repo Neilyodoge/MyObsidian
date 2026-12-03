@@ -1,0 +1,28 @@
+CenturyGame.GameFramework.AvatarRig$$SetPause
+void CenturyGame_GameFramework_AvatarRig__SetPause (CenturyGame_GameFramework_AvatarRig_o* __this, bool pause, const MethodInfo* method);
+0x1ff9e40 .. 0x1ff9ea4
+01ff9e40: str      x30, [sp, #-0x20]!
+01ff9e44: stp      x20, x19, [sp, #0x10]
+01ff9e48: mov      w20, w1
+01ff9e4c: mov      x19, x0
+01ff9e50: mov      w0, #0x1991
+01ff9e54: mov      x1, xzr
+01ff9e58: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9e5c: tbz      w0, #0, #0x1ff9e88
+01ff9e60: mov      w0, #0x1991
+01ff9e64: mov      x1, xzr
+01ff9e68: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9e6c: cbz      x0, #0x1ff9ea0
+01ff9e70: and      w2, w20, #1
+01ff9e74: mov      x1, x19
+01ff9e78: ldp      x20, x19, [sp, #0x10]
+01ff9e7c: mov      x3, xzr
+01ff9e80: ldr      x30, [sp], #0x20
+01ff9e84: b        #0x21165d0 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_8
+01ff9e88: mvn      w8, w20
+01ff9e8c: and      w8, w8, #1
+01ff9e90: strb     w8, [x19, #0x94]
+01ff9e94: ldp      x20, x19, [sp, #0x10]
+01ff9e98: ldr      x30, [sp], #0x20
+01ff9e9c: ret      
+01ff9ea0: bl       #0x13732c0

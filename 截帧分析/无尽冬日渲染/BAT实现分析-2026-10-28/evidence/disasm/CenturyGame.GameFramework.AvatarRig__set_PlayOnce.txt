@@ -1,0 +1,6 @@
+CenturyGame.GameFramework.AvatarRig$$set_PlayOnce
+void CenturyGame_GameFramework_AvatarRig__set_PlayOnce (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);
+0x1ff871c .. 0x1ff8728
+01ff871c: and      w8, w1, #1
+01ff8720: strb     w8, [x0, #0xd4]
+01ff8724: ret      

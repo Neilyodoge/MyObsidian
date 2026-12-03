@@ -1,0 +1,715 @@
+{
+  "pid": "2401",
+  "visibleManager": {
+    "klassOrToken": "0x20007d3b",
+    "initialized": false
+  },
+  "settings": {
+    "klassOrToken": "0x75d4813f3e30",
+    "initialized": true,
+    "class": "GameSettingData",
+    "instance": "0x75d5cf84df00",
+    "EnableVisibleController": true,
+    "EnableBoneJobSystem": true
+  },
+  "wrapperArrayLength": 21844,
+  "patchChecks": [
+    {
+      "index": 22234,
+      "method": "CenturyGame.GameFramework.AvatarInstancingDataJob$$FillItem",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22236,
+      "method": "CenturyGame.GameFramework.AvatarInstancingDataJob$$PreDraw",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22232,
+      "method": "CenturyGame.GameFramework.AvatarInstancingData$$Draw",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22230,
+      "method": "CenturyGame.GameFramework.AvatarInstancingData$$FillItem",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22239,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$AddToBatch",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 5943,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$ApplyAnimation",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5930,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$Dispose",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5939,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$GetAnimationTime",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5971,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_Angle",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5967,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_Direction",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5959,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_localPosition",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5963,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_localScale",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5975,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_Speed",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5945,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$MoveLocal",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5942,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$Play",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5934,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$SetLocalPosition",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5936,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$SetLocalScale",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5973,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_Angle",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5969,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_Direction",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5961,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_localPosition",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5965,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_localScale",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5977,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_Speed",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5950,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$StopMove",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22240,
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$UpdateData",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22188,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$AddTarget",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22189,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Complete",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22202,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Dispose",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22194,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$get_Count",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22187,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Init",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22193,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$RemoveTarget",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22203,
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Update",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22183,
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$FindBoneIndex",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 566,
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$FindClipConfig",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22198,
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$FindNextAnimation",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22182,
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$GetBindPoses",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22241,
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$OnValidate",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22185,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$AddTarget",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22186,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$AddTargetBone",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22225,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoTime",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22226,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$OnCoTimer",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22191,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$RemoveTarget",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22192,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$RemoveTargetBone",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22222,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$Update",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22223,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$UpdateAvatar",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22224,
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$UpdateBones",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 565,
+      "method": "CenturyGame.GameFramework.AvatarRig$$AddEvent",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22181,
+      "method": "CenturyGame.GameFramework.AvatarRig$$ApplyOffset",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22179,
+      "method": "CenturyGame.GameFramework.AvatarRig$$Awake",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 1704,
+      "method": "CenturyGame.GameFramework.AvatarRig$$CheckBlock",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 4039,
+      "method": "CenturyGame.GameFramework.AvatarRig$$ClearEvent",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 1706,
+      "method": "CenturyGame.GameFramework.AvatarRig$$ComputeBoneXY",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5880,
+      "method": "CenturyGame.GameFramework.AvatarRig$$FindClip",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5882,
+      "method": "CenturyGame.GameFramework.AvatarRig$$ForcePose",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22178,
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_BoneOffsets",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22195,
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_ControllerVisible",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 570,
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_CurrentAnimName",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 572,
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_currentClipDuration",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 571,
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_normalizedTime",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22200,
+      "method": "CenturyGame.GameFramework.AvatarRig$$HasEvent",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 1712,
+      "method": "CenturyGame.GameFramework.AvatarRig$$InvokeEvents",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22190,
+      "method": "CenturyGame.GameFramework.AvatarRig$$OnDisable",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22184,
+      "method": "CenturyGame.GameFramework.AvatarRig$$OnEnable",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22197,
+      "method": "CenturyGame.GameFramework.AvatarRig$$OnUpdate",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 1700,
+      "method": "CenturyGame.GameFramework.AvatarRig$$Play",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 5881,
+      "method": "CenturyGame.GameFramework.AvatarRig$$PlayImmediate",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 1709,
+      "method": "CenturyGame.GameFramework.AvatarRig$$RefreshBoneTransform",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 575,
+      "method": "CenturyGame.GameFramework.AvatarRig$$RemoveEvent",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22201,
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetBlockFloatValue",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 1703,
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetBlockVectorValue",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22199,
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetCurrentRatio",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 6549,
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetFrameByTime",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 6545,
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetPause",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 1699,
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetSpeed",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22196,
+      "method": "CenturyGame.GameFramework.AvatarRig$$set_ControllerVisible",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 1702,
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateAnimation",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 1705,
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateBone",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 1708,
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateBones",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 1710,
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateEvent",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22506,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$Add",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22505,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$DoUpdate",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22498,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$GetNextNode",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22499,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$GetPrevNode",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22502,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$IsDiscard",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22503,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$SetDiscard",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22500,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$SetNextNode",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22501,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$SetPrevNode",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22504,
+      "method": "CenturyGame.GameFramework.CoTimerManager$$UpdateNode",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 293,
+      "method": "CenturyGame.GameFramework.ExTimer$$Add",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 294,
+      "method": "CenturyGame.GameFramework.ExTimer$$AddTimer",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22497,
+      "method": "CenturyGame.GameFramework.ExTimer$$Clear",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22495,
+      "method": "CenturyGame.GameFramework.ExTimer$$ClearTimers",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22496,
+      "method": "CenturyGame.GameFramework.ExTimer$$Dump",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22493,
+      "method": "CenturyGame.GameFramework.ExTimer$$LateUpdate",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22494,
+      "method": "CenturyGame.GameFramework.ExTimer$$OnDestroy",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 500,
+      "method": "CenturyGame.GameFramework.ExTimer$$Remove",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 501,
+      "method": "CenturyGame.GameFramework.ExTimer$$RemoveTimer",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22492,
+      "method": "CenturyGame.GameFramework.ExTimer$$Update",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 1616,
+      "method": "CenturyGame.GameFramework.GameSettingData$$get_Instance",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22642,
+      "method": "CenturyGame.GameFramework.VisibleControllerMgr$$Add",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22644,
+      "method": "CenturyGame.GameFramework.VisibleControllerMgr$$GetVisibleControllerCount",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22641,
+      "method": "CenturyGame.GameFramework.VisibleControllerMgr$$get_MainCamera",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22645,
+      "method": "CenturyGame.GameFramework.VisibleControllerMgr$$LateUpdate",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22643,
+      "method": "CenturyGame.GameFramework.VisibleControllerMgr$$Remove",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 7196,
+      "method": "CenturyGame.GameFramework.VisibleController$$AddTarget",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22637,
+      "method": "CenturyGame.GameFramework.VisibleController$$Awake",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 7203,
+      "method": "CenturyGame.GameFramework.VisibleController$$ClearTargets",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 7194,
+      "method": "CenturyGame.GameFramework.VisibleController$$GetWorldBounds",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 7198,
+      "method": "CenturyGame.GameFramework.VisibleController$$get_IsEnabled",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 7212,
+      "method": "CenturyGame.GameFramework.VisibleController$$get_isVisible",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 7197,
+      "method": "CenturyGame.GameFramework.VisibleController$$IsVisible",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22639,
+      "method": "CenturyGame.GameFramework.VisibleController$$OnBecameInvisible",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 22640,
+      "method": "CenturyGame.GameFramework.VisibleController$$OnBecameVisible",
+      "patched": false,
+      "inBounds": false
+    },
+    {
+      "index": 7201,
+      "method": "CenturyGame.GameFramework.VisibleController$$RemoveTarget",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 7199,
+      "method": "CenturyGame.GameFramework.VisibleController$$SetVisible",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 7205,
+      "method": "CenturyGame.GameFramework.VisibleController$$SetVisible",
+      "patched": false,
+      "inBounds": true
+    },
+    {
+      "index": 22638,
+      "method": "CenturyGame.GameFramework.VisibleController$$Start",
+      "patched": false,
+      "inBounds": false
+    }
+  ],
+  "pagesRead": 18
+}

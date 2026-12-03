@@ -1,0 +1,49 @@
+CenturyGame.GameFramework.ExTimer$$ClearTimers
+void CenturyGame_GameFramework_ExTimer__ClearTimers (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);
+0x201ad28 .. 0x201ade0
+0201ad28: str      x30, [sp, #-0x20]!
+0201ad2c: stp      x20, x19, [sp, #0x10]
+0201ad30: adrp     x20, #0x34ed000
+0201ad34: ldrb     w8, [x20, #0x923]
+0201ad38: mov      x19, x0
+0201ad3c: tbnz     w8, #0, #0x201ad60
+0201ad40: adrp     x0, #0x3305000
+0201ad44: ldr      x0, [x0, #0xa80]
+0201ad48: bl       #0x1373024
+0201ad4c: adrp     x0, #0x3305000
+0201ad50: ldr      x0, [x0, #0xa88]
+0201ad54: bl       #0x1373024
+0201ad58: mov      w8, #1
+0201ad5c: strb     w8, [x20, #0x923]
+0201ad60: mov      w0, #0x57df
+0201ad64: mov      x1, xzr
+0201ad68: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201ad6c: tbz      w0, #0, #0x201ad94
+0201ad70: mov      w0, #0x57df
+0201ad74: mov      x1, xzr
+0201ad78: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201ad7c: cbz      x0, #0x201addc
+0201ad80: mov      x1, x19
+0201ad84: ldp      x20, x19, [sp, #0x10]
+0201ad88: mov      x2, xzr
+0201ad8c: ldr      x30, [sp], #0x20
+0201ad90: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+0201ad94: ldr      x0, [x19, #0x20]
+0201ad98: cbz      x0, #0x201addc
+0201ad9c: adrp     x8, #0x3305000
+0201ada0: ldr      x8, [x8, #0xa80]
+0201ada4: ldr      x1, [x8]
+0201ada8: bl       #0x2a7a99c ; CenturyGame.GameFramework.TimerNodeManager<object>$$Clear
+0201adac: ldr      x0, [x19, #0x28]
+0201adb0: cbz      x0, #0x201addc
+0201adb4: adrp     x20, #0x3305000
+0201adb8: ldr      x20, [x20, #0xa88]
+0201adbc: ldr      x1, [x20]
+0201adc0: bl       #0x2a7a99c ; CenturyGame.GameFramework.TimerNodeManager<object>$$Clear
+0201adc4: ldr      x0, [x19, #0x30]
+0201adc8: cbz      x0, #0x201addc
+0201adcc: ldr      x1, [x20]
+0201add0: ldp      x20, x19, [sp, #0x10]
+0201add4: ldr      x30, [sp], #0x20
+0201add8: b        #0x2a7a99c ; CenturyGame.GameFramework.TimerNodeManager<object>$$Clear
+0201addc: bl       #0x13732c0

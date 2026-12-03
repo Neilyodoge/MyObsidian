@@ -1,0 +1,52 @@
+CenturyGame.GameFramework.ExTimer$$Remove
+void CenturyGame_GameFramework_ExTimer__Remove (CenturyGame_GameFramework_IFrameTimer_o* target, bool immediate, const MethodInfo* method);
+0x201b10c .. 0x201b1d0
+0201b10c: stp      x30, x21, [sp, #-0x20]!
+0201b110: stp      x20, x19, [sp, #0x10]
+0201b114: adrp     x21, #0x34ed000
+0201b118: ldrb     w8, [x21, #0x928]
+0201b11c: mov      w20, w1
+0201b120: mov      x19, x0
+0201b124: tbnz     w8, #0, #0x201b148
+0201b128: adrp     x0, #0x3305000
+0201b12c: ldr      x0, [x0, #0xa70]
+0201b130: bl       #0x1373024
+0201b134: adrp     x0, #0x3305000
+0201b138: ldr      x0, [x0, #0xaa0]
+0201b13c: bl       #0x1373024
+0201b140: mov      w8, #1
+0201b144: strb     w8, [x21, #0x928]
+0201b148: mov      w0, #0x1f4
+0201b14c: mov      x1, xzr
+0201b150: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201b154: tbz      w0, #0, #0x201b180
+0201b158: mov      w0, #0x1f4
+0201b15c: mov      x1, xzr
+0201b160: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201b164: cbz      x0, #0x201b1cc
+0201b168: and      w2, w20, #1
+0201b16c: mov      x1, x19
+0201b170: ldp      x20, x19, [sp, #0x10]
+0201b174: mov      x3, xzr
+0201b178: ldp      x30, x21, [sp], #0x20
+0201b17c: b        #0x21165d0 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_8
+0201b180: adrp     x8, #0x3305000
+0201b184: ldr      x8, [x8, #0xa70]
+0201b188: ldr      x8, [x8]
+0201b18c: ldr      x8, [x8, #0xb8]
+0201b190: ldrb     w8, [x8]
+0201b194: cbz      w8, #0x201b1a4
+0201b198: ldp      x20, x19, [sp, #0x10]
+0201b19c: ldp      x30, x21, [sp], #0x20
+0201b1a0: ret      
+0201b1a4: adrp     x8, #0x3305000
+0201b1a8: ldr      x8, [x8, #0xaa0]
+0201b1ac: ldr      x0, [x8]
+0201b1b0: bl       #0x290717c ; CenturyGame.GameFramework.MonoSingleton<object>$$get_Instance
+0201b1b4: cbz      x0, #0x201b1cc
+0201b1b8: and      w2, w20, #1
+0201b1bc: mov      x1, x19
+0201b1c0: ldp      x20, x19, [sp, #0x10]
+0201b1c4: ldp      x30, x21, [sp], #0x20
+0201b1c8: b        #0x201ac08 ; CenturyGame.GameFramework.ExTimer$$RemoveTimer
+0201b1cc: bl       #0x13732c0

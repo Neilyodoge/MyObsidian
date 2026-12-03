@@ -1,0 +1,87 @@
+CenturyGame.GameFramework.VisibleControllerMgr$$.ctor
+void CenturyGame_GameFramework_VisibleControllerMgr___ctor (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);
+0x2027538 .. 0x2027688
+02027538: stp      x30, x27, [sp, #-0x50]!
+0202753c: stp      x26, x25, [sp, #0x10]
+02027540: stp      x24, x23, [sp, #0x20]
+02027544: stp      x22, x21, [sp, #0x30]
+02027548: stp      x20, x19, [sp, #0x40]
+0202754c: adrp     x26, #0x34ed000
+02027550: adrp     x27, #0x3305000
+02027554: adrp     x20, #0x3305000
+02027558: adrp     x25, #0x3304000
+0202755c: adrp     x24, #0x3304000
+02027560: adrp     x23, #0x3305000
+02027564: adrp     x22, #0x3305000
+02027568: adrp     x21, #0x3305000
+0202756c: ldr      x27, [x27, #0xf00]
+02027570: ldr      x20, [x20, #0xf08]
+02027574: ldrb     w8, [x26, #0x992]
+02027578: ldr      x25, [x25, #0x840]
+0202757c: ldr      x24, [x24, #0x838]
+02027580: ldr      x23, [x23, #0xf10]
+02027584: ldr      x22, [x22, #0xf18]
+02027588: ldr      x21, [x21, #0xf20]
+0202758c: mov      x19, x0
+02027590: tbnz     w8, #0, #0x20275f0
+02027594: adrp     x0, #0x3305000
+02027598: ldr      x0, [x0, #0xf08]
+0202759c: bl       #0x1373024
+020275a0: adrp     x0, #0x3305000
+020275a4: ldr      x0, [x0, #0xf00]
+020275a8: bl       #0x1373024
+020275ac: adrp     x0, #0x3305000
+020275b0: ldr      x0, [x0, #0xf18]
+020275b4: bl       #0x1373024
+020275b8: adrp     x0, #0x3305000
+020275bc: ldr      x0, [x0, #0xf10]
+020275c0: bl       #0x1373024
+020275c4: adrp     x0, #0x3304000
+020275c8: ldr      x0, [x0, #0x838]
+020275cc: bl       #0x1373024
+020275d0: adrp     x0, #0x3304000
+020275d4: ldr      x0, [x0, #0x840]
+020275d8: bl       #0x1373024
+020275dc: adrp     x0, #0x3305000
+020275e0: ldr      x0, [x0, #0xf20]
+020275e4: bl       #0x1373024
+020275e8: mov      w8, #1
+020275ec: strb     w8, [x26, #0x992]
+020275f0: ldr      x0, [x27]
+020275f4: bl       #0x13732b0
+020275f8: ldr      x2, [x20]
+020275fc: mov      w1, #0x80
+02027600: mov      x20, x0
+02027604: bl       #0x25dd68c ; System.Collections.Generic.Dictionary<int, object>$$.ctor
+02027608: mov      x0, x19
+0202760c: str      x20, [x0, #0x28]!
+02027610: mov      x1, x20
+02027614: bl       #0x1372fd0
+02027618: ldr      x0, [x25]
+0202761c: bl       #0x13732b0
+02027620: ldr      x2, [x24]
+02027624: mov      w1, #0x80
+02027628: mov      x20, x0
+0202762c: bl       #0x28f868c ; CenturyGame.Framework.LiteLinkList<int>$$.ctor
+02027630: mov      x0, x19
+02027634: str      x20, [x0, #0x30]!
+02027638: mov      x1, x20
+0202763c: bl       #0x1372fd0
+02027640: ldr      x0, [x23]
+02027644: bl       #0x13732b0
+02027648: ldr      x2, [x22]
+0202764c: mov      w1, #0x80
+02027650: mov      x20, x0
+02027654: bl       #0x2751888 ; System.Collections.Generic.HashSet<object>$$.ctor
+02027658: mov      x0, x19
+0202765c: str      x20, [x0, #0x38]!
+02027660: mov      x1, x20
+02027664: bl       #0x1372fd0
+02027668: ldr      x1, [x21]
+0202766c: mov      x0, x19
+02027670: ldp      x20, x19, [sp, #0x40]
+02027674: ldp      x22, x21, [sp, #0x30]
+02027678: ldp      x24, x23, [sp, #0x20]
+0202767c: ldp      x26, x25, [sp, #0x10]
+02027680: ldp      x30, x27, [sp], #0x50
+02027684: b        #0x290744c ; CenturyGame.GameFramework.MonoSingleton<object>$$.ctor

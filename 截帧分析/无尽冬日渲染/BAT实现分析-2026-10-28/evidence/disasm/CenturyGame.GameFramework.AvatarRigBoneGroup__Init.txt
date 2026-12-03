@@ -1,0 +1,37 @@
+CenturyGame.GameFramework.AvatarRigBoneGroup$$Init
+void CenturyGame_GameFramework_AvatarRigBoneGroup__Init (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, UnityEngine_Texture2D_o* texture, const MethodInfo* method);
+0x1ffaca4 .. 0x1ffad2c
+01ffaca4: str      x30, [sp, #-0x20]!
+01ffaca8: stp      x20, x19, [sp, #0x10]
+01ffacac: mov      x20, x1
+01ffacb0: mov      x19, x0
+01ffacb4: mov      w0, #0x56ab
+01ffacb8: mov      x1, xzr
+01ffacbc: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffacc0: tbz      w0, #0, #0x1ffacec
+01ffacc4: mov      w0, #0x56ab
+01ffacc8: mov      x1, xzr
+01ffaccc: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffacd0: cbz      x0, #0x1ffad28
+01ffacd4: mov      x1, x19
+01ffacd8: mov      x2, x20
+01ffacdc: ldp      x20, x19, [sp, #0x10]
+01fface0: mov      x3, xzr
+01fface4: ldr      x30, [sp], #0x20
+01fface8: b        #0x2116030 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_1
+01ffacec: str      x20, [x19, #0x10]!
+01ffacf0: mov      x0, x19
+01ffacf4: mov      x1, x20
+01ffacf8: bl       #0x1372fd0
+01ffacfc: ldr      w1, [x19, #8]
+01ffad00: add      x0, sp, #8
+01ffad04: mov      w2, #-1
+01ffad08: mov      x3, xzr
+01ffad0c: str      xzr, [sp, #8]
+01ffad10: bl       #0x307a040 ; UnityEngine.Jobs.TransformAccessArray$$.ctor
+01ffad14: ldr      x8, [sp, #8]
+01ffad18: str      x8, [x19, #0x10]
+01ffad1c: ldp      x20, x19, [sp, #0x10]
+01ffad20: ldr      x30, [sp], #0x20
+01ffad24: ret      
+01ffad28: bl       #0x13732c0

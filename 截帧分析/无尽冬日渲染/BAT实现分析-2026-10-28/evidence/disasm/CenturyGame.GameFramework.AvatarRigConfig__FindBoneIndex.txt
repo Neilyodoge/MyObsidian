@@ -1,0 +1,93 @@
+CenturyGame.GameFramework.AvatarRigConfig$$FindBoneIndex
+bool CenturyGame_GameFramework_AvatarRigConfig__FindBoneIndex (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* boneName, int32_t* index, const MethodInfo* method);
+0x1ff8c04 .. 0x1ff8d6c
+01ff8c04: str      x30, [sp, #-0x40]!
+01ff8c08: stp      x24, x23, [sp, #0x10]
+01ff8c0c: stp      x22, x21, [sp, #0x20]
+01ff8c10: stp      x20, x19, [sp, #0x30]
+01ff8c14: adrp     x22, #0x34ed000
+01ff8c18: ldrb     w8, [x22, #0x821]
+01ff8c1c: mov      x19, x2
+01ff8c20: mov      x20, x1
+01ff8c24: mov      x21, x0
+01ff8c28: tbnz     w8, #0, #0x1ff8c64
+01ff8c2c: adrp     x0, #0x32d3000
+01ff8c30: ldr      x0, [x0, #0x298]
+01ff8c34: bl       #0x1373024
+01ff8c38: adrp     x0, #0x32d3000
+01ff8c3c: ldr      x0, [x0, #0x2a0]
+01ff8c40: bl       #0x1373024
+01ff8c44: adrp     x0, #0x32d3000
+01ff8c48: ldr      x0, [x0, #0x2a8]
+01ff8c4c: bl       #0x1373024
+01ff8c50: adrp     x0, #0x32d3000
+01ff8c54: ldr      x0, [x0, #0x2b0]
+01ff8c58: bl       #0x1373024
+01ff8c5c: mov      w8, #1
+01ff8c60: strb     w8, [x22, #0x821]
+01ff8c64: mov      w0, #0x56a7
+01ff8c68: mov      x1, xzr
+01ff8c6c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff8c70: tbz      w0, #0, #0x1ff8ca8
+01ff8c74: mov      w0, #0x56a7
+01ff8c78: mov      x1, xzr
+01ff8c7c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff8c80: cbz      x0, #0x1ff8d38
+01ff8c84: mov      x1, x21
+01ff8c88: mov      x2, x20
+01ff8c8c: mov      x3, x19
+01ff8c90: ldp      x20, x19, [sp, #0x30]
+01ff8c94: ldp      x22, x21, [sp, #0x20]
+01ff8c98: ldp      x24, x23, [sp, #0x10]
+01ff8c9c: mov      x4, xzr
+01ff8ca0: ldr      x30, [sp], #0x40
+01ff8ca4: b        #0x216954c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_1486
+01ff8ca8: mov      x22, x21
+01ff8cac: ldr      x0, [x22, #0x50]!
+01ff8cb0: cbnz     x0, #0x1ff8d40
+01ff8cb4: adrp     x8, #0x32d3000
+01ff8cb8: ldr      x8, [x8, #0x2b0]
+01ff8cbc: ldr      x0, [x8]
+01ff8cc0: bl       #0x13732b0
+01ff8cc4: adrp     x8, #0x32d3000
+01ff8cc8: ldr      x8, [x8, #0x2a8]
+01ff8ccc: mov      x23, x0
+01ff8cd0: ldr      x1, [x8]
+01ff8cd4: bl       #0x260a618 ; System.Collections.Generic.Dictionary<object, int>$$.ctor
+01ff8cd8: mov      x0, x22
+01ff8cdc: mov      x1, x23
+01ff8ce0: str      x23, [x21, #0x50]
+01ff8ce4: bl       #0x1372fd0
+01ff8ce8: ldr      x8, [x21, #0x28]
+01ff8cec: cbz      x8, #0x1ff8d38
+01ff8cf0: adrp     x24, #0x32d3000
+01ff8cf4: ldr      x24, [x24, #0x298]
+01ff8cf8: mov      x23, xzr
+01ff8cfc: ldr      w9, [x8, #0x18]
+01ff8d00: ldr      x0, [x22]
+01ff8d04: cmp      x23, w9, sxtw
+01ff8d08: b.ge     #0x1ff8d3c
+01ff8d0c: cmp      x23, x9
+01ff8d10: b.hs     #0x1ff8d68
+01ff8d14: cbz      x0, #0x1ff8d38
+01ff8d18: add      x8, x8, x23, lsl #3
+01ff8d1c: ldr      x1, [x8, #0x20]
+01ff8d20: ldr      x3, [x24]
+01ff8d24: mov      w2, w23
+01ff8d28: bl       #0x260af08 ; System.Collections.Generic.Dictionary<object, int>$$Add
+01ff8d2c: ldr      x8, [x21, #0x28]
+01ff8d30: add      x23, x23, #1
+01ff8d34: cbnz     x8, #0x1ff8cfc
+01ff8d38: bl       #0x13732c0
+01ff8d3c: cbz      x0, #0x1ff8d38
+01ff8d40: adrp     x8, #0x32d3000
+01ff8d44: ldr      x8, [x8, #0x2a0]
+01ff8d48: mov      x1, x20
+01ff8d4c: mov      x2, x19
+01ff8d50: ldp      x20, x19, [sp, #0x30]
+01ff8d54: ldr      x3, [x8]
+01ff8d58: ldp      x22, x21, [sp, #0x20]
+01ff8d5c: ldp      x24, x23, [sp, #0x10]
+01ff8d60: ldr      x30, [sp], #0x40
+01ff8d64: b        #0x260c9e8 ; System.Collections.Generic.Dictionary<object, int>$$TryGetValue
+01ff8d68: bl       #0x13732c8

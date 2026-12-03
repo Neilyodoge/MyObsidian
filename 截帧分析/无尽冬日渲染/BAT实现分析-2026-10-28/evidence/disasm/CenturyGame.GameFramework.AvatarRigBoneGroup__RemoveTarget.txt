@@ -1,0 +1,179 @@
+CenturyGame.GameFramework.AvatarRigBoneGroup$$RemoveTarget
+void CenturyGame_GameFramework_AvatarRigBoneGroup__RemoveTarget (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, CenturyGame_GameFramework_AvatarRig_o* target, const MethodInfo* method);
+0x1ffb23c .. 0x1ffb4fc
+01ffb23c: sub      sp, sp, #0x70
+01ffb240: stp      x29, x30, [sp, #0x10]
+01ffb244: stp      x28, x27, [sp, #0x20]
+01ffb248: stp      x26, x25, [sp, #0x30]
+01ffb24c: stp      x24, x23, [sp, #0x40]
+01ffb250: stp      x22, x21, [sp, #0x50]
+01ffb254: stp      x20, x19, [sp, #0x60]
+01ffb258: adrp     x21, #0x34ed000
+01ffb25c: ldrb     w8, [x21, #0x7eb]
+01ffb260: mov      x19, x1
+01ffb264: mov      x20, x0
+01ffb268: tbnz     w8, #0, #0x1ffb2e0
+01ffb26c: adrp     x0, #0x3304000
+01ffb270: ldr      x0, [x0, #0xe88]
+01ffb274: bl       #0x1373024
+01ffb278: adrp     x0, #0x3304000
+01ffb27c: ldr      x0, [x0, #0xe90]
+01ffb280: bl       #0x1373024
+01ffb284: adrp     x0, #0x3304000
+01ffb288: ldr      x0, [x0, #0xe98]
+01ffb28c: bl       #0x1373024
+01ffb290: adrp     x0, #0x3304000
+01ffb294: ldr      x0, [x0, #0xe78]
+01ffb298: bl       #0x1373024
+01ffb29c: adrp     x0, #0x3304000
+01ffb2a0: ldr      x0, [x0, #0xea0]
+01ffb2a4: bl       #0x1373024
+01ffb2a8: adrp     x0, #0x32bf000
+01ffb2ac: ldr      x0, [x0, #0x9c0]
+01ffb2b0: bl       #0x1373024
+01ffb2b4: adrp     x0, #0x32bf000
+01ffb2b8: ldr      x0, [x0, #0xf0]
+01ffb2bc: bl       #0x1373024
+01ffb2c0: adrp     x0, #0x32bf000
+01ffb2c4: ldr      x0, [x0, #0x100]
+01ffb2c8: bl       #0x1373024
+01ffb2cc: adrp     x0, #0x3304000
+01ffb2d0: ldr      x0, [x0, #0xea8]
+01ffb2d4: bl       #0x1373024
+01ffb2d8: mov      w8, #1
+01ffb2dc: strb     w8, [x21, #0x7eb]
+01ffb2e0: mov      w0, #0x56b1
+01ffb2e4: mov      x1, xzr
+01ffb2e8: str      xzr, [sp, #8]
+01ffb2ec: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffb2f0: tbz      w0, #0, #0x1ffb318
+01ffb2f4: mov      w0, #0x56b1
+01ffb2f8: mov      x1, xzr
+01ffb2fc: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffb300: cbz      x0, #0x1ffb4f4
+01ffb304: mov      x1, x20
+01ffb308: mov      x2, x19
+01ffb30c: mov      x3, xzr
+01ffb310: bl       #0x2116030 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_1
+01ffb314: b        #0x1ffb4d4
+01ffb318: mov      x0, x20
+01ffb31c: bl       #0x1ffadd4 ; CenturyGame.GameFramework.AvatarRigBoneGroup$$Complete
+01ffb320: ldr      x0, [x20, #0x30]
+01ffb324: cbz      x0, #0x1ffb4f4
+01ffb328: adrp     x8, #0x3304000
+01ffb32c: ldr      x8, [x8, #0xe78]
+01ffb330: add      x2, sp, #8
+01ffb334: mov      x1, x19
+01ffb338: ldr      x3, [x8]
+01ffb33c: bl       #0x2616438 ; System.Collections.Generic.Dictionary<object, object>$$TryGetValue
+01ffb340: tbz      w0, #0, #0x1ffb4d4
+01ffb344: ldr      x8, [sp, #8]
+01ffb348: cbz      x8, #0x1ffb4f4
+01ffb34c: adrp     x27, #0x32bf000
+01ffb350: adrp     x28, #0x3304000
+01ffb354: adrp     x29, #0x32bf000
+01ffb358: ldr      x27, [x27, #0x100]
+01ffb35c: ldr      x28, [x28, #0xe98]
+01ffb360: ldr      x29, [x29, #0x9c0]
+01ffb364: add      x21, x20, #0x20
+01ffb368: mov      w26, #8
+01ffb36c: ldr      x9, [x8, #0x10]
+01ffb370: cbz      x9, #0x1ffb4f4
+01ffb374: ldr      w10, [x9, #0x18]
+01ffb378: sub      x11, x26, #8
+01ffb37c: cmp      x11, w10, sxtw
+01ffb380: b.ge     #0x1ffb4b8
+01ffb384: ldr      x12, [x8, #0x18]
+01ffb388: cbz      x12, #0x1ffb4f4
+01ffb38c: ldr      w13, [x12, #0x18]
+01ffb390: cmp      x11, x13
+01ffb394: b.hs     #0x1ffb4f8
+01ffb398: ldr      w12, [x12, x26, lsl #2]
+01ffb39c: cbz      w12, #0x1ffb4ac
+01ffb3a0: cmp      x11, x10
+01ffb3a4: b.hs     #0x1ffb4f8
+01ffb3a8: ldr      x8, [x20, #0x28]
+01ffb3ac: cbz      x8, #0x1ffb4f4
+01ffb3b0: ldr      w22, [x9, x26, lsl #2]
+01ffb3b4: ldr      w23, [x8, #0x18]
+01ffb3b8: mov      x0, x21
+01ffb3bc: mov      x2, xzr
+01ffb3c0: mov      w1, w22
+01ffb3c4: bl       #0x307a2a8 ; UnityEngine.Jobs.TransformAccessArray$$RemoveAtSwapBack
+01ffb3c8: ldr      x0, [x20, #0x28]
+01ffb3cc: cbz      x0, #0x1ffb4f4
+01ffb3d0: ldr      x2, [x27]
+01ffb3d4: ldr      x24, [x20, #0x38]
+01ffb3d8: mov      w1, w22
+01ffb3dc: bl       #0x28207fc ; System.Collections.Generic.List<int>$$get_Item
+01ffb3e0: cbz      x24, #0x1ffb4f4
+01ffb3e4: ldr      x2, [x28]
+01ffb3e8: mov      w1, w0
+01ffb3ec: mov      x0, x24
+01ffb3f0: sub      w23, w23, #1
+01ffb3f4: bl       #0x25df40c ; System.Collections.Generic.Dictionary<int, object>$$Remove
+01ffb3f8: cmp      w22, w23
+01ffb3fc: b.eq     #0x1ffb494
+01ffb400: ldr      x0, [x20, #0x28]
+01ffb404: cbz      x0, #0x1ffb4f4
+01ffb408: ldr      x2, [x27]
+01ffb40c: mov      w1, w23
+01ffb410: bl       #0x28207fc ; System.Collections.Generic.List<int>$$get_Item
+01ffb414: ldr      x8, [x20, #0x38]
+01ffb418: cbz      x8, #0x1ffb4f4
+01ffb41c: adrp     x9, #0x3304000
+01ffb420: ldr      x9, [x9, #0xea0]
+01ffb424: mov      w24, w0
+01ffb428: mov      x0, x8
+01ffb42c: mov      w1, w24
+01ffb430: ldr      x2, [x9]
+01ffb434: bl       #0x25ddee4 ; System.Collections.Generic.Dictionary<int, object>$$get_Item
+01ffb438: cbz      x0, #0x1ffb4f4
+01ffb43c: adrp     x8, #0x3304000
+01ffb440: mov      x25, x0
+01ffb444: ldr      x0, [x0, #0x18]
+01ffb448: ldr      x8, [x8, #0xe88]
+01ffb44c: mov      w1, w24
+01ffb450: ldr      x2, [x8]
+01ffb454: bl       #0x24209c0 ; System.Array$$IndexOf<int>
+01ffb458: ldr      x8, [x25, #0x10]
+01ffb45c: cbz      x8, #0x1ffb4f4
+01ffb460: ldr      w9, [x8, #0x18]
+01ffb464: cmp      w0, w9
+01ffb468: b.hs     #0x1ffb4f8
+01ffb46c: add      x8, x8, w0, sxtw #2
+01ffb470: str      w22, [x8, #0x20]
+01ffb474: ldr      x0, [x20, #0x28]
+01ffb478: cbz      x0, #0x1ffb4f4
+01ffb47c: adrp     x8, #0x3304000
+01ffb480: ldr      x8, [x8, #0xea8]
+01ffb484: mov      w1, w22
+01ffb488: mov      w2, w24
+01ffb48c: ldr      x3, [x8]
+01ffb490: bl       #0x2820850 ; System.Collections.Generic.List<int>$$set_Item
+01ffb494: ldr      x0, [x20, #0x28]
+01ffb498: cbz      x0, #0x1ffb4f4
+01ffb49c: ldr      x2, [x29]
+01ffb4a0: mov      w1, w23
+01ffb4a4: bl       #0x28222f4 ; System.Collections.Generic.List<int>$$RemoveAt
+01ffb4a8: ldr      x8, [sp, #8]
+01ffb4ac: add      x26, x26, #1
+01ffb4b0: cbnz     x8, #0x1ffb36c
+01ffb4b4: b        #0x1ffb4f4
+01ffb4b8: ldr      x0, [x20, #0x30]
+01ffb4bc: cbz      x0, #0x1ffb4f4
+01ffb4c0: adrp     x8, #0x3304000
+01ffb4c4: ldr      x8, [x8, #0xe90]
+01ffb4c8: mov      x1, x19
+01ffb4cc: ldr      x2, [x8]
+01ffb4d0: bl       #0x2615e00 ; System.Collections.Generic.Dictionary<object, object>$$Remove
+01ffb4d4: ldp      x20, x19, [sp, #0x60]
+01ffb4d8: ldp      x22, x21, [sp, #0x50]
+01ffb4dc: ldp      x24, x23, [sp, #0x40]
+01ffb4e0: ldp      x26, x25, [sp, #0x30]
+01ffb4e4: ldp      x28, x27, [sp, #0x20]
+01ffb4e8: ldp      x29, x30, [sp, #0x10]
+01ffb4ec: add      sp, sp, #0x70
+01ffb4f0: ret      
+01ffb4f4: bl       #0x13732c0
+01ffb4f8: bl       #0x13732c8

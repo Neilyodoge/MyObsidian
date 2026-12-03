@@ -1,0 +1,734 @@
+[
+  {
+    "name": "CenturyGame.GameFramework.AvatarBoneTransformJob$$Execute",
+    "signature": "void CenturyGame_GameFramework_AvatarBoneTransformJob__Execute (CenturyGame_GameFramework_AvatarBoneTransformJob_o __this, int32_t index, UnityEngine_Jobs_TransformAccess_o transform, const MethodInfo* method);",
+    "range": "0x1ffb870 .. 0x1ffbcb8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarBoneTransformJob__Execute.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$.ctor",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup___ctor (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);",
+    "range": "0x1ffb738 .. 0x1ffb870",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$AddTarget",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup__AddTarget (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, CenturyGame_GameFramework_AvatarRig_o* target, const MethodInfo* method);",
+    "range": "0x1ffaf04 .. 0x1ffb234",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__AddTarget.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Complete",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup__Complete (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);",
+    "range": "0x1ffadd4 .. 0x1ffae80",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__Complete.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Dispose",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup__Dispose (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);",
+    "range": "0x1ffad2c .. 0x1ffadd4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__Dispose.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$get_Count",
+    "signature": "int32_t CenturyGame_GameFramework_AvatarRigBoneGroup__get_Count (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);",
+    "range": "0x1ffae80 .. 0x1ffaf04",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__get_Count.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Init",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup__Init (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, UnityEngine_Texture2D_o* texture, const MethodInfo* method);",
+    "range": "0x1ffaca4 .. 0x1ffad2c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__Init.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$RemoveTarget",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup__RemoveTarget (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, CenturyGame_GameFramework_AvatarRig_o* target, const MethodInfo* method);",
+    "range": "0x1ffb23c .. 0x1ffb4fc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__RemoveTarget.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Update",
+    "signature": "void CenturyGame_GameFramework_AvatarRigBoneGroup__Update (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);",
+    "range": "0x1ffb4fc .. 0x1ffb738",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigBoneGroup__Update.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigConfig$$.ctor",
+    "signature": "void CenturyGame_GameFramework_AvatarRigConfig___ctor (CenturyGame_GameFramework_AvatarRigConfig_o* __this, const MethodInfo* method);",
+    "range": "0x2000e8c .. 0x2000e94",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigConfig__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigConfig$$FindBoneIndex",
+    "signature": "bool CenturyGame_GameFramework_AvatarRigConfig__FindBoneIndex (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* boneName, int32_t* index, const MethodInfo* method);",
+    "range": "0x1ff8c04 .. 0x1ff8d6c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigConfig__FindBoneIndex.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigConfig$$FindClipConfig",
+    "signature": "bool CenturyGame_GameFramework_AvatarRigConfig__FindClipConfig (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* animName, CenturyGame_GameFramework_AvatarRigConfig_ClipConfig_o** clip, const MethodInfo* method);",
+    "range": "0x1ff985c .. 0x1ff99cc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigConfig__FindClipConfig.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigConfig$$FindNextAnimation",
+    "signature": "bool CenturyGame_GameFramework_AvatarRigConfig__FindNextAnimation (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* animName, System_String_o** nextAnimName, const MethodInfo* method);",
+    "range": "0x1ff95a4 .. 0x1ff96cc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigConfig__FindNextAnimation.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigConfig$$GetBindPoses",
+    "signature": "UnityEngine_Vector2_o CenturyGame_GameFramework_AvatarRigConfig__GetBindPoses (CenturyGame_GameFramework_AvatarRigConfig_o* __this, System_String_o* bindPosesName, const MethodInfo* method);",
+    "range": "0x1ff9f24 .. 0x1ffa00c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigConfig__GetBindPoses.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigConfig$$OnValidate",
+    "signature": "void CenturyGame_GameFramework_AvatarRigConfig__OnValidate (CenturyGame_GameFramework_AvatarRigConfig_o* __this, const MethodInfo* method);",
+    "range": "0x2000e2c .. 0x2000e8c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigConfig__OnValidate.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigDefine$$.cctor",
+    "signature": "void CenturyGame_GameFramework_AvatarRigDefine___cctor (const MethodInfo* method);",
+    "range": "0x2000eb4 .. 0x2000f7c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigDefine__.cctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$.cctor",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater___cctor (const MethodInfo* method);",
+    "range": "0x1ffe704 .. 0x1ffe750",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__.cctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$.ctor",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater___ctor (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffdd88 .. 0x1ffdf7c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$AddTarget",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__AddTarget (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_IAvatarRig_o* target, const MethodInfo* method);",
+    "range": "0x1ff8e78 .. 0x1ff8f94",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__AddTarget.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$AddTargetBone",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__AddTargetBone (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_AvatarRig_o* target, const MethodInfo* method);",
+    "range": "0x1ffdf7c .. 0x1ffe148",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__AddTargetBone.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoDiscard",
+    "signature": "bool CenturyGame_GameFramework_AvatarRigUpdater__get_CoDiscard (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffe690 .. 0x1ffe698",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__get_CoDiscard.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoNextNode",
+    "signature": "CenturyGame_GameFramework_ICoTimer_o* CenturyGame_GameFramework_AvatarRigUpdater__get_CoNextNode (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffe614 .. 0x1ffe61c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__get_CoNextNode.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoPrevNode",
+    "signature": "CenturyGame_GameFramework_ICoTimer_o* CenturyGame_GameFramework_AvatarRigUpdater__get_CoPrevNode (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffe624 .. 0x1ffe62c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__get_CoPrevNode.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoRecord",
+    "signature": "float CenturyGame_GameFramework_AvatarRigUpdater__get_CoRecord (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffe634 .. 0x1ffe63c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__get_CoRecord.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoTime",
+    "signature": "float CenturyGame_GameFramework_AvatarRigUpdater__get_CoTime (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffe644 .. 0x1ffe690",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__get_CoTime.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$OnCoTimer",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__OnCoTimer (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, float dt, const MethodInfo* method);",
+    "range": "0x1ffe6a4 .. 0x1ffe704",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__OnCoTimer.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$RemoveTarget",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__RemoveTarget (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_IAvatarRig_o* target, const MethodInfo* method);",
+    "range": "0x1ff9110 .. 0x1ff922c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__RemoveTarget.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$RemoveTargetBone",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__RemoveTargetBone (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_AvatarRig_o* target, const MethodInfo* method);",
+    "range": "0x1ffe148 .. 0x1ffe2fc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__RemoveTargetBone.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$set_CoDiscard",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__set_CoDiscard (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, bool value, const MethodInfo* method);",
+    "range": "0x1ffe698 .. 0x1ffe6a4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__set_CoDiscard.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$set_CoNextNode",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__set_CoNextNode (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_ICoTimer_o* value, const MethodInfo* method);",
+    "range": "0x1ffe61c .. 0x1ffe624",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__set_CoNextNode.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$set_CoPrevNode",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__set_CoPrevNode (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, CenturyGame_GameFramework_ICoTimer_o* value, const MethodInfo* method);",
+    "range": "0x1ffe62c .. 0x1ffe634",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__set_CoPrevNode.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$set_CoRecord",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__set_CoRecord (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, float value, const MethodInfo* method);",
+    "range": "0x1ffe63c .. 0x1ffe644",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__set_CoRecord.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$Update",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__Update (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, float dt, const MethodInfo* method);",
+    "range": "0x1ffe2fc .. 0x1ffe364",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__Update.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$UpdateAvatar",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__UpdateAvatar (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, float dt, const MethodInfo* method);",
+    "range": "0x1ffe364 .. 0x1ffe4e4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__UpdateAvatar.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRigUpdater$$UpdateBones",
+    "signature": "void CenturyGame_GameFramework_AvatarRigUpdater__UpdateBones (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);",
+    "range": "0x1ffe4e4 .. 0x1ffe614",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRigUpdater__UpdateBones.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$.ctor",
+    "signature": "void CenturyGame_GameFramework_AvatarRig___ctor (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ffaa28 .. 0x1ffaacc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$AddEvent",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__AddEvent (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float time, CallbackDefine_AnimatorEventHandler_o* onEvent, System_String_o* param, const MethodInfo* method);",
+    "range": "0x1ff6ef8 .. 0x1ff71a8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__AddEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$ApplyOffset",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__ApplyOffset (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8ab8 .. 0x1ff8c04",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__ApplyOffset.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$Awake",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__Awake (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8728 .. 0x1ff8ab8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__Awake.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$CheckBlock",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__CheckBlock (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ffa00c .. 0x1ffa0b8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__CheckBlock.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$ClearEvent",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__ClearEvent (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ffa458 .. 0x1ffa4e4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__ClearEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$ComputeBoneXY",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__ComputeBoneXY (CenturyGame_GameFramework_AvatarRig_o* __this, float offset, int32_t* x, int32_t* y, const MethodInfo* method);",
+    "range": "0x1ff9a60 .. 0x1ff9d00",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__ComputeBoneXY.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$FindClip",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__FindClip (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, CenturyGame_GameFramework_AvatarRigConfig_ClipConfig_o** clip, const MethodInfo* method);",
+    "range": "0x1ff7a34 .. 0x1ff7aa4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__FindClip.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$ForcePose",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__ForcePose (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8f94 .. 0x1ff902c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__ForcePose.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_AutoPlayNextAnimation",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__get_AutoPlayNextAnimation (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8700 .. 0x1ff8708",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_AutoPlayNextAnimation.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_BoneOffsets",
+    "signature": "System_Int32_array* CenturyGame_GameFramework_AvatarRig__get_BoneOffsets (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff85d4 .. 0x1ff861c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_BoneOffsets.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_ControllerVisible",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__get_ControllerVisible (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff922c .. 0x1ff9274",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_ControllerVisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_CurrentAnimName",
+    "signature": "System_String_o* CenturyGame_GameFramework_AvatarRig__get_CurrentAnimName (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8674 .. 0x1ff8700",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_CurrentAnimName.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_currentClipDuration",
+    "signature": "float CenturyGame_GameFramework_AvatarRig__get_currentClipDuration (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff861c .. 0x1ff8674",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_currentClipDuration.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_EnableEvent",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__get_EnableEvent (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff85c0 .. 0x1ff85c8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_EnableEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_normalizedTime",
+    "signature": "float CenturyGame_GameFramework_AvatarRig__get_normalizedTime (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff5e6c .. 0x1ff5ecc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_normalizedTime.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_PlayOnce",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__get_PlayOnce (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8714 .. 0x1ff871c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_PlayOnce.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$get_UseJobSystem",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__get_UseJobSystem (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff85ac .. 0x1ff85b4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__get_UseJobSystem.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$HasEvent",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__HasEvent (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float time, CallbackDefine_AnimatorEventHandler_o* onEvent, System_String_o* param, const MethodInfo* method);",
+    "range": "0x1ffa2e4 .. 0x1ffa458",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__HasEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$InvokeEvents",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__InvokeEvents (CenturyGame_GameFramework_AvatarRig_o* __this, System_Collections_Generic_List_AvatarRig_EventData__o* events, int32_t indexStart, int32_t indexEnd, const MethodInfo* method);",
+    "range": "0x1ffa4e4 .. 0x1ffa5d8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__InvokeEvents.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$OnDisable",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__OnDisable (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff902c .. 0x1ff9110",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__OnDisable.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$OnEnable",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__OnEnable (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff8d6c .. 0x1ff8e78",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__OnEnable.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$OnUpdate",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__OnUpdate (CenturyGame_GameFramework_AvatarRig_o* __this, float dt, const MethodInfo* method);",
+    "range": "0x1ff92dc .. 0x1ff9428",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__OnUpdate.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$Play",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__Play (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float ratio, const MethodInfo* method);",
+    "range": "0x1ff64c0 .. 0x1ff6614",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__Play.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$PlayImmediate",
+    "signature": "bool CenturyGame_GameFramework_AvatarRig__PlayImmediate (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float ratio, const MethodInfo* method);",
+    "range": "0x1ff99cc .. 0x1ff9a60",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__PlayImmediate.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$RefreshBoneTransform",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__RefreshBoneTransform (CenturyGame_GameFramework_AvatarRig_o* __this, UnityEngine_Transform_o* bone, int32_t x, int32_t y, const MethodInfo* method);",
+    "range": "0x1ffa5d8 .. 0x1ffa934",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__RefreshBoneTransform.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$RemoveEvent",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__RemoveEvent (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, System_String_o* key, const MethodInfo* method);",
+    "range": "0x1ff75dc .. 0x1ff7744",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__RemoveEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$SetBlockFloatValue",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__SetBlockFloatValue (CenturyGame_GameFramework_AvatarRig_o* __this, int32_t id, float value, const MethodInfo* method);",
+    "range": "0x1ffa934 .. 0x1ffaa28",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__SetBlockFloatValue.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$SetBlockVectorValue",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__SetBlockVectorValue (CenturyGame_GameFramework_AvatarRig_o* __this, int32_t id, UnityEngine_Vector4_o value, const MethodInfo* method);",
+    "range": "0x1ffa0b8 .. 0x1ffa1dc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__SetBlockVectorValue.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$SetCurrentRatio",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__SetCurrentRatio (CenturyGame_GameFramework_AvatarRig_o* __this, float ratio, const MethodInfo* method);",
+    "range": "0x1ff9ea4 .. 0x1ff9f24",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__SetCurrentRatio.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$SetFrameByTime",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__SetFrameByTime (CenturyGame_GameFramework_AvatarRig_o* __this, float time, const MethodInfo* method);",
+    "range": "0x1ff97b4 .. 0x1ff985c",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__SetFrameByTime.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$SetPause",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__SetPause (CenturyGame_GameFramework_AvatarRig_o* __this, bool pause, const MethodInfo* method);",
+    "range": "0x1ff9e40 .. 0x1ff9ea4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__SetPause.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$SetSpeed",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__SetSpeed (CenturyGame_GameFramework_AvatarRig_o* __this, float speed, const MethodInfo* method);",
+    "range": "0x1ff7c68 .. 0x1ff7ce8",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__SetSpeed.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$set_AutoPlayNextAnimation",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__set_AutoPlayNextAnimation (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);",
+    "range": "0x1ff8708 .. 0x1ff8714",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__set_AutoPlayNextAnimation.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$set_ControllerVisible",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__set_ControllerVisible (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);",
+    "range": "0x1ff9274 .. 0x1ff92dc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__set_ControllerVisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$set_EnableEvent",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__set_EnableEvent (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);",
+    "range": "0x1ff85c8 .. 0x1ff85d4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__set_EnableEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$set_PlayOnce",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__set_PlayOnce (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);",
+    "range": "0x1ff871c .. 0x1ff8728",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__set_PlayOnce.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$set_UseJobSystem",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__set_UseJobSystem (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);",
+    "range": "0x1ff85b4 .. 0x1ff85c0",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__set_UseJobSystem.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$UpdateAnimation",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__UpdateAnimation (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff96cc .. 0x1ff97b4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__UpdateAnimation.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$UpdateBone",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__UpdateBone (CenturyGame_GameFramework_AvatarRig_o* __this, float offset, const MethodInfo* method);",
+    "range": "0x1ffa1dc .. 0x1ffa2dc",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__UpdateBone.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$UpdateBones",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__UpdateBones (CenturyGame_GameFramework_AvatarRig_o* __this, int32_t x, int32_t y, const MethodInfo* method);",
+    "range": "0x1ff9d00 .. 0x1ff9e40",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__UpdateBones.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.AvatarRig$$UpdateEvent",
+    "signature": "void CenturyGame_GameFramework_AvatarRig__UpdateEvent (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);",
+    "range": "0x1ff9428 .. 0x1ff95a4",
+    "file": "disasm/CenturyGame.GameFramework.AvatarRig__UpdateEvent.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$.ctor",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager___ctor (CenturyGame_GameFramework_CoTimerManager_o* __this, System_String_o* name, const MethodInfo* method);",
+    "range": "0x201b3a4 .. 0x201b41c",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__.ctor_0x201b3a4.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$Add",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager__Add (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* node, const MethodInfo* method);",
+    "range": "0x201be64 .. 0x201bf84",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__Add_0x201be64.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$DoUpdate",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager__DoUpdate (CenturyGame_GameFramework_CoTimerManager_o* __this, const MethodInfo* method);",
+    "range": "0x201bd9c .. 0x201be64",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__DoUpdate_0x201bd9c.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$GetNextNode",
+    "signature": "CenturyGame_GameFramework_ICoTimer_o* CenturyGame_GameFramework_CoTimerManager__GetNextNode (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, const MethodInfo* method);",
+    "range": "0x201b41c .. 0x201b4f4",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__GetNextNode_0x201b41c.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$GetPrevNode",
+    "signature": "CenturyGame_GameFramework_ICoTimer_o* CenturyGame_GameFramework_CoTimerManager__GetPrevNode (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, const MethodInfo* method);",
+    "range": "0x201b4f4 .. 0x201b5d0",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__GetPrevNode_0x201b4f4.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$IsDiscard",
+    "signature": "bool CenturyGame_GameFramework_CoTimerManager__IsDiscard (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, const MethodInfo* method);",
+    "range": "0x201b7b8 .. 0x201b894",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__IsDiscard_0x201b7b8.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$SetDiscard",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager__SetDiscard (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, bool discard, const MethodInfo* method);",
+    "range": "0x201b894 .. 0x201b988",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__SetDiscard_0x201b894.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$SetNextNode",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager__SetNextNode (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, CenturyGame_GameFramework_ICoTimer_o* node, const MethodInfo* method);",
+    "range": "0x201b5d0 .. 0x201b6c4",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__SetNextNode_0x201b5d0.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$SetPrevNode",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager__SetPrevNode (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, CenturyGame_GameFramework_ICoTimer_o* node, const MethodInfo* method);",
+    "range": "0x201b6c4 .. 0x201b7b8",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__SetPrevNode_0x201b6c4.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.CoTimerManager$$UpdateNode",
+    "signature": "void CenturyGame_GameFramework_CoTimerManager__UpdateNode (CenturyGame_GameFramework_CoTimerManager_o* __this, CenturyGame_GameFramework_ICoTimer_o* target, float dt, const MethodInfo* method);",
+    "range": "0x201b988 .. 0x201bd9c",
+    "file": "disasm/CenturyGame.GameFramework.CoTimerManager__UpdateNode_0x201b988.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$.ctor",
+    "signature": "void CenturyGame_GameFramework_ExTimer___ctor (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);",
+    "range": "0x201b26c .. 0x201b3a4",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$Add",
+    "signature": "void CenturyGame_GameFramework_ExTimer__Add (CenturyGame_GameFramework_IFrameTimer_o* target, const MethodInfo* method);",
+    "range": "0x201b054 .. 0x201b10c",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__Add.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$AddTimer",
+    "signature": "void CenturyGame_GameFramework_ExTimer__AddTimer (CenturyGame_GameFramework_ExTimer_o* __this, CenturyGame_GameFramework_IFrameTimer_o* target, const MethodInfo* method);",
+    "range": "0x201ab04 .. 0x201ac08",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__AddTimer.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$Clear",
+    "signature": "void CenturyGame_GameFramework_ExTimer__Clear (const MethodInfo* method);",
+    "range": "0x201b1d0 .. 0x201b26c",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__Clear.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$ClearTimers",
+    "signature": "void CenturyGame_GameFramework_ExTimer__ClearTimers (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);",
+    "range": "0x201ad28 .. 0x201ade0",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__ClearTimers.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$Dump",
+    "signature": "void CenturyGame_GameFramework_ExTimer__Dump (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);",
+    "range": "0x201ade0 .. 0x201aed8",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__Dump.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$LateUpdate",
+    "signature": "void CenturyGame_GameFramework_ExTimer__LateUpdate (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);",
+    "range": "0x201a910 .. 0x201a994",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__LateUpdate.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$OnDestroy",
+    "signature": "void CenturyGame_GameFramework_ExTimer__OnDestroy (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);",
+    "range": "0x201a994 .. 0x201aa1c",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__OnDestroy.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$Remove",
+    "signature": "void CenturyGame_GameFramework_ExTimer__Remove (CenturyGame_GameFramework_IFrameTimer_o* target, bool immediate, const MethodInfo* method);",
+    "range": "0x201b10c .. 0x201b1d0",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__Remove.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$RemoveTimer",
+    "signature": "void CenturyGame_GameFramework_ExTimer__RemoveTimer (CenturyGame_GameFramework_ExTimer_o* __this, CenturyGame_GameFramework_IFrameTimer_o* target, bool immediate, const MethodInfo* method);",
+    "range": "0x201ac08 .. 0x201ad28",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__RemoveTimer.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.ExTimer$$Update",
+    "signature": "void CenturyGame_GameFramework_ExTimer__Update (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);",
+    "range": "0x201a868 .. 0x201a910",
+    "file": "disasm/CenturyGame.GameFramework.ExTimer__Update.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.GameSettingData$$get_Instance",
+    "signature": "CenturyGame_GameFramework_GameSettingData_o* CenturyGame_GameFramework_GameSettingData__get_Instance (const MethodInfo* method);",
+    "range": "0x2025bd8 .. 0x2025dcc",
+    "file": "disasm/CenturyGame.GameFramework.GameSettingData__get_Instance_0x2025bd8.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$.cctor",
+    "signature": "void CenturyGame_GameFramework_VisibleControllerMgr___cctor (const MethodInfo* method);",
+    "range": "0x2027688 .. 0x2027710",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__.cctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$.ctor",
+    "signature": "void CenturyGame_GameFramework_VisibleControllerMgr___ctor (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);",
+    "range": "0x2027538 .. 0x2027688",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$Add",
+    "signature": "void CenturyGame_GameFramework_VisibleControllerMgr__Add (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, CenturyGame_GameFramework_VisibleController_o* visibleController, const MethodInfo* method);",
+    "range": "0x2026d70 .. 0x2026e60",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__Add.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$GetVisibleControllerCount",
+    "signature": "int32_t CenturyGame_GameFramework_VisibleControllerMgr__GetVisibleControllerCount (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);",
+    "range": "0x2026f1c .. 0x20270b8",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__GetVisibleControllerCount.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$get_MainCamera",
+    "signature": "UnityEngine_Camera_o* CenturyGame_GameFramework_VisibleControllerMgr__get_MainCamera (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);",
+    "range": "0x2026cb4 .. 0x2026d70",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__get_MainCamera.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$LateUpdate",
+    "signature": "void CenturyGame_GameFramework_VisibleControllerMgr__LateUpdate (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);",
+    "range": "0x20270b8 .. 0x2027538",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__LateUpdate.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleControllerMgr$$Remove",
+    "signature": "void CenturyGame_GameFramework_VisibleControllerMgr__Remove (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, CenturyGame_GameFramework_VisibleController_o* visibleController, const MethodInfo* method);",
+    "range": "0x2026e60 .. 0x2026f1c",
+    "file": "disasm/CenturyGame.GameFramework.VisibleControllerMgr__Remove.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$.ctor",
+    "signature": "void CenturyGame_GameFramework_VisibleController___ctor (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2026c10 .. 0x2026cb4",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__.ctor.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$AddTarget",
+    "signature": "void CenturyGame_GameFramework_VisibleController__AddTarget (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, const MethodInfo* method);",
+    "range": "0x2026504 .. 0x2026664",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__AddTarget.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$Awake",
+    "signature": "void CenturyGame_GameFramework_VisibleController__Awake (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2026208 .. 0x2026298",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__Awake.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$ClearTargets",
+    "signature": "void CenturyGame_GameFramework_VisibleController__ClearTargets (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2026ab8 .. 0x2026c10",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__ClearTargets.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$GetWorldBounds",
+    "signature": "UnityEngine_Bounds_o CenturyGame_GameFramework_VisibleController__GetWorldBounds (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2025e14 .. 0x2026208",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__GetWorldBounds.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$get_IsEnabled",
+    "signature": "bool CenturyGame_GameFramework_VisibleController__get_IsEnabled (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2025b68 .. 0x2025bd8",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__get_IsEnabled.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$get_isVisible",
+    "signature": "bool CenturyGame_GameFramework_VisibleController__get_isVisible (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2025dcc .. 0x2025e14",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__get_isVisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$IsVisible",
+    "signature": "bool CenturyGame_GameFramework_VisibleController__IsVisible (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, const MethodInfo* method);",
+    "range": "0x2026664 .. 0x2026820",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__IsVisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$OnBecameInvisible",
+    "signature": "void CenturyGame_GameFramework_VisibleController__OnBecameInvisible (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x202646c .. 0x20264b8",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__OnBecameInvisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$OnBecameVisible",
+    "signature": "void CenturyGame_GameFramework_VisibleController__OnBecameVisible (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x20264b8 .. 0x2026504",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__OnBecameVisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$RemoveTarget",
+    "signature": "void CenturyGame_GameFramework_VisibleController__RemoveTarget (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, const MethodInfo* method);",
+    "range": "0x2026a04 .. 0x2026ab8",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__RemoveTarget.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$SetVisible",
+    "signature": "void CenturyGame_GameFramework_VisibleController__SetVisible (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, bool visible, const MethodInfo* method);",
+    "range": "0x2026820 .. 0x2026a04",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__SetVisible.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$SetVisible",
+    "signature": "void CenturyGame_GameFramework_VisibleController__SetVisible (CenturyGame_GameFramework_VisibleController_o* __this, bool visible, const MethodInfo* method);",
+    "range": "0x20262e4 .. 0x202646c",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__SetVisible_0x20262e4.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$SetVisible",
+    "signature": "void CenturyGame_GameFramework_VisibleController__SetVisible (CenturyGame_GameFramework_VisibleController_o* __this, UnityEngine_Object_o* target, bool visible, const MethodInfo* method);",
+    "range": "0x2026820 .. 0x2026a04",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__SetVisible_0x2026820.txt"
+  },
+  {
+    "name": "CenturyGame.GameFramework.VisibleController$$Start",
+    "signature": "void CenturyGame_GameFramework_VisibleController__Start (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);",
+    "range": "0x2026298 .. 0x20262e4",
+    "file": "disasm/CenturyGame.GameFramework.VisibleController__Start.txt"
+  },
+  {
+    "name": "Local_JobLookRotation",
+    "signature": "Local helper called by AvatarBoneTransformJob.Execute; verify implementation",
+    "range": "0x200744c .. 0x2007570",
+    "file": "disasm/Local_JobLookRotation_0x200744c.txt"
+  }
+]

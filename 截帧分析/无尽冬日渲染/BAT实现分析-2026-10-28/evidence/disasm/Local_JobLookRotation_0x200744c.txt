@@ -1,0 +1,76 @@
+Local_JobLookRotation
+Local helper called by AvatarBoneTransformJob.Execute; verify implementation
+0x200744c .. 0x2007570
+0200744c: sub      sp, sp, #0x90
+02007450: stp      d15, d14, [sp, #0x40]
+02007454: stp      d13, d12, [sp, #0x50]
+02007458: stp      d11, d10, [sp, #0x60]
+0200745c: stp      d9, d8, [sp, #0x70]
+02007460: stp      x30, x19, [sp, #0x80]
+02007464: adrp     x19, #0x34ed000
+02007468: ldrb     w8, [x19, #0x859]
+0200746c: mov      v9.16b, v0.16b
+02007470: mov      v8.16b, v2.16b
+02007474: mov      v10.16b, v1.16b
+02007478: fmul     s11, s1, s3
+0200747c: fmul     s12, s2, s4
+02007480: fmul     s0, s0, s5
+02007484: fmul     s14, s9, s4
+02007488: fmul     s15, s1, s5
+0200748c: fmul     s13, s2, s3
+02007490: cbnz     w8, #0x20074b0
+02007494: adrp     x0, #0x32be000
+02007498: ldr      x0, [x0, #0x958]
+0200749c: str      s0, [sp, #4]
+020074a0: bl       #0x1373024 ; 
+020074a4: ldr      s0, [sp, #4]
+020074a8: mov      w8, #1
+020074ac: strb     w8, [x19, #0x859]
+020074b0: adrp     x8, #0x32be000
+020074b4: ldr      x8, [x8, #0x958]
+020074b8: fsub     s11, s11, s14
+020074bc: fsub     s12, s12, s15
+020074c0: fsub     s13, s0, s13
+020074c4: ldr      x0, [x8]
+020074c8: ldr      w8, [x0, #0xe0]
+020074cc: cbnz     w8, #0x20074d4
+020074d0: bl       #0x137319c ; 
+020074d4: fmul     s1, s12, s12
+020074d8: fmul     s2, s13, s13
+020074dc: fmul     s0, s11, s11
+020074e0: fadd     s1, s1, s2
+020074e4: fadd     s0, s0, s1
+020074e8: fmov     s3, #1.00000000
+020074ec: fsqrt    s0, s0
+020074f0: fdiv     s0, s3, s0
+020074f4: fmul     s1, s12, s0
+020074f8: fmul     s2, s13, s0
+020074fc: fmul     s0, s11, s0
+02007500: fmul     s3, s9, s2
+02007504: fmul     s4, s10, s0
+02007508: fmul     s5, s8, s1
+0200750c: fmul     s6, s10, s1
+02007510: fmul     s7, s8, s2
+02007514: fmul     s16, s9, s0
+02007518: stp      s1, s2, [sp, #8]
+0200751c: fsub     s1, s3, s6
+02007520: fsub     s2, s4, s7
+02007524: fsub     s3, s5, s16
+02007528: add      x0, sp, #0x30
+0200752c: add      x1, sp, #8
+02007530: mov      x2, xzr
+02007534: stp      s9, s10, [sp, #0x20]
+02007538: str      s8, [sp, #0x28]
+0200753c: stp      s0, s2, [sp, #0x10]
+02007540: stp      s3, s1, [sp, #0x18]
+02007544: stp      xzr, xzr, [sp, #0x30]
+02007548: bl       #0x2fc7234 ; Unity.Mathematics.quaternion$$.ctor
+0200754c: ldp      s0, s1, [sp, #0x30]
+02007550: ldp      s2, s3, [sp, #0x38]
+02007554: ldp      x30, x19, [sp, #0x80]
+02007558: ldp      d9, d8, [sp, #0x70]
+0200755c: ldp      d11, d10, [sp, #0x60]
+02007560: ldp      d13, d12, [sp, #0x50]
+02007564: ldp      d15, d14, [sp, #0x40]
+02007568: add      sp, sp, #0x90
+0200756c: ret      

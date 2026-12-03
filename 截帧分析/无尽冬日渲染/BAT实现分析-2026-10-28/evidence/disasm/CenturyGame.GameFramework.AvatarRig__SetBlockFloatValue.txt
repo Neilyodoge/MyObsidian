@@ -1,0 +1,64 @@
+CenturyGame.GameFramework.AvatarRig$$SetBlockFloatValue
+void CenturyGame_GameFramework_AvatarRig__SetBlockFloatValue (CenturyGame_GameFramework_AvatarRig_o* __this, int32_t id, float value, const MethodInfo* method);
+0x1ffa934 .. 0x1ffaa28
+01ffa934: str      d8, [sp, #-0x30]!
+01ffa938: str      x30, [sp, #8]
+01ffa93c: stp      x22, x21, [sp, #0x10]
+01ffa940: stp      x20, x19, [sp, #0x20]
+01ffa944: mov      w19, w1
+01ffa948: mov      x20, x0
+01ffa94c: mov      w0, #0x56b9
+01ffa950: mov      x1, xzr
+01ffa954: mov      v8.16b, v0.16b
+01ffa958: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa95c: tbz      w0, #0, #0x1ffa994
+01ffa960: mov      w0, #0x56b9
+01ffa964: mov      x1, xzr
+01ffa968: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa96c: cbz      x0, #0x1ffaa0c
+01ffa970: mov      x1, x20
+01ffa974: mov      w2, w19
+01ffa978: ldp      x20, x19, [sp, #0x20]
+01ffa97c: ldp      x22, x21, [sp, #0x10]
+01ffa980: ldr      x30, [sp, #8]
+01ffa984: mov      v0.16b, v8.16b
+01ffa988: mov      x3, xzr
+01ffa98c: ldr      d8, [sp], #0x30
+01ffa990: b        #0x212bca8 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_376
+01ffa994: mov      x0, x20
+01ffa998: bl       #0x1ffa00c ; CenturyGame.GameFramework.AvatarRig$$CheckBlock
+01ffa99c: ldr      x8, [x20, #0x38]
+01ffa9a0: cbz      x8, #0x1ffaa0c
+01ffa9a4: mov      x22, xzr
+01ffa9a8: ldr      w9, [x8, #0x18]
+01ffa9ac: cmp      w22, w9
+01ffa9b0: b.ge     #0x1ffaa10
+01ffa9b4: cmp      w22, w9
+01ffa9b8: b.hs     #0x1ffaa24
+01ffa9bc: add      x8, x8, x22, lsl #3
+01ffa9c0: ldr      x21, [x8, #0x20]
+01ffa9c4: cbz      x21, #0x1ffaa0c
+01ffa9c8: ldr      x1, [x20, #0x78]
+01ffa9cc: mov      x0, x21
+01ffa9d0: mov      x2, xzr
+01ffa9d4: bl       #0x30344bc ; UnityEngine.Renderer$$GetPropertyBlock
+01ffa9d8: ldr      x0, [x20, #0x78]
+01ffa9dc: cbz      x0, #0x1ffaa0c
+01ffa9e0: mov      w1, w19
+01ffa9e4: mov      v0.16b, v8.16b
+01ffa9e8: mov      x2, xzr
+01ffa9ec: bl       #0x30339e4 ; UnityEngine.MaterialPropertyBlock$$SetFloat
+01ffa9f0: ldr      x1, [x20, #0x78]
+01ffa9f4: mov      x0, x21
+01ffa9f8: mov      x2, xzr
+01ffa9fc: bl       #0x3034424 ; UnityEngine.Renderer$$SetPropertyBlock
+01ffaa00: ldr      x8, [x20, #0x38]
+01ffaa04: add      x22, x22, #1
+01ffaa08: cbnz     x8, #0x1ffa9a8
+01ffaa0c: bl       #0x13732c0
+01ffaa10: ldp      x20, x19, [sp, #0x20]
+01ffaa14: ldp      x22, x21, [sp, #0x10]
+01ffaa18: ldr      x30, [sp, #8]
+01ffaa1c: ldr      d8, [sp], #0x30
+01ffaa20: ret      
+01ffaa24: bl       #0x13732c8

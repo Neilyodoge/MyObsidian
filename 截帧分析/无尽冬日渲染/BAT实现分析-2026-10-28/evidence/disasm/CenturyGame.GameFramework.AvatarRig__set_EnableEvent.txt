@@ -1,0 +1,6 @@
+CenturyGame.GameFramework.AvatarRig$$set_EnableEvent
+void CenturyGame_GameFramework_AvatarRig__set_EnableEvent (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);
+0x1ff85c8 .. 0x1ff85d4
+01ff85c8: and      w8, w1, #1
+01ff85cc: strb     w8, [x0, #0xd2]
+01ff85d0: ret      

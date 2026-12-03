@@ -1,0 +1,36 @@
+CenturyGame.GameFramework.AvatarRigBoneGroup$$get_Count
+int32_t CenturyGame_GameFramework_AvatarRigBoneGroup__get_Count (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);
+0x1ffae80 .. 0x1ffaf04
+01ffae80: str      x30, [sp, #-0x20]!
+01ffae84: stp      x20, x19, [sp, #0x10]
+01ffae88: adrp     x20, #0x34ed000
+01ffae8c: ldrb     w8, [x20, #0x7e9]
+01ffae90: mov      x19, x0
+01ffae94: tbnz     w8, #0, #0x1ffaeac
+01ffae98: adrp     x0, #0x3304000
+01ffae9c: ldr      x0, [x0, #0xe60]
+01ffaea0: bl       #0x1373024
+01ffaea4: mov      w8, #1
+01ffaea8: strb     w8, [x20, #0x7e9]
+01ffaeac: mov      w0, #0x56b2
+01ffaeb0: mov      x1, xzr
+01ffaeb4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffaeb8: tbz      w0, #0, #0x1ffaee0
+01ffaebc: mov      w0, #0x56b2
+01ffaec0: mov      x1, xzr
+01ffaec4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffaec8: cbz      x0, #0x1ffaf00
+01ffaecc: mov      x1, x19
+01ffaed0: ldp      x20, x19, [sp, #0x10]
+01ffaed4: mov      x2, xzr
+01ffaed8: ldr      x30, [sp], #0x20
+01ffaedc: b        #0x21161c4 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_3
+01ffaee0: ldr      x0, [x19, #0x30]
+01ffaee4: cbz      x0, #0x1ffaf00
+01ffaee8: adrp     x8, #0x3304000
+01ffaeec: ldr      x8, [x8, #0xe60]
+01ffaef0: ldp      x20, x19, [sp, #0x10]
+01ffaef4: ldr      x1, [x8]
+01ffaef8: ldr      x30, [sp], #0x20
+01ffaefc: b        #0x26146b4 ; System.Collections.Generic.Dictionary<object, object>$$get_Count
+01ffaf00: bl       #0x13732c0

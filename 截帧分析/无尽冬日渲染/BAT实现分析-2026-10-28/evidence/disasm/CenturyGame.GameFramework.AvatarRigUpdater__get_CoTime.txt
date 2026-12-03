@@ -1,0 +1,22 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$get_CoTime
+float CenturyGame_GameFramework_AvatarRigUpdater__get_CoTime (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, const MethodInfo* method);
+0x1ffe644 .. 0x1ffe690
+01ffe644: stp      x30, x19, [sp, #-0x10]!
+01ffe648: mov      x19, x0
+01ffe64c: mov      w0, #0x56d1
+01ffe650: mov      x1, xzr
+01ffe654: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffe658: tbz      w0, #0, #0x1ffe67c
+01ffe65c: mov      w0, #0x56d1
+01ffe660: mov      x1, xzr
+01ffe664: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffe668: cbz      x0, #0x1ffe68c
+01ffe66c: mov      x1, x19
+01ffe670: mov      x2, xzr
+01ffe674: ldp      x30, x19, [sp], #0x10
+01ffe678: b        #0x2116b54 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_14
+01ffe67c: adrp     x8, #0x858000
+01ffe680: ldr      s0, [x8, #0x41c]
+01ffe684: ldp      x30, x19, [sp], #0x10
+01ffe688: ret      
+01ffe68c: bl       #0x13732c0

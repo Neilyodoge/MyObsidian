@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$set_CoRecord
+void CenturyGame_GameFramework_AvatarRigUpdater__set_CoRecord (CenturyGame_GameFramework_AvatarRigUpdater_o* __this, float value, const MethodInfo* method);
+0x1ffe63c .. 0x1ffe644
+01ffe63c: str      s0, [x0, #0x38]
+01ffe640: ret      

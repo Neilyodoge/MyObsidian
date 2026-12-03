@@ -1,0 +1,256 @@
+CenturyGame.GameFramework.VisibleController$$GetWorldBounds
+UnityEngine_Bounds_o CenturyGame_GameFramework_VisibleController__GetWorldBounds (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);
+0x2025e14 .. 0x2026208
+02025e14: sub      sp, sp, #0x120
+02025e18: stp      d15, d14, [sp, #0xc0]
+02025e1c: stp      d13, d12, [sp, #0xd0]
+02025e20: stp      d11, d10, [sp, #0xe0]
+02025e24: stp      d9, d8, [sp, #0xf0]
+02025e28: stp      x29, x30, [sp, #0x100]
+02025e2c: stp      x20, x19, [sp, #0x110]
+02025e30: mov      x20, x0
+02025e34: movi     v0.2d, #0000000000000000
+02025e38: mov      w0, #0x1c1a
+02025e3c: mov      x1, xzr
+02025e40: mov      x19, x8
+02025e44: stp      q0, q0, [sp, #0xa0]
+02025e48: stp      q0, q0, [sp, #0x80]
+02025e4c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02025e50: tbz      w0, #0, #0x2025e78
+02025e54: mov      w0, #0x1c1a
+02025e58: mov      x1, xzr
+02025e5c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02025e60: cbz      x0, #0x2026204
+02025e64: add      x8, sp, #0x40
+02025e68: mov      x1, x20
+02025e6c: mov      x2, xzr
+02025e70: bl       #0x214d31c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_925
+02025e74: b        #0x2025edc
+02025e78: ldp      s1, s2, [x20, #0x40]
+02025e7c: ldr      s3, [x20, #0x48]
+02025e80: adrp     x8, #0x858000
+02025e84: ldr      s0, [x8, #0x33c]
+02025e88: fmul     s1, s1, s1
+02025e8c: fmul     s2, s2, s2
+02025e90: fadd     s1, s1, s2
+02025e94: fmul     s2, s3, s3
+02025e98: fadd     s1, s2, s1
+02025e9c: fcmp     s1, s0
+02025ea0: b.pl     #0x2025ef0
+02025ea4: ldp      s1, s2, [x20, #0x4c]
+02025ea8: ldr      s3, [x20, #0x54]
+02025eac: fmul     s1, s1, s1
+02025eb0: fmul     s2, s2, s2
+02025eb4: fadd     s1, s1, s2
+02025eb8: fmul     s2, s3, s3
+02025ebc: fadd     s1, s2, s1
+02025ec0: fcmp     s1, s0
+02025ec4: b.pl     #0x2025ef0
+02025ec8: ldr      x0, [x20, #0x38]
+02025ecc: cbz      x0, #0x2026204
+02025ed0: add      x8, sp, #0x40
+02025ed4: mov      x1, xzr
+02025ed8: bl       #0x3033d04 ; UnityEngine.Renderer$$get_bounds
+02025edc: ldr      x8, [sp, #0x50]
+02025ee0: ldr      q0, [sp, #0x40]
+02025ee4: str      x8, [x19, #0x10]
+02025ee8: str      q0, [x19]
+02025eec: b        #0x20261e4
+02025ef0: mov      x0, x20
+02025ef4: mov      x1, xzr
+02025ef8: bl       #0x3063858 ; UnityEngine.Component$$get_transform
+02025efc: cbz      x0, #0x2026204
+02025f00: add      x8, sp, #0x40
+02025f04: mov      x1, xzr
+02025f08: bl       #0x3072ea4 ; UnityEngine.Transform$$get_localToWorldMatrix
+02025f0c: ldp      q0, q1, [sp, #0x40]
+02025f10: ldp      q2, q3, [sp, #0x60]
+02025f14: add      x0, sp, #0x80
+02025f18: mov      x1, xzr
+02025f1c: stp      q0, q1, [sp, #0x80]
+02025f20: stp      q2, q3, [sp, #0xa0]
+02025f24: ldp      s0, s9, [x20, #0x40]
+02025f28: ldp      s10, s1, [x20, #0x48]
+02025f2c: ldp      s11, s12, [x20, #0x50]
+02025f30: fadd     s14, s0, s1
+02025f34: fadd     s15, s9, s11
+02025f38: fadd     s8, s10, s12
+02025f3c: stp      s0, s1, [sp, #0x24]
+02025f40: mov      v0.16b, v14.16b
+02025f44: mov      v1.16b, v15.16b
+02025f48: mov      v2.16b, v8.16b
+02025f4c: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02025f50: fsub     s12, s10, s12
+02025f54: stp      s0, s1, [sp, #4]
+02025f58: str      s2, [sp, #0xc]
+02025f5c: add      x0, sp, #0x80
+02025f60: mov      v0.16b, v14.16b
+02025f64: mov      v1.16b, v15.16b
+02025f68: mov      v2.16b, v12.16b
+02025f6c: mov      x1, xzr
+02025f70: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02025f74: fsub     s9, s9, s11
+02025f78: mov      v13.16b, v0.16b
+02025f7c: mov      v10.16b, v1.16b
+02025f80: str      s2, [sp]
+02025f84: add      x0, sp, #0x80
+02025f88: mov      v0.16b, v14.16b
+02025f8c: mov      v1.16b, v9.16b
+02025f90: mov      v2.16b, v8.16b
+02025f94: mov      x1, xzr
+02025f98: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02025f9c: mov      v11.16b, v0.16b
+02025fa0: stp      s2, s1, [sp, #0x38]
+02025fa4: add      x0, sp, #0x80
+02025fa8: mov      v0.16b, v14.16b
+02025fac: mov      v1.16b, v9.16b
+02025fb0: mov      v2.16b, v12.16b
+02025fb4: mov      x1, xzr
+02025fb8: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02025fbc: stp      s1, s0, [sp, #0x30]
+02025fc0: ldp      s1, s0, [sp, #0x24]
+02025fc4: str      s2, [sp, #0x2c]
+02025fc8: add      x0, sp, #0x80
+02025fcc: mov      v2.16b, v8.16b
+02025fd0: fsub     s14, s1, s0
+02025fd4: mov      v0.16b, v14.16b
+02025fd8: mov      v1.16b, v15.16b
+02025fdc: mov      x1, xzr
+02025fe0: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02025fe4: stp      s1, s0, [sp, #0x24]
+02025fe8: str      s2, [sp, #0x20]
+02025fec: add      x0, sp, #0x80
+02025ff0: mov      v0.16b, v14.16b
+02025ff4: mov      v1.16b, v15.16b
+02025ff8: mov      v2.16b, v12.16b
+02025ffc: mov      x1, xzr
+02026000: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02026004: mov      v15.16b, v0.16b
+02026008: stp      s2, s1, [sp, #0x18]
+0202600c: add      x0, sp, #0x80
+02026010: mov      v0.16b, v14.16b
+02026014: mov      v1.16b, v9.16b
+02026018: mov      v2.16b, v8.16b
+0202601c: mov      x1, xzr
+02026020: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02026024: stp      s1, s0, [sp, #0x10]
+02026028: mov      v8.16b, v2.16b
+0202602c: add      x0, sp, #0x80
+02026030: mov      v0.16b, v14.16b
+02026034: mov      v1.16b, v9.16b
+02026038: mov      v2.16b, v12.16b
+0202603c: mov      x1, xzr
+02026040: bl       #0x3059f8c ; UnityEngine.Matrix4x4$$MultiplyPoint
+02026044: ldp      s3, s5, [sp, #4]
+02026048: ldr      s7, [sp, #0xc]
+0202604c: ldr      s17, [sp]
+02026050: ldp      s19, s18, [sp, #0x38]
+02026054: fcmp     s3, s13
+02026058: fcsel    s4, s3, s13, mi
+0202605c: fcsel    s3, s3, s13, gt
+02026060: fcmp     s5, s10
+02026064: fcsel    s6, s5, s10, mi
+02026068: fcsel    s5, s5, s10, gt
+0202606c: fcmp     s7, s17
+02026070: fcsel    s16, s7, s17, mi
+02026074: fcsel    s7, s7, s17, gt
+02026078: fcmp     s4, s11
+0202607c: fcsel    s4, s4, s11, mi
+02026080: fcmp     s6, s18
+02026084: fcsel    s6, s6, s18, mi
+02026088: fcmp     s16, s19
+0202608c: fcsel    s16, s16, s19, mi
+02026090: fcmp     s3, s11
+02026094: fcsel    s3, s3, s11, gt
+02026098: fcmp     s5, s18
+0202609c: fcsel    s5, s5, s18, gt
+020260a0: fcmp     s7, s19
+020260a4: fcsel    s7, s7, s19, gt
+020260a8: ldp      s19, s18, [sp, #0x30]
+020260ac: ldr      s20, [sp, #0x2c]
+020260b0: fmov     s17, #0.50000000
+020260b4: fcmp     s4, s18
+020260b8: fcsel    s4, s4, s18, mi
+020260bc: fcmp     s6, s19
+020260c0: fcsel    s6, s6, s19, mi
+020260c4: fcmp     s16, s20
+020260c8: fcsel    s16, s16, s20, mi
+020260cc: fcmp     s3, s18
+020260d0: fcsel    s3, s3, s18, gt
+020260d4: fcmp     s5, s19
+020260d8: fcsel    s5, s5, s19, gt
+020260dc: ldp      s19, s18, [sp, #0x24]
+020260e0: fcmp     s7, s20
+020260e4: fcsel    s7, s7, s20, gt
+020260e8: ldr      s20, [sp, #0x20]
+020260ec: fcmp     s4, s18
+020260f0: fcsel    s4, s4, s18, mi
+020260f4: fcmp     s6, s19
+020260f8: fcsel    s6, s6, s19, mi
+020260fc: fcmp     s16, s20
+02026100: fcsel    s16, s16, s20, mi
+02026104: fcmp     s3, s18
+02026108: fcsel    s3, s3, s18, gt
+0202610c: fcmp     s5, s19
+02026110: fcsel    s5, s5, s19, gt
+02026114: ldp      s19, s18, [sp, #0x18]
+02026118: fcmp     s7, s20
+0202611c: fcsel    s7, s7, s20, gt
+02026120: fcmp     s4, s15
+02026124: fcsel    s4, s4, s15, mi
+02026128: fcmp     s6, s18
+0202612c: fcsel    s6, s6, s18, mi
+02026130: fcmp     s16, s19
+02026134: fcsel    s16, s16, s19, mi
+02026138: fcmp     s3, s15
+0202613c: fcsel    s3, s3, s15, gt
+02026140: fcmp     s5, s18
+02026144: fcsel    s5, s5, s18, gt
+02026148: fcmp     s7, s19
+0202614c: fcsel    s7, s7, s19, gt
+02026150: ldp      s19, s18, [sp, #0x10]
+02026154: fcmp     s4, s18
+02026158: fcsel    s4, s4, s18, mi
+0202615c: fcmp     s6, s19
+02026160: fcsel    s6, s6, s19, mi
+02026164: fcmp     s16, s8
+02026168: fcsel    s16, s16, s8, mi
+0202616c: fcmp     s3, s18
+02026170: fcsel    s3, s3, s18, gt
+02026174: fcmp     s5, s19
+02026178: fcsel    s5, s5, s19, gt
+0202617c: fcmp     s7, s8
+02026180: fcsel    s7, s7, s8, gt
+02026184: fcmp     s4, s0
+02026188: fcsel    s4, s4, s0, mi
+0202618c: fcmp     s6, s1
+02026190: fcsel    s6, s6, s1, mi
+02026194: fcmp     s16, s2
+02026198: fcsel    s16, s16, s2, mi
+0202619c: fcmp     s3, s0
+020261a0: fcsel    s0, s3, s0, gt
+020261a4: fcmp     s5, s1
+020261a8: fcsel    s1, s5, s1, gt
+020261ac: fcmp     s7, s2
+020261b0: fcsel    s2, s7, s2, gt
+020261b4: fsub     s0, s0, s4
+020261b8: fsub     s1, s1, s6
+020261bc: fsub     s2, s2, s16
+020261c0: fmul     s0, s0, s17
+020261c4: fmul     s1, s1, s17
+020261c8: fmul     s2, s2, s17
+020261cc: fadd     s3, s4, s0
+020261d0: fadd     s4, s6, s1
+020261d4: fadd     s5, s16, s2
+020261d8: stp      s3, s4, [x19]
+020261dc: stp      s5, s0, [x19, #8]
+020261e0: stp      s1, s2, [x19, #0x10]
+020261e4: ldp      x20, x19, [sp, #0x110]
+020261e8: ldp      x29, x30, [sp, #0x100]
+020261ec: ldp      d9, d8, [sp, #0xf0]
+020261f0: ldp      d11, d10, [sp, #0xe0]
+020261f4: ldp      d13, d12, [sp, #0xd0]
+020261f8: ldp      d15, d14, [sp, #0xc0]
+020261fc: add      sp, sp, #0x120
+02026200: ret      
+02026204: bl       #0x13732c0

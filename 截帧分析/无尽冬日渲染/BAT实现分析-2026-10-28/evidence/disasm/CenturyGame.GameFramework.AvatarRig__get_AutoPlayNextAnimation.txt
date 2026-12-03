@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRig$$get_AutoPlayNextAnimation
+bool CenturyGame_GameFramework_AvatarRig__get_AutoPlayNextAnimation (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff8700 .. 0x1ff8708
+01ff8700: ldrb     w0, [x0, #0xd3]
+01ff8704: ret      

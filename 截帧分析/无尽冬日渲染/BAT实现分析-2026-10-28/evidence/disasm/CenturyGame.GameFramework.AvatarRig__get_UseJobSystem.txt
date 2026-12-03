@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRig$$get_UseJobSystem
+bool CenturyGame_GameFramework_AvatarRig__get_UseJobSystem (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff85ac .. 0x1ff85b4
+01ff85ac: ldrb     w0, [x0, #0xd1]
+01ff85b0: ret      

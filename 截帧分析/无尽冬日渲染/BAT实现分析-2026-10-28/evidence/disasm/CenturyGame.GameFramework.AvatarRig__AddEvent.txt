@@ -1,0 +1,175 @@
+CenturyGame.GameFramework.AvatarRig$$AddEvent
+void CenturyGame_GameFramework_AvatarRig__AddEvent (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float time, CallbackDefine_AnimatorEventHandler_o* onEvent, System_String_o* param, const MethodInfo* method);
+0x1ff6ef8 .. 0x1ff71a8
+01ff6ef8: sub      sp, sp, #0x60
+01ff6efc: str      d8, [sp, #0x10]
+01ff6f00: stp      x30, x25, [sp, #0x20]
+01ff6f04: stp      x24, x23, [sp, #0x30]
+01ff6f08: stp      x22, x21, [sp, #0x40]
+01ff6f0c: stp      x20, x19, [sp, #0x50]
+01ff6f10: adrp     x23, #0x34ed000
+01ff6f14: ldrb     w8, [x23, #0x7de]
+01ff6f18: mov      x20, x3
+01ff6f1c: mov      x22, x2
+01ff6f20: mov      v8.16b, v0.16b
+01ff6f24: mov      x21, x1
+01ff6f28: mov      x19, x0
+01ff6f2c: tbnz     w8, #0, #0x1ff6fa4
+01ff6f30: adrp     x0, #0x3304000
+01ff6f34: ldr      x0, [x0, #0xcd8]
+01ff6f38: bl       #0x1373024
+01ff6f3c: adrp     x0, #0x3304000
+01ff6f40: ldr      x0, [x0, #0xce0]
+01ff6f44: bl       #0x1373024
+01ff6f48: adrp     x0, #0x3304000
+01ff6f4c: ldr      x0, [x0, #0xce8]
+01ff6f50: bl       #0x1373024
+01ff6f54: adrp     x0, #0x3304000
+01ff6f58: ldr      x0, [x0, #0xcf0]
+01ff6f5c: bl       #0x1373024
+01ff6f60: adrp     x0, #0x3304000
+01ff6f64: ldr      x0, [x0, #0xcf8]
+01ff6f68: bl       #0x1373024
+01ff6f6c: adrp     x0, #0x3304000
+01ff6f70: ldr      x0, [x0, #0xd00]
+01ff6f74: bl       #0x1373024
+01ff6f78: adrp     x0, #0x3304000
+01ff6f7c: ldr      x0, [x0, #0xd08]
+01ff6f80: bl       #0x1373024
+01ff6f84: adrp     x0, #0x3304000
+01ff6f88: ldr      x0, [x0, #0xd10]
+01ff6f8c: bl       #0x1373024
+01ff6f90: adrp     x0, #0x32be000
+01ff6f94: ldr      x0, [x0, #0x598]
+01ff6f98: bl       #0x1373024
+01ff6f9c: mov      w8, #1
+01ff6fa0: strb     w8, [x23, #0x7de]
+01ff6fa4: mov      w0, #0x235
+01ff6fa8: mov      x1, xzr
+01ff6fac: str      xzr, [sp, #0x18]
+01ff6fb0: str      xzr, [sp, #8]
+01ff6fb4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff6fb8: tbz      w0, #0, #0x1ff6fec
+01ff6fbc: mov      w0, #0x235
+01ff6fc0: mov      x1, xzr
+01ff6fc4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff6fc8: cbz      x0, #0x1ff71a4
+01ff6fcc: mov      x1, x19
+01ff6fd0: mov      x2, x21
+01ff6fd4: mov      v0.16b, v8.16b
+01ff6fd8: mov      x3, x22
+01ff6fdc: mov      x4, x20
+01ff6fe0: mov      x5, xzr
+01ff6fe4: bl       #0x211f8b0 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_167
+01ff6fe8: b        #0x1ff7188
+01ff6fec: adrp     x8, #0x32be000
+01ff6ff0: ldr      x8, [x8, #0x598]
+01ff6ff4: ldr      x23, [x19, #0x20]
+01ff6ff8: ldr      x0, [x8]
+01ff6ffc: ldr      w8, [x0, #0xe0]
+01ff7000: cbnz     w8, #0x1ff7008
+01ff7004: bl       #0x137319c
+01ff7008: mov      x0, x23
+01ff700c: mov      x1, xzr
+01ff7010: mov      x2, xzr
+01ff7014: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+01ff7018: tbnz     w0, #0, #0x1ff7188
+01ff701c: ldr      x0, [x19, #0xc8]
+01ff7020: cbz      x0, #0x1ff71a4
+01ff7024: adrp     x8, #0x3304000
+01ff7028: ldr      x8, [x8, #0xce0]
+01ff702c: add      x2, sp, #0x18
+01ff7030: mov      x1, x21
+01ff7034: ldr      x3, [x8]
+01ff7038: bl       #0x2616438 ; System.Collections.Generic.Dictionary<object, object>$$TryGetValue
+01ff703c: tbnz     w0, #0, #0x1ff7088
+01ff7040: adrp     x8, #0x3304000
+01ff7044: ldr      x8, [x8, #0xd10]
+01ff7048: ldr      x0, [x8]
+01ff704c: bl       #0x13732b0
+01ff7050: adrp     x8, #0x3304000
+01ff7054: ldr      x8, [x8, #0xcf8]
+01ff7058: mov      x23, x0
+01ff705c: ldr      x1, [x8]
+01ff7060: bl       #0x2838df4 ; System.Collections.Generic.List<object>$$.ctor
+01ff7064: str      x23, [sp, #0x18]
+01ff7068: ldr      x0, [x19, #0xc8]
+01ff706c: cbz      x0, #0x1ff71a4
+01ff7070: adrp     x8, #0x3304000
+01ff7074: ldr      x8, [x8, #0xcd8]
+01ff7078: mov      x1, x21
+01ff707c: mov      x2, x23
+01ff7080: ldr      x3, [x8]
+01ff7084: bl       #0x2614904 ; System.Collections.Generic.Dictionary<object, object>$$Add
+01ff7088: ldr      x0, [x19, #0x20]
+01ff708c: cbz      x0, #0x1ff71a4
+01ff7090: add      x2, sp, #8
+01ff7094: mov      x1, x21
+01ff7098: bl       #0x1ff985c ; CenturyGame.GameFramework.AvatarRigConfig$$FindClipConfig
+01ff709c: tbz      w0, #0, #0x1ff70b4
+01ff70a0: ldr      x8, [sp, #8]
+01ff70a4: cbz      x8, #0x1ff71a4
+01ff70a8: ldr      s0, [x8, #0x18]
+01ff70ac: fcmp     s0, s8
+01ff70b0: fcsel    s8, s8, s0, gt
+01ff70b4: ldr      x8, [sp, #0x18]
+01ff70b8: cbz      x8, #0x1ff71a4
+01ff70bc: adrp     x25, #0x3304000
+01ff70c0: ldr      w24, [x8, #0x18]
+01ff70c4: ldr      x25, [x25, #0xd08]
+01ff70c8: mov      w23, w24
+01ff70cc: cmp      w24, #0
+01ff70d0: b.le     #0x1ff70fc
+01ff70d4: ldr      x0, [sp, #0x18]
+01ff70d8: cbz      x0, #0x1ff71a4
+01ff70dc: ldr      x2, [x25]
+01ff70e0: sub      w24, w23, #1
+01ff70e4: mov      w1, w24
+01ff70e8: bl       #0x2839348 ; System.Collections.Generic.List<object>$$get_Item
+01ff70ec: cbz      x0, #0x1ff71a4
+01ff70f0: ldr      s0, [x0, #0x10]
+01ff70f4: fcmp     s0, s8
+01ff70f8: b.hi     #0x1ff70c8
+01ff70fc: adrp     x8, #0x3304000
+01ff7100: ldr      x8, [x8, #0xce8]
+01ff7104: ldr      x0, [x8]
+01ff7108: bl       #0x13732b0
+01ff710c: mov      x1, xzr
+01ff7110: mov      x24, x0
+01ff7114: bl       #0x2de1824 ; System.Object$$.ctor
+01ff7118: cbz      x24, #0x1ff71a4
+01ff711c: mov      x0, x24
+01ff7120: str      s8, [x24, #0x10]
+01ff7124: str      x22, [x0, #0x20]!
+01ff7128: mov      x1, x22
+01ff712c: bl       #0x1372fd0
+01ff7130: mov      x0, x20
+01ff7134: mov      x1, xzr
+01ff7138: bl       #0x2ca8450 ; System.String$$IsNullOrEmpty
+01ff713c: tst      w0, #1
+01ff7140: csel     x1, x21, x20, ne
+01ff7144: mov      x0, x24
+01ff7148: str      x1, [x0, #0x18]!
+01ff714c: bl       #0x1372fd0
+01ff7150: ldr      x0, [sp, #0x18]
+01ff7154: cbz      x0, #0x1ff71a4
+01ff7158: adrp     x8, #0x3304000
+01ff715c: ldr      x8, [x8, #0xcf0]
+01ff7160: mov      w1, w23
+01ff7164: mov      x2, x24
+01ff7168: ldr      x3, [x8]
+01ff716c: bl       #0x283a3b8 ; System.Collections.Generic.List<object>$$Insert
+01ff7170: ldr      s0, [x19, #0x90]
+01ff7174: fcmp     s8, s0
+01ff7178: b.pl     #0x1ff7188
+01ff717c: ldr      w8, [x19, #0xc0]
+01ff7180: add      w8, w8, #1
+01ff7184: str      w8, [x19, #0xc0]
+01ff7188: ldp      x20, x19, [sp, #0x50]
+01ff718c: ldp      x22, x21, [sp, #0x40]
+01ff7190: ldp      x24, x23, [sp, #0x30]
+01ff7194: ldp      x30, x25, [sp, #0x20]
+01ff7198: ldr      d8, [sp, #0x10]
+01ff719c: add      sp, sp, #0x60
+01ff71a0: ret      
+01ff71a4: bl       #0x13732c0

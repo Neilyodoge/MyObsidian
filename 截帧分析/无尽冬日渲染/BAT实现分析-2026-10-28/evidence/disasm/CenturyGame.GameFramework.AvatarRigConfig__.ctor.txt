@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRigConfig$$.ctor
+void CenturyGame_GameFramework_AvatarRigConfig___ctor (CenturyGame_GameFramework_AvatarRigConfig_o* __this, const MethodInfo* method);
+0x2000e8c .. 0x2000e94
+02000e8c: mov      x1, xzr
+02000e90: b        #0x3067524 ; UnityEngine.ScriptableObject$$.ctor

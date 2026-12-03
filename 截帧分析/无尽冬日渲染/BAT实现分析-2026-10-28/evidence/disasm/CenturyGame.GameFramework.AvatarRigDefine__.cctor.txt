@@ -1,0 +1,53 @@
+CenturyGame.GameFramework.AvatarRigDefine$$.cctor
+void CenturyGame_GameFramework_AvatarRigDefine___cctor (const MethodInfo* method);
+0x2000eb4 .. 0x2000f7c
+02000eb4: stp      x30, x23, [sp, #-0x30]!
+02000eb8: stp      x22, x21, [sp, #0x10]
+02000ebc: stp      x20, x19, [sp, #0x20]
+02000ec0: adrp     x22, #0x34ed000
+02000ec4: adrp     x23, #0x32c6000
+02000ec8: adrp     x19, #0x3304000
+02000ecc: adrp     x21, #0x3305000
+02000ed0: adrp     x20, #0x3305000
+02000ed4: ldrb     w8, [x22, #0x823]
+02000ed8: ldr      x23, [x23, #0x128]
+02000edc: ldr      x19, [x19, #0xde8]
+02000ee0: ldr      x21, [x21, #0x140]
+02000ee4: ldr      x20, [x20, #0x148]
+02000ee8: tbnz     w8, #0, #0x2000f24
+02000eec: adrp     x0, #0x3304000
+02000ef0: ldr      x0, [x0, #0xde8]
+02000ef4: bl       #0x1373024
+02000ef8: adrp     x0, #0x3305000
+02000efc: ldr      x0, [x0, #0x140]
+02000f00: bl       #0x1373024
+02000f04: adrp     x0, #0x3305000
+02000f08: ldr      x0, [x0, #0x148]
+02000f0c: bl       #0x1373024
+02000f10: adrp     x0, #0x32c6000
+02000f14: ldr      x0, [x0, #0x128]
+02000f18: bl       #0x1373024
+02000f1c: mov      w8, #1
+02000f20: strb     w8, [x22, #0x823]
+02000f24: ldr      x0, [x23]
+02000f28: mov      x1, xzr
+02000f2c: bl       #0x3033ab4 ; UnityEngine.Shader$$PropertyToID
+02000f30: ldr      x8, [x19]
+02000f34: mov      x1, xzr
+02000f38: ldr      x8, [x8, #0xb8]
+02000f3c: str      w0, [x8]
+02000f40: ldr      x0, [x21]
+02000f44: bl       #0x3033ab4 ; UnityEngine.Shader$$PropertyToID
+02000f48: ldr      x8, [x19]
+02000f4c: mov      x1, xzr
+02000f50: ldr      x8, [x8, #0xb8]
+02000f54: str      w0, [x8, #4]
+02000f58: ldr      x0, [x20]
+02000f5c: bl       #0x3033ab4 ; UnityEngine.Shader$$PropertyToID
+02000f60: ldr      x8, [x19]
+02000f64: ldp      x20, x19, [sp, #0x20]
+02000f68: ldp      x22, x21, [sp, #0x10]
+02000f6c: ldr      x8, [x8, #0xb8]
+02000f70: str      w0, [x8, #8]
+02000f74: ldp      x30, x23, [sp], #0x30
+02000f78: ret      

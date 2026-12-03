@@ -1,0 +1,69 @@
+// Readable reconstruction of observed BAT layout, not original source.
+// Integration reference: adapt declarations to the rendering pipeline.
+// Source: event173-vs.txt, ResourceId::42738.
+// _Offset is observed; BatTexture is our reference name.
+Texture2D<float4> BatTexture;
+SamplerState BatSampler; // Linear: matrix interpolation; Point: stepped pose.
+
+struct AffineRows { float4 r0; float4 r1; float4 r2; };
+
+AffineRows ReadRows(float2 baseUV, uint bone, float inverseWidth)
+{
+    float2 uv = baseUV + float2(3.0 * bone * inverseWidth, 0);
+    AffineRows m;
+    m.r0 = BatTexture.SampleLevel(BatSampler, uv, 0);
+    m.r1 = BatTexture.SampleLevel(BatSampler, uv + float2(inverseWidth, 0), 0);
+    m.r2 = BatTexture.SampleLevel(BatSampler, uv + float2(2 * inverseWidth, 0), 0);
+    return m;
+}
+
+float4 ComposeRow(float4 g, AffineRows b)
+{
+    return g.x*b.r0 + g.y*b.r1 + g.z*b.r2 + float4(0,0,0,g.w);
+}
+
+float3 TransformPosition(AffineRows m, float3 p)
+{
+    float4 v = float4(p, 1);
+    return float3(dot(m.r0,v), dot(m.r1,v), dot(m.r2,v));
+}
+
+float3 SkinPositionBG(float3 position, uint4 bones, float4 weights,
+                      float4 offset, float inverseWidth)
+{
+    float3 result = 0;
+    [loop]
+    for (uint i=0; i<4; ++i)
+    {
+        if (weights[i]<=0) continue;
+        AffineRows b = ReadRows(offset.xy,bones[i],inverseWidth);
+        AffineRows g = ReadRows(offset.zw,bones[i],inverseWidth);
+        AffineRows gb;
+        gb.r0=ComposeRow(g.r0,b);
+        gb.r1=ComposeRow(g.r1,b);
+        gb.r2=ComposeRow(g.r2,b);
+        result += weights[i]*TransformPosition(gb,position);
+    }
+    return result;
+}
+
+// Current-project optimization: pre-bake G*B.
+// One-pose matrix sample instructions are halved.
+// Quantizing the precomputed result to half can change precision.
+float3 SkinPositionPremultiplied(float3 position, uint4 bones, float4 weights,
+                                 float2 poseUV, float inverseWidth)
+{
+    float3 result=0;
+    [loop]
+    for (uint i=0; i<4; ++i)
+    {
+        if (weights[i]<=0) continue;
+        AffineRows gb=ReadRows(poseUV,bones[i],inverseWidth);
+        result += weights[i]*TransformPosition(gb,position);
+    }
+    return result;
+}
+// Next: ObjectToWorld, then ViewProjection.
+// This models only the captured position path.
+// Add normal/tangent processing for passes that require it.
+// Bake valid normalized weights; handle zero-weight vertices in the importer.

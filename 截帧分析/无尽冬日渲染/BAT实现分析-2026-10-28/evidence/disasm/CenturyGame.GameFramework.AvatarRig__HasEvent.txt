@@ -1,0 +1,96 @@
+CenturyGame.GameFramework.AvatarRig$$HasEvent
+bool CenturyGame_GameFramework_AvatarRig__HasEvent (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float time, CallbackDefine_AnimatorEventHandler_o* onEvent, System_String_o* param, const MethodInfo* method);
+0x1ffa2e4 .. 0x1ffa458
+01ffa2e4: stp      d9, d8, [sp, #-0x50]!
+01ffa2e8: str      x30, [sp, #0x10]
+01ffa2ec: stp      x24, x23, [sp, #0x20]
+01ffa2f0: stp      x22, x21, [sp, #0x30]
+01ffa2f4: stp      x20, x19, [sp, #0x40]
+01ffa2f8: adrp     x23, #0x34ed000
+01ffa2fc: ldrb     w8, [x23, #0x7e0]
+01ffa300: mov      x19, x3
+01ffa304: mov      x20, x2
+01ffa308: mov      v8.16b, v0.16b
+01ffa30c: mov      x21, x1
+01ffa310: mov      x22, x0
+01ffa314: tbnz     w8, #0, #0x1ffa344
+01ffa318: adrp     x0, #0x3304000
+01ffa31c: ldr      x0, [x0, #0xce0]
+01ffa320: bl       #0x1373024
+01ffa324: adrp     x0, #0x3304000
+01ffa328: ldr      x0, [x0, #0xd00]
+01ffa32c: bl       #0x1373024
+01ffa330: adrp     x0, #0x3304000
+01ffa334: ldr      x0, [x0, #0xd08]
+01ffa338: bl       #0x1373024
+01ffa33c: mov      w8, #1
+01ffa340: strb     w8, [x23, #0x7e0]
+01ffa344: mov      w0, #0x56b8
+01ffa348: mov      x1, xzr
+01ffa34c: str      xzr, [sp, #0x18]
+01ffa350: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa354: tbz      w0, #0, #0x1ffa38c
+01ffa358: mov      w0, #0x56b8
+01ffa35c: mov      x1, xzr
+01ffa360: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa364: cbz      x0, #0x1ffa434
+01ffa368: mov      x1, x22
+01ffa36c: mov      x2, x21
+01ffa370: mov      v0.16b, v8.16b
+01ffa374: mov      x3, x20
+01ffa378: mov      x4, x19
+01ffa37c: mov      x5, xzr
+01ffa380: bl       #0x2169658 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_1487
+01ffa384: mov      w22, w0
+01ffa388: b        #0x1ffa43c
+01ffa38c: ldr      x0, [x22, #0xc8]
+01ffa390: cbz      x0, #0x1ffa434
+01ffa394: adrp     x8, #0x3304000
+01ffa398: ldr      x8, [x8, #0xce0]
+01ffa39c: add      x2, sp, #0x18
+01ffa3a0: mov      x1, x21
+01ffa3a4: ldr      x3, [x8]
+01ffa3a8: bl       #0x2616438 ; System.Collections.Generic.Dictionary<object, object>$$TryGetValue
+01ffa3ac: tbz      w0, #0, #0x1ffa438
+01ffa3b0: ldr      x0, [sp, #0x18]
+01ffa3b4: cbz      x0, #0x1ffa434
+01ffa3b8: adrp     x8, #0x858000
+01ffa3bc: adrp     x24, #0x3304000
+01ffa3c0: ldr      s9, [x8, #0x4fc]
+01ffa3c4: ldr      x24, [x24, #0xd08]
+01ffa3c8: mov      w21, wzr
+01ffa3cc: ldr      w8, [x0, #0x18]
+01ffa3d0: cmp      w21, w8
+01ffa3d4: cset     w22, lt
+01ffa3d8: b.ge     #0x1ffa43c
+01ffa3dc: ldr      x2, [x24]
+01ffa3e0: mov      w1, w21
+01ffa3e4: bl       #0x2839348 ; System.Collections.Generic.List<object>$$get_Item
+01ffa3e8: cbz      x0, #0x1ffa434
+01ffa3ec: mov      x23, x0
+01ffa3f0: ldr      x0, [x0, #0x20]
+01ffa3f4: mov      x1, x20
+01ffa3f8: mov      x2, xzr
+01ffa3fc: bl       #0x2de924c ; System.Delegate$$op_Equality
+01ffa400: tbz      w0, #0, #0x1ffa428
+01ffa404: ldr      x0, [x23, #0x18]
+01ffa408: mov      x1, x19
+01ffa40c: mov      x2, xzr
+01ffa410: bl       #0x2c99834 ; System.String$$op_Equality
+01ffa414: tbz      w0, #0, #0x1ffa428
+01ffa418: ldr      s0, [x23, #0x10]
+01ffa41c: fabd     s0, s0, s8
+01ffa420: fcmp     s0, s9
+01ffa424: b.mi     #0x1ffa43c
+01ffa428: ldr      x0, [sp, #0x18]
+01ffa42c: add      w21, w21, #1
+01ffa430: cbnz     x0, #0x1ffa3cc
+01ffa434: bl       #0x13732c0
+01ffa438: mov      w22, wzr
+01ffa43c: and      w0, w22, #1
+01ffa440: ldp      x20, x19, [sp, #0x40]
+01ffa444: ldp      x22, x21, [sp, #0x30]
+01ffa448: ldp      x24, x23, [sp, #0x20]
+01ffa44c: ldr      x30, [sp, #0x10]
+01ffa450: ldp      d9, d8, [sp], #0x50
+01ffa454: ret      

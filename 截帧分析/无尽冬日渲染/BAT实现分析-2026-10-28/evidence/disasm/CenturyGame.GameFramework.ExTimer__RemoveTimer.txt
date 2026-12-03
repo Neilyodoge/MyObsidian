@@ -1,0 +1,75 @@
+CenturyGame.GameFramework.ExTimer$$RemoveTimer
+void CenturyGame_GameFramework_ExTimer__RemoveTimer (CenturyGame_GameFramework_ExTimer_o* __this, CenturyGame_GameFramework_IFrameTimer_o* target, bool immediate, const MethodInfo* method);
+0x201ac08 .. 0x201ad28
+0201ac08: str      x30, [sp, #-0x30]!
+0201ac0c: stp      x22, x21, [sp, #0x10]
+0201ac10: stp      x20, x19, [sp, #0x20]
+0201ac14: adrp     x22, #0x34ed000
+0201ac18: ldrb     w8, [x22, #0x922]
+0201ac1c: mov      w20, w2
+0201ac20: mov      x19, x1
+0201ac24: mov      x21, x0
+0201ac28: tbnz     w8, #0, #0x201ac40
+0201ac2c: adrp     x0, #0x3305000
+0201ac30: ldr      x0, [x0, #0xa78]
+0201ac34: bl       #0x1373024
+0201ac38: mov      w8, #1
+0201ac3c: strb     w8, [x22, #0x922]
+0201ac40: mov      w0, #0x1f5
+0201ac44: mov      x1, xzr
+0201ac48: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201ac4c: tbz      w0, #0, #0x201ac80
+0201ac50: mov      w0, #0x1f5
+0201ac54: mov      x1, xzr
+0201ac58: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201ac5c: cbz      x0, #0x201ad24
+0201ac60: and      w3, w20, #1
+0201ac64: mov      x1, x21
+0201ac68: mov      x2, x19
+0201ac6c: ldp      x20, x19, [sp, #0x20]
+0201ac70: ldp      x22, x21, [sp, #0x10]
+0201ac74: mov      x4, xzr
+0201ac78: ldr      x30, [sp], #0x30
+0201ac7c: b        #0x2117134 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_21
+0201ac80: cbz      x19, #0x201ad24
+0201ac84: adrp     x10, #0x3305000
+0201ac88: ldr      x8, [x19]
+0201ac8c: ldr      x10, [x10, #0xa78]
+0201ac90: ldrh     w9, [x8, #0x12e]
+0201ac94: ldr      x1, [x10]
+0201ac98: cbz      x9, #0x201acbc
+0201ac9c: ldr      x10, [x8, #0xb0]
+0201aca0: add      x10, x10, #8
+0201aca4: ldur     x11, [x10, #-8]
+0201aca8: cmp      x11, x1
+0201acac: b.eq     #0x201accc
+0201acb0: subs     x9, x9, #1
+0201acb4: add      x10, x10, #0x10
+0201acb8: b.ne     #0x201aca4
+0201acbc: mov      w2, #9
+0201acc0: mov      x0, x19
+0201acc4: bl       #0x13df77c
+0201acc8: b        #0x201acdc
+0201accc: ldr      w9, [x10]
+0201acd0: add      w9, w9, #9
+0201acd4: add      x8, x8, w9, sxtw #4
+0201acd8: add      x0, x8, #0x138
+0201acdc: ldp      x8, x1, [x0]
+0201ace0: mov      x0, x19
+0201ace4: blr      x8
+0201ace8: tst      w0, #1
+0201acec: mov      w8, #0x28
+0201acf0: mov      w9, #0x30
+0201acf4: csel     x8, x9, x8, ne
+0201acf8: ldr      x0, [x21, x8]
+0201acfc: cbz      x0, #0x201ad24
+0201ad00: ldr      x8, [x0]
+0201ad04: and      w2, w20, #1
+0201ad08: mov      x1, x19
+0201ad0c: ldp      x20, x19, [sp, #0x20]
+0201ad10: ldr      x4, [x8, #0x208]
+0201ad14: ldr      x3, [x8, #0x210]
+0201ad18: ldp      x22, x21, [sp, #0x10]
+0201ad1c: ldr      x30, [sp], #0x30
+0201ad20: br       x4
+0201ad24: bl       #0x13732c0

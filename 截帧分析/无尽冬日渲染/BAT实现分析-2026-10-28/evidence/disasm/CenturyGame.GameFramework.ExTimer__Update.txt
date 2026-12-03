@@ -1,0 +1,45 @@
+CenturyGame.GameFramework.ExTimer$$Update
+void CenturyGame_GameFramework_ExTimer__Update (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);
+0x201a868 .. 0x201a910
+0201a868: str      x30, [sp, #-0x20]!
+0201a86c: stp      x20, x19, [sp, #0x10]
+0201a870: adrp     x20, #0x34ed000
+0201a874: ldrb     w8, [x20, #0x91e]
+0201a878: mov      x19, x0
+0201a87c: tbnz     w8, #0, #0x201a8a0
+0201a880: adrp     x0, #0x3305000
+0201a884: ldr      x0, [x0, #0xa60]
+0201a888: bl       #0x1373024
+0201a88c: adrp     x0, #0x3305000
+0201a890: ldr      x0, [x0, #0xa68]
+0201a894: bl       #0x1373024
+0201a898: mov      w8, #1
+0201a89c: strb     w8, [x20, #0x91e]
+0201a8a0: mov      w0, #0x57dc
+0201a8a4: mov      x1, xzr
+0201a8a8: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+0201a8ac: tbz      w0, #0, #0x201a8d4
+0201a8b0: mov      w0, #0x57dc
+0201a8b4: mov      x1, xzr
+0201a8b8: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+0201a8bc: cbz      x0, #0x201a90c
+0201a8c0: mov      x1, x19
+0201a8c4: ldp      x20, x19, [sp, #0x10]
+0201a8c8: mov      x2, xzr
+0201a8cc: ldr      x30, [sp], #0x20
+0201a8d0: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+0201a8d4: ldr      x0, [x19, #0x28]
+0201a8d8: cbz      x0, #0x201a90c
+0201a8dc: adrp     x8, #0x3305000
+0201a8e0: ldr      x8, [x8, #0xa60]
+0201a8e4: ldr      x1, [x8]
+0201a8e8: bl       #0x2a7aa34 ; CenturyGame.GameFramework.TimerNodeManager<object>$$Update
+0201a8ec: ldr      x0, [x19, #0x20]
+0201a8f0: cbz      x0, #0x201a90c
+0201a8f4: adrp     x8, #0x3305000
+0201a8f8: ldr      x8, [x8, #0xa68]
+0201a8fc: ldp      x20, x19, [sp, #0x10]
+0201a900: ldr      x1, [x8]
+0201a904: ldr      x30, [sp], #0x20
+0201a908: b        #0x2a7aa34 ; CenturyGame.GameFramework.TimerNodeManager<object>$$Update
+0201a90c: bl       #0x13732c0

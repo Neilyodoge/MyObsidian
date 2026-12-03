@@ -1,0 +1,231 @@
+CenturyGame.GameFramework.AvatarRig$$Awake
+void CenturyGame_GameFramework_AvatarRig__Awake (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff8728 .. 0x1ff8ab8
+01ff8728: sub      sp, sp, #0x50
+01ff872c: stp      x30, x25, [sp, #0x10]
+01ff8730: stp      x24, x23, [sp, #0x20]
+01ff8734: stp      x22, x21, [sp, #0x30]
+01ff8738: stp      x20, x19, [sp, #0x40]
+01ff873c: adrp     x20, #0x34ed000
+01ff8740: ldrb     w8, [x20, #0x7d8]
+01ff8744: mov      x19, x0
+01ff8748: tbnz     w8, #0, #0x1ff87a8
+01ff874c: adrp     x0, #0x32be000
+01ff8750: ldr      x0, [x0, #0x2f8]
+01ff8754: bl       #0x1373024
+01ff8758: adrp     x0, #0x3304000
+01ff875c: ldr      x0, [x0, #0xdd8]
+01ff8760: bl       #0x1373024
+01ff8764: adrp     x0, #0x32be000
+01ff8768: ldr      x0, [x0, #0xf48]
+01ff876c: bl       #0x1373024
+01ff8770: adrp     x0, #0x32be000
+01ff8774: ldr      x0, [x0, #0x908]
+01ff8778: bl       #0x1373024
+01ff877c: adrp     x0, #0x32be000
+01ff8780: ldr      x0, [x0, #0x248]
+01ff8784: bl       #0x1373024
+01ff8788: adrp     x0, #0x32be000
+01ff878c: ldr      x0, [x0, #0x598]
+01ff8790: bl       #0x1373024
+01ff8794: adrp     x0, #0x3304000
+01ff8798: ldr      x0, [x0, #0xde0]
+01ff879c: bl       #0x1373024
+01ff87a0: mov      w8, #1
+01ff87a4: strb     w8, [x20, #0x7d8]
+01ff87a8: mov      w0, #0x56a3
+01ff87ac: mov      x1, xzr
+01ff87b0: str      wzr, [sp, #0xc]
+01ff87b4: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff87b8: tbz      w0, #0, #0x1ff87dc
+01ff87bc: mov      w0, #0x56a3
+01ff87c0: mov      x1, xzr
+01ff87c4: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff87c8: cbz      x0, #0x1ff8aa4
+01ff87cc: mov      x1, x19
+01ff87d0: mov      x2, xzr
+01ff87d4: bl       #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ff87d8: b        #0x1ff8a8c
+01ff87dc: adrp     x20, #0x3304000
+01ff87e0: ldr      x20, [x20, #0xdd8]
+01ff87e4: ldr      x0, [x20]
+01ff87e8: ldr      w8, [x0, #0xe0]
+01ff87ec: cbnz     w8, #0x1ff87f8
+01ff87f0: bl       #0x137319c
+01ff87f4: ldr      x0, [x20]
+01ff87f8: ldr      x8, [x0, #0xb8]
+01ff87fc: ldrb     w8, [x8]
+01ff8800: cbz      w8, #0x1ff8814
+01ff8804: ldrb     w8, [x19, #0x54]
+01ff8808: cmp      w8, #0
+01ff880c: cset     w8, ne
+01ff8810: b        #0x1ff881c
+01ff8814: cbz      x19, #0x1ff8aa4
+01ff8818: mov      w8, wzr
+01ff881c: strb     w8, [x19, #0xd1]
+01ff8820: adrp     x23, #0x32be000
+01ff8824: ldr      x23, [x23, #0x598]
+01ff8828: ldr      x20, [x19, #0x20]
+01ff882c: ldr      x0, [x23]
+01ff8830: ldr      w8, [x0, #0xe0]
+01ff8834: cbnz     w8, #0x1ff883c
+01ff8838: bl       #0x137319c
+01ff883c: mov      x0, x20
+01ff8840: mov      x1, xzr
+01ff8844: mov      x2, xzr
+01ff8848: bl       #0x3064e88 ; UnityEngine.Object$$op_Inequality
+01ff884c: tbz      w0, #0, #0x1ff89dc
+01ff8850: mov      x0, x19
+01ff8854: bl       #0x1ff8ab8 ; CenturyGame.GameFramework.AvatarRig$$ApplyOffset
+01ff8858: ldr      x8, [x19, #0x20]
+01ff885c: cbz      x8, #0x1ff8aa4
+01ff8860: ldr      x0, [x23]
+01ff8864: ldr      x20, [x8, #0x18]
+01ff8868: ldr      w9, [x0, #0xe0]
+01ff886c: cbnz     w9, #0x1ff8874
+01ff8870: bl       #0x137319c
+01ff8874: mov      x0, x20
+01ff8878: mov      x1, xzr
+01ff887c: mov      x2, xzr
+01ff8880: bl       #0x3064e88 ; UnityEngine.Object$$op_Inequality
+01ff8884: tbz      w0, #0, #0x1ff88b4
+01ff8888: cbz      x20, #0x1ff8aa4
+01ff888c: ldr      x8, [x20]
+01ff8890: mov      x0, x20
+01ff8894: ldp      x9, x1, [x8, #0x188]
+01ff8898: blr      x9
+01ff889c: str      w0, [x19, #0x80]
+01ff88a0: ldr      x8, [x20]
+01ff88a4: mov      x0, x20
+01ff88a8: ldp      x9, x1, [x8, #0x1a8]
+01ff88ac: blr      x9
+01ff88b0: str      w0, [x19, #0x84]
+01ff88b4: ldr      x8, [x19, #0x40]
+01ff88b8: cbz      x8, #0x1ff8aa4
+01ff88bc: adrp     x22, #0x32be000
+01ff88c0: ldr      x21, [x8, #0x18]
+01ff88c4: ldr      x22, [x22, #0x908]
+01ff88c8: mov      w1, w21
+01ff88cc: ldr      x0, [x22]
+01ff88d0: bl       #0x137310c
+01ff88d4: mov      x20, x19
+01ff88d8: str      x0, [x20, #0xb0]!
+01ff88dc: mov      x1, x0
+01ff88e0: mov      x0, x20
+01ff88e4: bl       #0x1372fd0
+01ff88e8: ldr      x0, [x22]
+01ff88ec: mov      w1, w21
+01ff88f0: bl       #0x137310c
+01ff88f4: mov      x1, x0
+01ff88f8: mov      x0, x19
+01ff88fc: str      x1, [x0, #0xb8]!
+01ff8900: bl       #0x1372fd0
+01ff8904: cmp      w21, #1
+01ff8908: b.lt     #0x1ff89b0
+01ff890c: mov      x24, xzr
+01ff8910: and      x25, x21, #0xffffffff
+01ff8914: ldr      x8, [x19, #0x40]
+01ff8918: cbz      x8, #0x1ff8aa4
+01ff891c: ldr      w9, [x8, #0x18]
+01ff8920: cmp      x24, x9
+01ff8924: b.hs     #0x1ff8aa8
+01ff8928: ldr      x0, [x23]
+01ff892c: add      x8, x8, x24, lsl #3
+01ff8930: ldr      x21, [x8, #0x20]
+01ff8934: ldr      w9, [x0, #0xe0]
+01ff8938: cbnz     w9, #0x1ff8940
+01ff893c: bl       #0x137319c
+01ff8940: mov      x0, x21
+01ff8944: mov      x1, xzr
+01ff8948: mov      x2, xzr
+01ff894c: bl       #0x3064e88 ; UnityEngine.Object$$op_Inequality
+01ff8950: tbz      w0, #0, #0x1ff89a4
+01ff8954: cbz      x21, #0x1ff8aa4
+01ff8958: ldr      x22, [x19, #0x20]
+01ff895c: mov      x0, x21
+01ff8960: mov      x1, xzr
+01ff8964: bl       #0x30698b8 ; UnityEngine.Object$$get_name
+01ff8968: cbz      x22, #0x1ff8aa4
+01ff896c: mov      x1, x0
+01ff8970: add      x2, sp, #0xc
+01ff8974: mov      x0, x22
+01ff8978: bl       #0x1ff8c04 ; CenturyGame.GameFramework.AvatarRigConfig$$FindBoneIndex
+01ff897c: tbz      w0, #0, #0x1ff89a4
+01ff8980: ldr      x8, [x20]
+01ff8984: cbz      x8, #0x1ff8aa4
+01ff8988: ldr      w9, [x8, #0x18]
+01ff898c: cmp      x24, x9
+01ff8990: b.hs     #0x1ff8aa8
+01ff8994: ldr      w9, [sp, #0xc]
+01ff8998: add      x8, x8, x24, lsl #2
+01ff899c: add      w9, w9, w9, lsl #1
+01ff89a0: str      w9, [x8, #0x20]
+01ff89a4: add      x24, x24, #1
+01ff89a8: cmp      x25, x24
+01ff89ac: b.ne     #0x1ff8914
+01ff89b0: ldr      x8, [x19, #0x70]
+01ff89b4: cbnz     x8, #0x1ff8a8c
+01ff89b8: ldr      x0, [x19, #0x48]
+01ff89bc: mov      x1, xzr
+01ff89c0: bl       #0x2ca8450 ; System.String$$IsNullOrEmpty
+01ff89c4: tbnz     w0, #0, #0x1ff8a8c
+01ff89c8: ldr      x1, [x19, #0x48]
+01ff89cc: ldr      s0, [x19, #0x50]
+01ff89d0: mov      x0, x19
+01ff89d4: bl       #0x1ff64c0 ; CenturyGame.GameFramework.AvatarRig$$Play
+01ff89d8: b        #0x1ff8a8c
+01ff89dc: adrp     x8, #0x32be000
+01ff89e0: ldr      x8, [x8, #0x2f8]
+01ff89e4: ldr      x0, [x8]
+01ff89e8: ldr      w8, [x0, #0xe0]
+01ff89ec: cbnz     w8, #0x1ff89f4
+01ff89f0: bl       #0x137319c
+01ff89f4: mov      x0, xzr
+01ff89f8: bl       #0x301db8c ; UnityEngine.Application$$get_isPlaying
+01ff89fc: tbz      w0, #0, #0x1ff8a8c
+01ff8a00: adrp     x8, #0x32be000
+01ff8a04: ldr      x8, [x8, #0x248]
+01ff8a08: mov      w1, #1
+01ff8a0c: ldr      x0, [x8]
+01ff8a10: bl       #0x137310c
+01ff8a14: mov      x20, x0
+01ff8a18: mov      x0, x19
+01ff8a1c: mov      x1, xzr
+01ff8a20: bl       #0x30698b8 ; UnityEngine.Object$$get_name
+01ff8a24: cbz      x20, #0x1ff8aa4
+01ff8a28: mov      x19, x0
+01ff8a2c: cbz      x0, #0x1ff8a44
+01ff8a30: ldr      x8, [x20]
+01ff8a34: mov      x0, x19
+01ff8a38: ldr      x1, [x8, #0x40]
+01ff8a3c: bl       #0x13731a0
+01ff8a40: cbz      x0, #0x1ff8aac
+01ff8a44: ldr      w8, [x20, #0x18]
+01ff8a48: cbz      w8, #0x1ff8aa8
+01ff8a4c: mov      x0, x20
+01ff8a50: str      x19, [x0, #0x20]!
+01ff8a54: mov      x1, x19
+01ff8a58: bl       #0x1372fd0
+01ff8a5c: adrp     x8, #0x32be000
+01ff8a60: ldr      x8, [x8, #0xf48]
+01ff8a64: ldr      x0, [x8]
+01ff8a68: ldr      w8, [x0, #0xe0]
+01ff8a6c: cbnz     w8, #0x1ff8a74
+01ff8a70: bl       #0x137319c
+01ff8a74: adrp     x8, #0x3304000
+01ff8a78: ldr      x8, [x8, #0xde0]
+01ff8a7c: mov      x1, x20
+01ff8a80: mov      x2, xzr
+01ff8a84: ldr      x0, [x8]
+01ff8a88: bl       #0x1912fbc ; Debuger$$LogErrorFormat
+01ff8a8c: ldp      x20, x19, [sp, #0x40]
+01ff8a90: ldp      x22, x21, [sp, #0x30]
+01ff8a94: ldp      x24, x23, [sp, #0x20]
+01ff8a98: ldp      x30, x25, [sp, #0x10]
+01ff8a9c: add      sp, sp, #0x50
+01ff8aa0: ret      
+01ff8aa4: bl       #0x13732c0
+01ff8aa8: bl       #0x13732c8
+01ff8aac: bl       #0x13732e4
+01ff8ab0: mov      x1, xzr
+01ff8ab4: bl       #0x137318c

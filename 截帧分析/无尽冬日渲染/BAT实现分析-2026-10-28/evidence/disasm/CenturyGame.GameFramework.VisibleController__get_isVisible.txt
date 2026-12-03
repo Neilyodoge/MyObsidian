@@ -1,0 +1,21 @@
+CenturyGame.GameFramework.VisibleController$$get_isVisible
+bool CenturyGame_GameFramework_VisibleController__get_isVisible (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);
+0x2025dcc .. 0x2025e14
+02025dcc: stp      x30, x19, [sp, #-0x10]!
+02025dd0: mov      x19, x0
+02025dd4: mov      w0, #0x1c2c
+02025dd8: mov      x1, xzr
+02025ddc: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02025de0: tbz      w0, #0, #0x2025e04
+02025de4: mov      w0, #0x1c2c
+02025de8: mov      x1, xzr
+02025dec: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02025df0: cbz      x0, #0x2025e10
+02025df4: mov      x1, x19
+02025df8: mov      x2, xzr
+02025dfc: ldp      x30, x19, [sp], #0x10
+02025e00: b        #0x2118624 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_46
+02025e04: ldrb     w0, [x19, #0x28]
+02025e08: ldp      x30, x19, [sp], #0x10
+02025e0c: ret      
+02025e10: bl       #0x13732c0

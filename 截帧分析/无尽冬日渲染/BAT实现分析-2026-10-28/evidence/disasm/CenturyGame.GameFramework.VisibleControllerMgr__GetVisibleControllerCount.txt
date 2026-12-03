@@ -1,0 +1,106 @@
+CenturyGame.GameFramework.VisibleControllerMgr$$GetVisibleControllerCount
+int32_t CenturyGame_GameFramework_VisibleControllerMgr__GetVisibleControllerCount (CenturyGame_GameFramework_VisibleControllerMgr_o* __this, const MethodInfo* method);
+0x2026f1c .. 0x20270b8
+02026f1c: sub      sp, sp, #0x50
+02026f20: stp      x30, x21, [sp, #0x30]
+02026f24: stp      x20, x19, [sp, #0x40]
+02026f28: adrp     x20, #0x34ed000
+02026f2c: ldrb     w8, [x20, #0x990]
+02026f30: mov      x19, x0
+02026f34: tbnz     w8, #0, #0x2026f7c
+02026f38: adrp     x0, #0x3305000
+02026f3c: ldr      x0, [x0, #0xe90]
+02026f40: bl       #0x1373024
+02026f44: adrp     x0, #0x3305000
+02026f48: ldr      x0, [x0, #0xe98]
+02026f4c: bl       #0x1373024
+02026f50: adrp     x0, #0x3305000
+02026f54: ldr      x0, [x0, #0xea0]
+02026f58: bl       #0x1373024
+02026f5c: adrp     x0, #0x3305000
+02026f60: ldr      x0, [x0, #0xea8]
+02026f64: bl       #0x1373024
+02026f68: adrp     x0, #0x3305000
+02026f6c: ldr      x0, [x0, #0xeb0]
+02026f70: bl       #0x1373024
+02026f74: mov      w8, #1
+02026f78: strb     w8, [x20, #0x990]
+02026f7c: movi     v0.2d, #0000000000000000
+02026f80: mov      w0, #0x5874
+02026f84: mov      x1, xzr
+02026f88: str      xzr, [sp, #0x20]
+02026f8c: stp      q0, q0, [sp]
+02026f90: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02026f94: tbz      w0, #0, #0x2026fbc
+02026f98: mov      w0, #0x5874
+02026f9c: mov      x1, xzr
+02026fa0: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02026fa4: cbz      x0, #0x2027038
+02026fa8: mov      x1, x19
+02026fac: mov      x2, xzr
+02026fb0: bl       #0x21161c4 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_3
+02026fb4: mov      w19, w0
+02026fb8: b        #0x2027020
+02026fbc: ldr      x0, [x19, #0x28]
+02026fc0: cbz      x0, #0x2027038
+02026fc4: adrp     x8, #0x3305000
+02026fc8: ldr      x8, [x8, #0xe90]
+02026fcc: ldr      x1, [x8]
+02026fd0: mov      x8, sp
+02026fd4: bl       #0x25de3bc ; System.Collections.Generic.Dictionary<int, object>$$GetEnumerator
+02026fd8: adrp     x20, #0x3305000
+02026fdc: ldr      x20, [x20, #0xea0]
+02026fe0: mov      w19, wzr
+02026fe4: ldr      x1, [x20]
+02026fe8: mov      x0, sp
+02026fec: bl       #0x26c4474 ; System.Collections.Generic.Dictionary.Enumerator<int, object>$$MoveNext
+02026ff0: tbz      w0, #0, #0x202700c
+02026ff4: ldr      x0, [sp, #0x18]
+02026ff8: cbz      x0, #0x2027034
+02026ffc: bl       #0x2025dcc ; CenturyGame.GameFramework.VisibleController$$get_isVisible
+02027000: and      w8, w0, #1
+02027004: add      w19, w19, w8
+02027008: b        #0x2026fe4
+0202700c: adrp     x8, #0x3305000
+02027010: ldr      x8, [x8, #0xe98]
+02027014: mov      x0, sp
+02027018: ldr      x1, [x8]
+0202701c: bl       #0x26c4598 ; System.Collections.Generic.Dictionary.Enumerator<int, object>$$Dispose
+02027020: mov      w0, w19
+02027024: ldp      x20, x19, [sp, #0x40]
+02027028: ldp      x30, x21, [sp, #0x30]
+0202702c: add      sp, sp, #0x50
+02027030: ret      
+02027034: bl       #0x13732c0
+02027038: bl       #0x13732c0
+0202703c: b        #0x2027044
+02027040: b        #0x2027044
+02027044: mov      x20, x0
+02027048: cmp      w1, #1
+0202704c: b.ne     #0x2027080
+02027050: mov      x0, x20
+02027054: bl       #0x3132280
+02027058: ldr      x21, [x0]
+0202705c: bl       #0x3132290
+02027060: adrp     x8, #0x3305000
+02027064: ldr      x8, [x8, #0xe98]
+02027068: mov      x0, sp
+0202706c: ldr      x1, [x8]
+02027070: bl       #0x26c4598 ; System.Collections.Generic.Dictionary.Enumerator<int, object>$$Dispose
+02027074: cbz      x21, #0x2027020
+02027078: mov      x0, x21
+0202707c: bl       #0x13732b8
+02027080: mov      x21, xzr
+02027084: b        #0x202708c
+02027088: mov      x20, x0
+0202708c: adrp     x8, #0x3305000
+02027090: ldr      x8, [x8, #0xe98]
+02027094: ldr      x1, [x8]
+02027098: mov      x0, sp
+0202709c: bl       #0x26c4598 ; System.Collections.Generic.Dictionary.Enumerator<int, object>$$Dispose
+020270a0: cbnz     x21, #0x20270ac
+020270a4: mov      x0, x20
+020270a8: bl       #0x1483b3c
+020270ac: mov      x0, x21
+020270b0: bl       #0x13732b8
+020270b4: bl       #0x1131178

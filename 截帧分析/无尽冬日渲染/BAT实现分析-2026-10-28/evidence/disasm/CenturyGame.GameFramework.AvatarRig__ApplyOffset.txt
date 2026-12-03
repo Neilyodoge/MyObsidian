@@ -1,0 +1,86 @@
+CenturyGame.GameFramework.AvatarRig$$ApplyOffset
+void CenturyGame_GameFramework_AvatarRig__ApplyOffset (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff8ab8 .. 0x1ff8c04
+01ff8ab8: stp      x30, x23, [sp, #-0x30]!
+01ff8abc: stp      x22, x21, [sp, #0x10]
+01ff8ac0: stp      x20, x19, [sp, #0x20]
+01ff8ac4: adrp     x20, #0x34ed000
+01ff8ac8: ldrb     w8, [x20, #0x7dc]
+01ff8acc: mov      x19, x0
+01ff8ad0: tbnz     w8, #0, #0x1ff8ae8
+01ff8ad4: adrp     x0, #0x3304000
+01ff8ad8: ldr      x0, [x0, #0xde8]
+01ff8adc: bl       #0x1373024
+01ff8ae0: mov      w8, #1
+01ff8ae4: strb     w8, [x20, #0x7dc]
+01ff8ae8: mov      w0, #0x56a5
+01ff8aec: mov      x1, xzr
+01ff8af0: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff8af4: tbz      w0, #0, #0x1ff8b20
+01ff8af8: mov      w0, #0x56a5
+01ff8afc: mov      x1, xzr
+01ff8b00: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff8b04: cbz      x0, #0x1ff8bec
+01ff8b08: mov      x1, x19
+01ff8b0c: ldp      x20, x19, [sp, #0x20]
+01ff8b10: ldp      x22, x21, [sp, #0x10]
+01ff8b14: mov      x2, xzr
+01ff8b18: ldp      x30, x23, [sp], #0x30
+01ff8b1c: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ff8b20: ldr      d0, [x19, #0x30]
+01ff8b24: ldr      x0, [x19, #0x28]
+01ff8b28: mov      x1, xzr
+01ff8b2c: str      d0, [x19, #0x98]
+01ff8b30: bl       #0x2ca8450 ; System.String$$IsNullOrEmpty
+01ff8b34: tbnz     w0, #0, #0x1ff8b4c
+01ff8b38: ldr      x0, [x19, #0x20]
+01ff8b3c: cbz      x0, #0x1ff8bec
+01ff8b40: ldr      x1, [x19, #0x28]
+01ff8b44: bl       #0x1ff9f24 ; CenturyGame.GameFramework.AvatarRigConfig$$GetBindPoses
+01ff8b48: stp      s0, s1, [x19, #0x98]
+01ff8b4c: mov      x0, x19
+01ff8b50: bl       #0x1ffa00c ; CenturyGame.GameFramework.AvatarRig$$CheckBlock
+01ff8b54: ldr      x8, [x19, #0x38]
+01ff8b58: cbz      x8, #0x1ff8bec
+01ff8b5c: adrp     x23, #0x3304000
+01ff8b60: ldr      x23, [x23, #0xde8]
+01ff8b64: mov      x22, xzr
+01ff8b68: ldr      w9, [x8, #0x18]
+01ff8b6c: cmp      w22, w9
+01ff8b70: b.ge     #0x1ff8bf0
+01ff8b74: cmp      w22, w9
+01ff8b78: b.hs     #0x1ff8c00
+01ff8b7c: add      x8, x8, x22, lsl #3
+01ff8b80: ldr      x20, [x8, #0x20]
+01ff8b84: cbz      x20, #0x1ff8bec
+01ff8b88: ldr      x1, [x19, #0x78]
+01ff8b8c: mov      x0, x20
+01ff8b90: mov      x2, xzr
+01ff8b94: bl       #0x30344bc ; UnityEngine.Renderer$$GetPropertyBlock
+01ff8b98: ldr      x0, [x23]
+01ff8b9c: ldr      x21, [x19, #0x78]
+01ff8ba0: ldr      w8, [x0, #0xe0]
+01ff8ba4: cbnz     w8, #0x1ff8bac
+01ff8ba8: bl       #0x137319c
+01ff8bac: cbz      x21, #0x1ff8bec
+01ff8bb0: ldr      x8, [x23]
+01ff8bb4: ldp      s2, s3, [x19, #0xa0]
+01ff8bb8: ldp      s0, s1, [x19, #0x98]
+01ff8bbc: mov      x0, x21
+01ff8bc0: ldr      x8, [x8, #0xb8]
+01ff8bc4: mov      x2, xzr
+01ff8bc8: ldr      w1, [x8]
+01ff8bcc: bl       #0x3033af0 ; UnityEngine.MaterialPropertyBlock$$SetVector
+01ff8bd0: ldr      x1, [x19, #0x78]
+01ff8bd4: mov      x0, x20
+01ff8bd8: mov      x2, xzr
+01ff8bdc: bl       #0x3034424 ; UnityEngine.Renderer$$SetPropertyBlock
+01ff8be0: ldr      x8, [x19, #0x38]
+01ff8be4: add      x22, x22, #1
+01ff8be8: cbnz     x8, #0x1ff8b68
+01ff8bec: bl       #0x13732c0
+01ff8bf0: ldp      x20, x19, [sp, #0x20]
+01ff8bf4: ldp      x22, x21, [sp, #0x10]
+01ff8bf8: ldp      x30, x23, [sp], #0x30
+01ff8bfc: ret      
+01ff8c00: bl       #0x13732c8

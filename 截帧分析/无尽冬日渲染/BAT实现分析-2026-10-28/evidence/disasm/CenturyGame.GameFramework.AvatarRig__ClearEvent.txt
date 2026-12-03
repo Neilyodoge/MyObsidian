@@ -1,0 +1,38 @@
+CenturyGame.GameFramework.AvatarRig$$ClearEvent
+void CenturyGame_GameFramework_AvatarRig__ClearEvent (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ffa458 .. 0x1ffa4e4
+01ffa458: str      x30, [sp, #-0x20]!
+01ffa45c: stp      x20, x19, [sp, #0x10]
+01ffa460: adrp     x20, #0x34ed000
+01ffa464: ldrb     w8, [x20, #0x7e1]
+01ffa468: mov      x19, x0
+01ffa46c: tbnz     w8, #0, #0x1ffa484
+01ffa470: adrp     x0, #0x3304000
+01ffa474: ldr      x0, [x0, #0xe30]
+01ffa478: bl       #0x1373024
+01ffa47c: mov      w8, #1
+01ffa480: strb     w8, [x20, #0x7e1]
+01ffa484: mov      w0, #0xfc7
+01ffa488: mov      x1, xzr
+01ffa48c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffa490: tbz      w0, #0, #0x1ffa4b8
+01ffa494: mov      w0, #0xfc7
+01ffa498: mov      x1, xzr
+01ffa49c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffa4a0: cbz      x0, #0x1ffa4e0
+01ffa4a4: mov      x1, x19
+01ffa4a8: ldp      x20, x19, [sp, #0x10]
+01ffa4ac: mov      x2, xzr
+01ffa4b0: ldr      x30, [sp], #0x20
+01ffa4b4: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ffa4b8: ldr      x0, [x19, #0xc8]
+01ffa4bc: str      wzr, [x19, #0xc0]
+01ffa4c0: str      wzr, [x19, #0x90]
+01ffa4c4: cbz      x0, #0x1ffa4e0
+01ffa4c8: adrp     x8, #0x3304000
+01ffa4cc: ldr      x8, [x8, #0xe30]
+01ffa4d0: ldp      x20, x19, [sp, #0x10]
+01ffa4d4: ldr      x1, [x8]
+01ffa4d8: ldr      x30, [sp], #0x20
+01ffa4dc: b        #0x2614a8c ; System.Collections.Generic.Dictionary<object, object>$$Clear
+01ffa4e0: bl       #0x13732c0

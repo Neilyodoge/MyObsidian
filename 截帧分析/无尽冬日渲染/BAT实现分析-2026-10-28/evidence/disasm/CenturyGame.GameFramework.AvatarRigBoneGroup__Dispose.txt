@@ -1,0 +1,45 @@
+CenturyGame.GameFramework.AvatarRigBoneGroup$$Dispose
+void CenturyGame_GameFramework_AvatarRigBoneGroup__Dispose (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);
+0x1ffad2c .. 0x1ffadd4
+01ffad2c: str      x30, [sp, #-0x20]!
+01ffad30: stp      x20, x19, [sp, #0x10]
+01ffad34: adrp     x20, #0x34ed000
+01ffad38: ldrb     w8, [x20, #0x7e8]
+01ffad3c: mov      x19, x0
+01ffad40: tbnz     w8, #0, #0x1ffad58
+01ffad44: adrp     x0, #0x3304000
+01ffad48: ldr      x0, [x0, #0xe48]
+01ffad4c: bl       #0x1373024
+01ffad50: mov      w8, #1
+01ffad54: strb     w8, [x20, #0x7e8]
+01ffad58: mov      w0, #0x56ba
+01ffad5c: mov      x1, xzr
+01ffad60: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffad64: tbz      w0, #0, #0x1ffad8c
+01ffad68: mov      w0, #0x56ba
+01ffad6c: mov      x1, xzr
+01ffad70: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffad74: cbz      x0, #0x1ffadd0
+01ffad78: mov      x1, x19
+01ffad7c: ldp      x20, x19, [sp, #0x10]
+01ffad80: mov      x2, xzr
+01ffad84: ldr      x30, [sp], #0x20
+01ffad88: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ffad8c: mov      x0, x19
+01ffad90: bl       #0x1ffadd4 ; CenturyGame.GameFramework.AvatarRigBoneGroup$$Complete
+01ffad94: str      xzr, [x19, #0x10]!
+01ffad98: mov      x0, x19
+01ffad9c: mov      x1, xzr
+01ffada0: bl       #0x1372fd0
+01ffada4: add      x0, x19, #0x10
+01ffada8: mov      x1, xzr
+01ffadac: bl       #0x307a0fc ; UnityEngine.Jobs.TransformAccessArray$$Dispose
+01ffadb0: ldr      x0, [x19, #0x20]
+01ffadb4: cbz      x0, #0x1ffadd0
+01ffadb8: adrp     x8, #0x3304000
+01ffadbc: ldr      x8, [x8, #0xe48]
+01ffadc0: ldp      x20, x19, [sp, #0x10]
+01ffadc4: ldr      x1, [x8]
+01ffadc8: ldr      x30, [sp], #0x20
+01ffadcc: b        #0x2614a8c ; System.Collections.Generic.Dictionary<object, object>$$Clear
+01ffadd0: bl       #0x13732c0

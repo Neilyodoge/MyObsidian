@@ -1,0 +1,150 @@
+{
+  "note": "Offline ideal center sampling / affine algebra check on captured half matrices. Not a GPU render or performance comparison. No extra half quantization of premultiplied matrices.",
+  "draws": [
+    {
+      "event": 159,
+      "texture": [
+        24,
+        81
+      ],
+      "indices": 1578,
+      "instances": 1,
+      "uniqueVertices": 667,
+      "weightHistogram": {
+        "1": 550,
+        "2": 109,
+        "3": 8
+      },
+      "distinctRowValues": 1,
+      "maxAbsLocalPositionAlgebraError": 4.440892098500626e-16
+    },
+    {
+      "event": 173,
+      "texture": [
+        105,
+        411
+      ],
+      "indices": 3201,
+      "instances": 9,
+      "uniqueVertices": 1101,
+      "weightHistogram": {
+        "1": 1022,
+        "2": 79
+      },
+      "distinctRowValues": 9,
+      "maxAbsLocalPositionAlgebraError": 4.440892098500626e-16
+    },
+    {
+      "event": 2676,
+      "texture": [
+        78,
+        339
+      ],
+      "indices": 4134,
+      "instances": 44,
+      "uniqueVertices": 1351,
+      "weightHistogram": {
+        "1": 1105,
+        "2": 246
+      },
+      "distinctRowValues": 19,
+      "maxAbsLocalPositionAlgebraError": 4.440892098500626e-16
+    }
+  ],
+  "clips": [
+    {
+      "config": "0x75d5c5cd9360",
+      "clip": "idle",
+      "durationSeconds": 2.3333334922790527,
+      "inferredGPUWidth": 48,
+      "inferredGPUHeight": 436,
+      "startRow": 1,
+      "lastRow": 57,
+      "intervals": 56,
+      "samples": 57
+    },
+    {
+      "config": "0x75d5c5cd9360",
+      "clip": "attack",
+      "durationSeconds": 1.4666666984558105,
+      "inferredGPUWidth": 48,
+      "inferredGPUHeight": 436,
+      "startRow": 58,
+      "lastRow": 93,
+      "intervals": 35,
+      "samples": 36
+    },
+    {
+      "config": "0x75d5c5cd9360",
+      "clip": "die",
+      "durationSeconds": 1.1666667461395264,
+      "inferredGPUWidth": 48,
+      "inferredGPUHeight": 436,
+      "startRow": 94,
+      "lastRow": 122,
+      "intervals": 28,
+      "samples": 29
+    },
+    {
+      "config": "0x75d5c5cd9360",
+      "clip": "idle2",
+      "durationSeconds": 13.000000953674316,
+      "inferredGPUWidth": 48,
+      "inferredGPUHeight": 436,
+      "startRow": 123,
+      "lastRow": 435,
+      "intervals": 312,
+      "samples": 313
+    },
+    {
+      "config": "0x75d5c72ae600",
+      "clip": "attack",
+      "durationSeconds": 1.933333396911621,
+      "inferredGPUWidth": 117,
+      "inferredGPUHeight": 315,
+      "startRow": 1,
+      "lastRow": 47,
+      "intervals": 46,
+      "samples": 47
+    },
+    {
+      "config": "0x75d5c72ae600",
+      "clip": "die",
+      "durationSeconds": 3.066666841506958,
+      "inferredGPUWidth": 117,
+      "inferredGPUHeight": 315,
+      "startRow": 48,
+      "lastRow": 121,
+      "intervals": 73,
+      "samples": 74
+    },
+    {
+      "config": "0x75d5c72ae600",
+      "clip": "idle",
+      "durationSeconds": 8.033333778381348,
+      "inferredGPUWidth": 117,
+      "inferredGPUHeight": 315,
+      "startRow": 122,
+      "lastRow": 314,
+      "intervals": 192,
+      "samples": 193
+    }
+  ],
+  "offsetChecks": [
+    {
+      "config": "0x75d5c5cd9360",
+      "clip": "idle2",
+      "error": 3.373536450190784e-09
+    },
+    {
+      "config": "0x75d5c72ae600",
+      "clip": "idle",
+      "error": 4.829401545336509e-09
+    }
+  ],
+  "cpuBoneTexture": {
+    "width": 6,
+    "height": 314,
+    "bytes": 15072
+  }
+}

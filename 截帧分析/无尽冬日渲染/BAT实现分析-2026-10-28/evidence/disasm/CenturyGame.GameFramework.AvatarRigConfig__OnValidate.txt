@@ -1,0 +1,27 @@
+CenturyGame.GameFramework.AvatarRigConfig$$OnValidate
+void CenturyGame_GameFramework_AvatarRigConfig__OnValidate (CenturyGame_GameFramework_AvatarRigConfig_o* __this, const MethodInfo* method);
+0x2000e2c .. 0x2000e8c
+02000e2c: stp      x30, x19, [sp, #-0x10]!
+02000e30: mov      x19, x0
+02000e34: mov      w0, #0x56e1
+02000e38: mov      x1, xzr
+02000e3c: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02000e40: tbz      w0, #0, #0x2000e64
+02000e44: mov      w0, #0x56e1
+02000e48: mov      x1, xzr
+02000e4c: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02000e50: cbz      x0, #0x2000e88
+02000e54: mov      x1, x19
+02000e58: mov      x2, xzr
+02000e5c: ldp      x30, x19, [sp], #0x10
+02000e60: b        #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+02000e64: mov      x0, x19
+02000e68: str      xzr, [x0, #0x48]!
+02000e6c: mov      x1, xzr
+02000e70: bl       #0x1372fd0
+02000e74: str      xzr, [x19, #0x50]!
+02000e78: mov      x0, x19
+02000e7c: mov      x1, xzr
+02000e80: ldp      x30, x19, [sp], #0x10
+02000e84: b        #0x1372fd0
+02000e88: bl       #0x13732c0

@@ -1,0 +1,146 @@
+CenturyGame.GameFramework.AvatarRigBoneGroup$$Update
+void CenturyGame_GameFramework_AvatarRigBoneGroup__Update (CenturyGame_GameFramework_AvatarRigBoneGroup_o* __this, const MethodInfo* method);
+0x1ffb4fc .. 0x1ffb738
+01ffb4fc: sub      sp, sp, #0xa0
+01ffb500: stp      x30, x25, [sp, #0x60]
+01ffb504: stp      x24, x23, [sp, #0x70]
+01ffb508: stp      x22, x21, [sp, #0x80]
+01ffb50c: stp      x20, x19, [sp, #0x90]
+01ffb510: adrp     x20, #0x34ed000
+01ffb514: ldrb     w8, [x20, #0x7ec]
+01ffb518: mov      x19, x0
+01ffb51c: tbnz     w8, #0, #0x1ffb5a0
+01ffb520: adrp     x0, #0x3304000
+01ffb524: ldr      x0, [x0, #0xeb0]
+01ffb528: bl       #0x1373024
+01ffb52c: adrp     x0, #0x3304000
+01ffb530: ldr      x0, [x0, #0xeb8]
+01ffb534: bl       #0x1373024
+01ffb538: adrp     x0, #0x3304000
+01ffb53c: ldr      x0, [x0, #0xec0]
+01ffb540: bl       #0x1373024
+01ffb544: adrp     x0, #0x3304000
+01ffb548: ldr      x0, [x0, #0xec8]
+01ffb54c: bl       #0x1373024
+01ffb550: adrp     x0, #0x3304000
+01ffb554: ldr      x0, [x0, #0xed0]
+01ffb558: bl       #0x1373024
+01ffb55c: adrp     x0, #0x3304000
+01ffb560: ldr      x0, [x0, #0xed8]
+01ffb564: bl       #0x1373024
+01ffb568: adrp     x0, #0x3304000
+01ffb56c: ldr      x0, [x0, #0xee0]
+01ffb570: bl       #0x1373024
+01ffb574: adrp     x0, #0x32bf000
+01ffb578: ldr      x0, [x0, #0xf0]
+01ffb57c: bl       #0x1373024
+01ffb580: adrp     x0, #0x3304000
+01ffb584: ldr      x0, [x0, #0xee8]
+01ffb588: bl       #0x1373024
+01ffb58c: adrp     x0, #0x3304000
+01ffb590: ldr      x0, [x0, #0xef0]
+01ffb594: bl       #0x1373024
+01ffb598: mov      w8, #1
+01ffb59c: strb     w8, [x20, #0x7ec]
+01ffb5a0: movi     v0.2d, #0000000000000000
+01ffb5a4: mov      w0, #0x56bb
+01ffb5a8: mov      x1, xzr
+01ffb5ac: stp      xzr, xzr, [sp, #0x30]
+01ffb5b0: str      xzr, [sp, #0x20]
+01ffb5b4: stp      q0, q0, [sp]
+01ffb5b8: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ffb5bc: tbz      w0, #0, #0x1ffb5e0
+01ffb5c0: mov      w0, #0x56bb
+01ffb5c4: mov      x1, xzr
+01ffb5c8: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ffb5cc: cbz      x0, #0x1ffb730
+01ffb5d0: mov      x1, x19
+01ffb5d4: mov      x2, xzr
+01ffb5d8: bl       #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ffb5dc: b        #0x1ffb718
+01ffb5e0: mov      x0, x19
+01ffb5e4: bl       #0x1ffadd4 ; CenturyGame.GameFramework.AvatarRigBoneGroup$$Complete
+01ffb5e8: ldr      x8, [x19, #0x28]
+01ffb5ec: cbz      x8, #0x1ffb730
+01ffb5f0: ldr      w1, [x8, #0x18]
+01ffb5f4: cbz      w1, #0x1ffb718
+01ffb5f8: adrp     x8, #0x3304000
+01ffb5fc: ldr      x8, [x8, #0xee8]
+01ffb600: add      x0, sp, #0x30
+01ffb604: mov      w2, #3
+01ffb608: mov      w3, #1
+01ffb60c: ldr      x4, [x8]
+01ffb610: bl       #0x290b70c ; Unity.Collections.NativeArray<int>$$.ctor
+01ffb614: ldr      x0, [x19, #0x30]
+01ffb618: cbz      x0, #0x1ffb730
+01ffb61c: adrp     x8, #0x3304000
+01ffb620: ldr      x8, [x8, #0xeb0]
+01ffb624: ldr      x1, [x8]
+01ffb628: mov      x8, sp
+01ffb62c: bl       #0x2614d34 ; System.Collections.Generic.Dictionary<object, object>$$GetEnumerator
+01ffb630: adrp     x21, #0x3304000
+01ffb634: ldr      x21, [x21, #0xec0]
+01ffb638: ldr      x1, [x21]
+01ffb63c: mov      x0, sp
+01ffb640: bl       #0x26cc2e4 ; System.Collections.Generic.Dictionary.Enumerator<object, object>$$MoveNext
+01ffb644: tbz      w0, #0, #0x1ffb6b4
+01ffb648: ldr      x22, [sp, #0x18]
+01ffb64c: cbz      x22, #0x1ffb730
+01ffb650: ldr      x8, [x22, #0x10]
+01ffb654: cbz      x8, #0x1ffb730
+01ffb658: ldr      x20, [sp, #0x10]
+01ffb65c: mov      w23, #8
+01ffb660: ldr      w9, [x8, #0x18]
+01ffb664: sub      x24, x23, #8
+01ffb668: cmp      x24, w9, sxtw
+01ffb66c: b.ge     #0x1ffb638
+01ffb670: cmp      x24, x9
+01ffb674: b.hs     #0x1ffb734
+01ffb678: cbz      x20, #0x1ffb730
+01ffb67c: ldrsw    x25, [x8, x23, lsl #2]
+01ffb680: mov      x0, x20
+01ffb684: bl       #0x1ff85d4 ; CenturyGame.GameFramework.AvatarRig$$get_BoneOffsets
+01ffb688: cbz      x0, #0x1ffb730
+01ffb68c: ldr      w8, [x0, #0x18]
+01ffb690: cmp      x24, x8
+01ffb694: b.hs     #0x1ffb734
+01ffb698: ldr      w8, [x0, x23, lsl #2]
+01ffb69c: ldr      x9, [sp, #0x30]
+01ffb6a0: add      x23, x23, #1
+01ffb6a4: str      w8, [x9, x25, lsl #2]
+01ffb6a8: ldr      x8, [x22, #0x10]
+01ffb6ac: cbnz     x8, #0x1ffb660
+01ffb6b0: b        #0x1ffb730
+01ffb6b4: adrp     x8, #0x3304000
+01ffb6b8: ldr      x8, [x8, #0xeb8]
+01ffb6bc: mov      x0, sp
+01ffb6c0: ldr      x1, [x8]
+01ffb6c4: bl       #0x26cc404 ; System.Collections.Generic.Dictionary.Enumerator<object, object>$$Dispose
+01ffb6c8: ldr      x0, [x19, #0x10]
+01ffb6cc: cbz      x0, #0x1ffb730
+01ffb6d0: adrp     x8, #0x3304000
+01ffb6d4: ldr      x8, [x8, #0xef0]
+01ffb6d8: ldr      x1, [x8]
+01ffb6dc: bl       #0x2454df0 ; UnityEngine.Texture2D$$GetRawTextureData<half4>
+01ffb6e0: stp      x0, x1, [x19, #0x40]
+01ffb6e4: ldr      q0, [sp, #0x30]
+01ffb6e8: adrp     x8, #0x3304000
+01ffb6ec: ldr      x1, [x19, #0x20]
+01ffb6f0: add      x0, sp, #0x40
+01ffb6f4: str      q0, [x19, #0x50]
+01ffb6f8: ldp      q0, q1, [x19, #0x40]
+01ffb6fc: ldr      x8, [x8, #0xed0]
+01ffb700: mov      x2, xzr
+01ffb704: mov      x3, xzr
+01ffb708: stp      q0, q1, [sp, #0x40]
+01ffb70c: ldr      x4, [x8]
+01ffb710: bl       #0x256eef4 ; UnityEngine.Jobs.IJobParallelForTransformExtensions$$Schedule<AvatarBoneTransformJob>
+01ffb714: stp      x0, x1, [x19, #0x60]
+01ffb718: ldp      x20, x19, [sp, #0x90]
+01ffb71c: ldp      x22, x21, [sp, #0x80]
+01ffb720: ldp      x24, x23, [sp, #0x70]
+01ffb724: ldp      x30, x25, [sp, #0x60]
+01ffb728: add      sp, sp, #0xa0
+01ffb72c: ret      
+01ffb730: bl       #0x13732c0
+01ffb734: bl       #0x13732c8

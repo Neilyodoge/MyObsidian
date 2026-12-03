@@ -1,0 +1,41 @@
+CenturyGame.GameFramework.AvatarRig$$ForcePose
+void CenturyGame_GameFramework_AvatarRig__ForcePose (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff8f94 .. 0x1ff902c
+01ff8f94: sub      sp, sp, #0x20
+01ff8f98: stp      x30, x19, [sp, #0x10]
+01ff8f9c: mov      x19, x0
+01ff8fa0: mov      w0, #0x16fa
+01ff8fa4: mov      x1, xzr
+01ff8fa8: str      xzr, [sp, #8]
+01ff8fac: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff8fb0: tbz      w0, #0, #0x1ff8fd4
+01ff8fb4: mov      w0, #0x16fa
+01ff8fb8: mov      x1, xzr
+01ff8fbc: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff8fc0: cbz      x0, #0x1ff9028
+01ff8fc4: mov      x1, x19
+01ff8fc8: mov      x2, xzr
+01ff8fcc: bl       #0x2115f8c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_0
+01ff8fd0: b        #0x1ff901c
+01ff8fd4: ldr      x8, [x19, #0x70]
+01ff8fd8: cbz      x8, #0x1ff901c
+01ff8fdc: ldr      x9, [x19, #0x40]
+01ff8fe0: cbz      x9, #0x1ff9028
+01ff8fe4: ldr      x9, [x9, #0x18]
+01ff8fe8: cbz      x9, #0x1ff901c
+01ff8fec: ldr      s0, [x19, #0x8c]
+01ff8ff0: ldr      s1, [x8, #0x18]
+01ff8ff4: add      x1, sp, #0xc
+01ff8ff8: add      x2, sp, #8
+01ff8ffc: mov      x0, x19
+01ff9000: fdiv     s0, s0, s1
+01ff9004: bl       #0x1ff9a60 ; CenturyGame.GameFramework.AvatarRig$$ComputeBoneXY
+01ff9008: ldp      w2, w1, [sp, #8]
+01ff900c: mov      x0, x19
+01ff9010: bl       #0x1ff9d00 ; CenturyGame.GameFramework.AvatarRig$$UpdateBones
+01ff9014: mov      w8, #1
+01ff9018: strb     w8, [x19, #0xa8]
+01ff901c: ldp      x30, x19, [sp, #0x10]
+01ff9020: add      sp, sp, #0x20
+01ff9024: ret      
+01ff9028: bl       #0x13732c0

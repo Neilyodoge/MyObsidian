@@ -1,0 +1,35 @@
+CenturyGame.GameFramework.AvatarRig$$SetSpeed
+void CenturyGame_GameFramework_AvatarRig__SetSpeed (CenturyGame_GameFramework_AvatarRig_o* __this, float speed, const MethodInfo* method);
+0x1ff7c68 .. 0x1ff7ce8
+01ff7c68: str      d8, [sp, #-0x20]!
+01ff7c6c: stp      x30, x19, [sp, #0x10]
+01ff7c70: mov      x19, x0
+01ff7c74: mov      w0, #0x6a3
+01ff7c78: mov      x1, xzr
+01ff7c7c: mov      v8.16b, v0.16b
+01ff7c80: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff7c84: tbz      w0, #0, #0x1ff7cb0
+01ff7c88: mov      w0, #0x6a3
+01ff7c8c: mov      x1, xzr
+01ff7c90: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff7c94: cbz      x0, #0x1ff7ce4
+01ff7c98: mov      x1, x19
+01ff7c9c: ldp      x30, x19, [sp, #0x10]
+01ff7ca0: mov      v0.16b, v8.16b
+01ff7ca4: mov      x2, xzr
+01ff7ca8: ldr      d8, [sp], #0x20
+01ff7cac: b        #0x211634c ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_5
+01ff7cb0: ldr      x8, [x19, #0x68]
+01ff7cb4: str      s8, [x19, #0x88]
+01ff7cb8: cbz      x8, #0x1ff7cd8
+01ff7cbc: ldr      x2, [x8, #0x18]
+01ff7cc0: ldr      x0, [x8, #0x40]
+01ff7cc4: ldr      x1, [x8, #0x28]
+01ff7cc8: ldp      x30, x19, [sp, #0x10]
+01ff7ccc: mov      v0.16b, v8.16b
+01ff7cd0: ldr      d8, [sp], #0x20
+01ff7cd4: br       x2
+01ff7cd8: ldp      x30, x19, [sp, #0x10]
+01ff7cdc: ldr      d8, [sp], #0x20
+01ff7ce0: ret      
+01ff7ce4: bl       #0x13732c0

@@ -1,0 +1,128 @@
+CenturyGame.GameFramework.GameSettingData$$get_Instance
+CenturyGame_GameFramework_GameSettingData_o* CenturyGame_GameFramework_GameSettingData__get_Instance (const MethodInfo* method);
+0x2025bd8 .. 0x2025dcc
+02025bd8: str      x30, [sp, #-0x40]!
+02025bdc: stp      x24, x23, [sp, #0x10]
+02025be0: stp      x22, x21, [sp, #0x20]
+02025be4: stp      x20, x19, [sp, #0x30]
+02025be8: adrp     x19, #0x34ed000
+02025bec: ldrb     w8, [x19, #0x9b8]
+02025bf0: tbnz     w8, #0, #0x2025c5c
+02025bf4: adrp     x0, #0x3305000
+02025bf8: ldr      x0, [x0, #0xde0]
+02025bfc: bl       #0x1373024 ; 
+02025c00: adrp     x0, #0x3305000
+02025c04: ldr      x0, [x0, #0xde8]
+02025c08: bl       #0x1373024 ; 
+02025c0c: adrp     x0, #0x3305000
+02025c10: ldr      x0, [x0, #0xdf0]
+02025c14: bl       #0x1373024 ; 
+02025c18: adrp     x0, #0x32c0000
+02025c1c: ldr      x0, [x0, #0xde0]
+02025c20: bl       #0x1373024 ; 
+02025c24: adrp     x0, #0x32be000
+02025c28: ldr      x0, [x0, #0x598]
+02025c2c: bl       #0x1373024 ; 
+02025c30: adrp     x0, #0x3305000
+02025c34: ldr      x0, [x0, #0xdf8]
+02025c38: bl       #0x1373024 ; 
+02025c3c: adrp     x0, #0x3305000
+02025c40: ldr      x0, [x0, #0xe00]
+02025c44: bl       #0x1373024 ; 
+02025c48: adrp     x0, #0x3305000
+02025c4c: ldr      x0, [x0, #0xe08]
+02025c50: bl       #0x1373024 ; 
+02025c54: mov      w8, #1
+02025c58: strb     w8, [x19, #0x9b8]
+02025c5c: mov      w0, #0x650
+02025c60: mov      x1, xzr
+02025c64: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+02025c68: tbz      w0, #0, #0x2025c94
+02025c6c: mov      w0, #0x650
+02025c70: mov      x1, xzr
+02025c74: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+02025c78: cbz      x0, #0x2025dc8
+02025c7c: ldp      x20, x19, [sp, #0x30]
+02025c80: ldp      x22, x21, [sp, #0x20]
+02025c84: ldp      x24, x23, [sp, #0x10]
+02025c88: mov      x1, xzr
+02025c8c: ldr      x30, [sp], #0x40
+02025c90: b        #0x2129fc8 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_346
+02025c94: adrp     x23, #0x3305000
+02025c98: ldr      x23, [x23, #0xde8]
+02025c9c: adrp     x9, #0x32be000
+02025ca0: ldr      x8, [x23]
+02025ca4: ldr      x9, [x9, #0x598]
+02025ca8: ldr      x8, [x8, #0xb8]
+02025cac: ldr      x0, [x9]
+02025cb0: ldr      x19, [x8]
+02025cb4: ldr      w9, [x0, #0xe0]
+02025cb8: cbnz     w9, #0x2025cc0
+02025cbc: bl       #0x137319c ; 
+02025cc0: mov      x0, x19
+02025cc4: mov      x1, xzr
+02025cc8: mov      x2, xzr
+02025ccc: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+02025cd0: tbz      w0, #0, #0x2025da8
+02025cd4: adrp     x8, #0x32c0000
+02025cd8: ldr      x8, [x8, #0xde0]
+02025cdc: ldr      x0, [x8]
+02025ce0: bl       #0x2906d04 ; CenturyGame.GameFramework.ModuleBase<object>$$get_Instance
+02025ce4: adrp     x24, #0x3305000
+02025ce8: ldr      x24, [x24, #0xe00]
+02025cec: mov      x19, x0
+02025cf0: ldr      x8, [x24]
+02025cf4: ldr      w9, [x8, #0xe0]
+02025cf8: cbnz     w9, #0x2025d08
+02025cfc: mov      x0, x8
+02025d00: bl       #0x137319c ; 
+02025d04: ldr      x8, [x24]
+02025d08: ldr      x9, [x8, #0xb8]
+02025d0c: ldr      x21, [x9, #8]
+02025d10: adrp     x9, #0x3305000
+02025d14: ldr      x9, [x9, #0xe08]
+02025d18: ldr      x20, [x9]
+02025d1c: cbnz     x21, #0x2025d7c
+02025d20: ldr      w9, [x8, #0xe0]
+02025d24: cbnz     w9, #0x2025d34
+02025d28: mov      x0, x8
+02025d2c: bl       #0x137319c ; 
+02025d30: ldr      x8, [x24]
+02025d34: adrp     x9, #0x3305000
+02025d38: ldr      x8, [x8, #0xb8]
+02025d3c: ldr      x9, [x9, #0xde0]
+02025d40: ldr      x22, [x8]
+02025d44: ldr      x0, [x9]
+02025d48: bl       #0x13732b0 ; 
+02025d4c: adrp     x8, #0x3305000
+02025d50: ldr      x8, [x8, #0xdf8]
+02025d54: mov      x1, x22
+02025d58: mov      x3, xzr
+02025d5c: mov      x21, x0
+02025d60: ldr      x2, [x8]
+02025d64: bl       #0x259f784 ; System.Action<object>$$.ctor
+02025d68: ldr      x8, [x24]
+02025d6c: mov      x1, x21
+02025d70: ldr      x0, [x8, #0xb8]
+02025d74: str      x21, [x0, #8]!
+02025d78: bl       #0x1372fd0 ; 
+02025d7c: cbz      x19, #0x2025dc8
+02025d80: adrp     x8, #0x3305000
+02025d84: ldr      x8, [x8, #0xdf0]
+02025d88: mov      w4, #1
+02025d8c: mov      w5, #1
+02025d90: mov      x0, x19
+02025d94: ldr      x6, [x8]
+02025d98: mov      x1, x20
+02025d9c: mov      x2, x21
+02025da0: mov      w3, wzr
+02025da4: bl       #0x2570d60 ; CenturyGame.GameFramework.LoadModule$$LoadAsset<object>
+02025da8: ldr      x8, [x23]
+02025dac: ldp      x20, x19, [sp, #0x30]
+02025db0: ldp      x22, x21, [sp, #0x20]
+02025db4: ldp      x24, x23, [sp, #0x10]
+02025db8: ldr      x8, [x8, #0xb8]
+02025dbc: ldr      x0, [x8]
+02025dc0: ldr      x30, [sp], #0x40
+02025dc4: ret      
+02025dc8: bl       #0x13732c0 ; 

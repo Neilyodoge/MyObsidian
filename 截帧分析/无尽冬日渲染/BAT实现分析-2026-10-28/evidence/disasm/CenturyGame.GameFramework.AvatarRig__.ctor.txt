@@ -1,0 +1,44 @@
+CenturyGame.GameFramework.AvatarRig$$.ctor
+void CenturyGame_GameFramework_AvatarRig___ctor (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ffaa28 .. 0x1ffaacc
+01ffaa28: str      x30, [sp, #-0x30]!
+01ffaa2c: stp      x22, x21, [sp, #0x10]
+01ffaa30: stp      x20, x19, [sp, #0x20]
+01ffaa34: adrp     x22, #0x34ed000
+01ffaa38: adrp     x21, #0x3304000
+01ffaa3c: adrp     x20, #0x3304000
+01ffaa40: ldrb     w8, [x22, #0x7e7]
+01ffaa44: ldr      x21, [x21, #0xe38]
+01ffaa48: ldr      x20, [x20, #0xe40]
+01ffaa4c: mov      x19, x0
+01ffaa50: tbnz     w8, #0, #0x1ffaa74
+01ffaa54: adrp     x0, #0x3304000
+01ffaa58: ldr      x0, [x0, #0xe40]
+01ffaa5c: bl       #0x1373024
+01ffaa60: adrp     x0, #0x3304000
+01ffaa64: ldr      x0, [x0, #0xe38]
+01ffaa68: bl       #0x1373024
+01ffaa6c: mov      w8, #1
+01ffaa70: strb     w8, [x22, #0x7e7]
+01ffaa74: mov      w22, #1
+01ffaa78: mov      w8, #0x3f800000
+01ffaa7c: strb     w22, [x19, #0x54]
+01ffaa80: str      w8, [x19, #0x88]
+01ffaa84: ldr      x0, [x21]
+01ffaa88: bl       #0x13732b0
+01ffaa8c: ldr      x1, [x20]
+01ffaa90: mov      x20, x0
+01ffaa94: bl       #0x2614018 ; System.Collections.Generic.Dictionary<object, object>$$.ctor
+01ffaa98: mov      x0, x19
+01ffaa9c: str      x20, [x0, #0xc8]!
+01ffaaa0: mov      x1, x20
+01ffaaa4: bl       #0x1372fd0
+01ffaaa8: mov      w8, #0x101
+01ffaaac: strb     w22, [x19, #0xd0]
+01ffaab0: strh     w8, [x19, #0xd2]
+01ffaab4: mov      x0, x19
+01ffaab8: ldp      x20, x19, [sp, #0x20]
+01ffaabc: ldp      x22, x21, [sp, #0x10]
+01ffaac0: mov      x1, xzr
+01ffaac4: ldr      x30, [sp], #0x30
+01ffaac8: b        #0x306744c ; UnityEngine.MonoBehaviour$$.ctor

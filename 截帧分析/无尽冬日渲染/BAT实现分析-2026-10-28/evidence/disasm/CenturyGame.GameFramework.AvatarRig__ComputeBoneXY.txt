@@ -1,0 +1,171 @@
+CenturyGame.GameFramework.AvatarRig$$ComputeBoneXY
+void CenturyGame_GameFramework_AvatarRig__ComputeBoneXY (CenturyGame_GameFramework_AvatarRig_o* __this, float offset, int32_t* x, int32_t* y, const MethodInfo* method);
+0x1ff9a60 .. 0x1ff9d00
+01ff9a60: stp      d13, d12, [sp, #-0x60]!
+01ff9a64: stp      d11, d10, [sp, #0x10]
+01ff9a68: stp      d9, d8, [sp, #0x20]
+01ff9a6c: str      x30, [sp, #0x30]
+01ff9a70: stp      x22, x21, [sp, #0x40]
+01ff9a74: stp      x20, x19, [sp, #0x50]
+01ff9a78: mov      x20, x1
+01ff9a7c: mov      x21, x0
+01ff9a80: mov      w0, #0x6aa
+01ff9a84: mov      x1, xzr
+01ff9a88: mov      x19, x2
+01ff9a8c: mov      v8.16b, v0.16b
+01ff9a90: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff9a94: tbz      w0, #0, #0x1ff9ad8
+01ff9a98: mov      w0, #0x6aa
+01ff9a9c: mov      x1, xzr
+01ff9aa0: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff9aa4: cbz      x0, #0x1ff9cf8
+01ff9aa8: mov      x1, x21
+01ff9aac: mov      v0.16b, v8.16b
+01ff9ab0: mov      x2, x20
+01ff9ab4: mov      x3, x19
+01ff9ab8: ldp      x20, x19, [sp, #0x50]
+01ff9abc: ldp      x22, x21, [sp, #0x40]
+01ff9ac0: ldr      x30, [sp, #0x30]
+01ff9ac4: ldp      d9, d8, [sp, #0x20]
+01ff9ac8: ldp      d11, d10, [sp, #0x10]
+01ff9acc: mov      x4, xzr
+01ff9ad0: ldp      d13, d12, [sp], #0x60
+01ff9ad4: b        #0x212a2cc ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_349
+01ff9ad8: ldr      x9, [x21, #0x70]
+01ff9adc: cbz      x9, #0x1ff9cf8
+01ff9ae0: ldrh     w8, [x9, #0x28]
+01ff9ae4: cbz      w8, #0x1ff9b28
+01ff9ae8: ldr      x9, [x21, #0x20]
+01ff9aec: cbz      x9, #0x1ff9cf8
+01ff9af0: ldr      x9, [x9, #0x40]
+01ff9af4: cbz      x9, #0x1ff9cf8
+01ff9af8: ldr      w10, [x9, #0x18]
+01ff9afc: sub      w8, w8, #1
+01ff9b00: cmp      w8, w10
+01ff9b04: b.hs     #0x1ff9cfc
+01ff9b08: sxtw     x8, w8
+01ff9b0c: mov      w10, #0xc
+01ff9b10: madd     x9, x8, x10, x9
+01ff9b14: ldr      s0, [x21, #0x80]
+01ff9b18: ldr      s1, [x9, #0x20]
+01ff9b1c: add      x8, x9, #0x24
+01ff9b20: add      x9, x9, #0x28
+01ff9b24: b        #0x1ff9b38
+01ff9b28: ldr      s0, [x21, #0x80]
+01ff9b2c: ldr      s1, [x9, #0x1c]
+01ff9b30: add      x8, x9, #0x20
+01ff9b34: add      x9, x9, #0x24
+01ff9b38: scvtf    s0, s0
+01ff9b3c: fmul     s10, s1, s0
+01ff9b40: adrp     x22, #0x34e8000
+01ff9b44: ldr      s11, [x8]
+01ff9b48: ldr      s13, [x9]
+01ff9b4c: ldrb     w8, [x22, #0x85e]
+01ff9b50: ldr      s12, [x21, #0x84]
+01ff9b54: fmov     s9, #-0.50000000
+01ff9b58: cbnz     w8, #0x1ff9b70
+01ff9b5c: adrp     x0, #0x32be000
+01ff9b60: ldr      x0, [x0, #0x958]
+01ff9b64: bl       #0x1373024
+01ff9b68: mov      w8, #1
+01ff9b6c: strb     w8, [x22, #0x85e]
+01ff9b70: adrp     x21, #0x32be000
+01ff9b74: ldr      x21, [x21, #0x958]
+01ff9b78: fmul     s8, s13, s8
+01ff9b7c: fadd     s13, s10, s9
+01ff9b80: ldr      x0, [x21]
+01ff9b84: ldr      w8, [x0, #0xe0]
+01ff9b88: cbnz     w8, #0x1ff9b90
+01ff9b8c: bl       #0x137319c
+01ff9b90: fadd     s10, s11, s8
+01ff9b94: fcvt     d8, s13
+01ff9b98: add      x0, sp, #0x38
+01ff9b9c: mov      v0.16b, v8.16b
+01ff9ba0: scvtf    s11, s12
+01ff9ba4: bl       #0x3132340
+01ff9ba8: fcmp     s13, #0.0
+01ff9bac: b.ge     #0x1ff9bc8
+01ff9bb0: fmov     d1, #-0.50000000
+01ff9bb4: fcmp     d0, d1
+01ff9bb8: b.ne     #0x1ff9bf0
+01ff9bbc: ldr      d0, [sp, #0x38]
+01ff9bc0: fmov     d1, #-1.00000000
+01ff9bc4: b        #0x1ff9bdc
+01ff9bc8: fmov     d1, #0.50000000
+01ff9bcc: fcmp     d0, d1
+01ff9bd0: b.ne     #0x1ff9bfc
+01ff9bd4: ldr      d0, [sp, #0x38]
+01ff9bd8: fmov     d1, #1.00000000
+01ff9bdc: fcvtzs   x8, d0
+01ff9be0: fadd     d1, d0, d1
+01ff9be4: tst      x8, #1
+01ff9be8: fcsel    d0, d0, d1, eq
+01ff9bec: b        #0x1ff9c04
+01ff9bf0: fadd     d0, d8, d1
+01ff9bf4: frintp   d0, d0
+01ff9bf8: b        #0x1ff9c04
+01ff9bfc: fadd     d0, d8, d1
+01ff9c00: frintm   d0, d0
+01ff9c04: mov      x8, #0x7ff0000000000000
+01ff9c08: fmov     d1, x8
+01ff9c0c: fcvtzs   w9, d0
+01ff9c10: fcmp     d0, d1
+01ff9c14: mov      w8, #-0xffffffff80000000
+01ff9c18: csel     w8, w8, w9, eq
+01ff9c1c: str      w8, [x20]
+01ff9c20: ldrb     w8, [x22, #0x85e]
+01ff9c24: fmul     s8, s10, s11
+01ff9c28: cbnz     w8, #0x1ff9c40
+01ff9c2c: adrp     x0, #0x32be000
+01ff9c30: ldr      x0, [x0, #0x958]
+01ff9c34: bl       #0x1373024
+01ff9c38: mov      w8, #1
+01ff9c3c: strb     w8, [x22, #0x85e]
+01ff9c40: ldr      x0, [x21]
+01ff9c44: fadd     s9, s8, s9
+01ff9c48: ldr      w8, [x0, #0xe0]
+01ff9c4c: cbnz     w8, #0x1ff9c54
+01ff9c50: bl       #0x137319c
+01ff9c54: fcvt     d8, s9
+01ff9c58: add      x0, sp, #0x38
+01ff9c5c: mov      v0.16b, v8.16b
+01ff9c60: bl       #0x3132340
+01ff9c64: fcmp     s9, #0.0
+01ff9c68: b.ge     #0x1ff9c84
+01ff9c6c: fmov     d1, #-0.50000000
+01ff9c70: fcmp     d0, d1
+01ff9c74: b.ne     #0x1ff9cac
+01ff9c78: ldr      d0, [sp, #0x38]
+01ff9c7c: fmov     d1, #-1.00000000
+01ff9c80: b        #0x1ff9c98
+01ff9c84: fmov     d1, #0.50000000
+01ff9c88: fcmp     d0, d1
+01ff9c8c: b.ne     #0x1ff9cb8
+01ff9c90: ldr      d0, [sp, #0x38]
+01ff9c94: fmov     d1, #1.00000000
+01ff9c98: fcvtzs   x8, d0
+01ff9c9c: fadd     d1, d0, d1
+01ff9ca0: tst      x8, #1
+01ff9ca4: fcsel    d0, d0, d1, eq
+01ff9ca8: b        #0x1ff9cc0
+01ff9cac: fadd     d0, d8, d1
+01ff9cb0: frintp   d0, d0
+01ff9cb4: b        #0x1ff9cc0
+01ff9cb8: fadd     d0, d8, d1
+01ff9cbc: frintm   d0, d0
+01ff9cc0: mov      x8, #0x7ff0000000000000
+01ff9cc4: fmov     d1, x8
+01ff9cc8: fcvtzs   w9, d0
+01ff9ccc: fcmp     d0, d1
+01ff9cd0: mov      w8, #-0xffffffff80000000
+01ff9cd4: csel     w8, w8, w9, eq
+01ff9cd8: str      w8, [x19]
+01ff9cdc: ldp      x20, x19, [sp, #0x50]
+01ff9ce0: ldp      x22, x21, [sp, #0x40]
+01ff9ce4: ldr      x30, [sp, #0x30]
+01ff9ce8: ldp      d9, d8, [sp, #0x20]
+01ff9cec: ldp      d11, d10, [sp, #0x10]
+01ff9cf0: ldp      d13, d12, [sp], #0x60
+01ff9cf4: ret      
+01ff9cf8: bl       #0x13732c0
+01ff9cfc: bl       #0x13732c8

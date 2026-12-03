@@ -1,0 +1,6 @@
+CenturyGame.GameFramework.AvatarRig$$set_UseJobSystem
+void CenturyGame_GameFramework_AvatarRig__set_UseJobSystem (CenturyGame_GameFramework_AvatarRig_o* __this, bool value, const MethodInfo* method);
+0x1ff85b4 .. 0x1ff85c0
+01ff85b4: and      w8, w1, #1
+01ff85b8: strb     w8, [x0, #0xd1]
+01ff85bc: ret      

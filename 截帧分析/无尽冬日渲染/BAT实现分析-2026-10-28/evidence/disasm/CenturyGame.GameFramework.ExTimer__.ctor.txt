@@ -1,0 +1,81 @@
+CenturyGame.GameFramework.ExTimer$$.ctor
+void CenturyGame_GameFramework_ExTimer___ctor (CenturyGame_GameFramework_ExTimer_o* __this, const MethodInfo* method);
+0x201b26c .. 0x201b3a4
+0201b26c: str      x30, [sp, #-0x50]!
+0201b270: stp      x26, x25, [sp, #0x10]
+0201b274: stp      x24, x23, [sp, #0x20]
+0201b278: stp      x22, x21, [sp, #0x30]
+0201b27c: stp      x20, x19, [sp, #0x40]
+0201b280: adrp     x25, #0x34ed000
+0201b284: adrp     x26, #0x3305000
+0201b288: adrp     x20, #0x3305000
+0201b28c: adrp     x23, #0x3305000
+0201b290: adrp     x24, #0x3305000
+0201b294: adrp     x22, #0x3305000
+0201b298: adrp     x21, #0x3305000
+0201b29c: ldr      x26, [x26, #0xaa8]
+0201b2a0: ldrb     w8, [x25, #0x92a]
+0201b2a4: ldr      x20, [x20, #0xab0]
+0201b2a8: ldr      x23, [x23, #0xab8]
+0201b2ac: ldr      x24, [x24, #0xac0]
+0201b2b0: ldr      x22, [x22, #0xac8]
+0201b2b4: ldr      x21, [x21, #0xad0]
+0201b2b8: mov      x19, x0
+0201b2bc: tbnz     w8, #0, #0x201b310
+0201b2c0: adrp     x0, #0x3305000
+0201b2c4: ldr      x0, [x0, #0xaa8]
+0201b2c8: bl       #0x1373024
+0201b2cc: adrp     x0, #0x3305000
+0201b2d0: ldr      x0, [x0, #0xab8]
+0201b2d4: bl       #0x1373024
+0201b2d8: adrp     x0, #0x3305000
+0201b2dc: ldr      x0, [x0, #0xad0]
+0201b2e0: bl       #0x1373024
+0201b2e4: adrp     x0, #0x3305000
+0201b2e8: ldr      x0, [x0, #0xac0]
+0201b2ec: bl       #0x1373024
+0201b2f0: adrp     x0, #0x3305000
+0201b2f4: ldr      x0, [x0, #0xac8]
+0201b2f8: bl       #0x1373024
+0201b2fc: adrp     x0, #0x3305000
+0201b300: ldr      x0, [x0, #0xab0]
+0201b304: bl       #0x1373024
+0201b308: mov      w8, #1
+0201b30c: strb     w8, [x25, #0x92a]
+0201b310: ldr      x0, [x26]
+0201b314: bl       #0x13732b0
+0201b318: ldr      x1, [x20]
+0201b31c: mov      x20, x0
+0201b320: bl       #0x201b3a4 ; CenturyGame.GameFramework.CoTimerManager$$.ctor
+0201b324: mov      x0, x19
+0201b328: str      x20, [x0, #0x20]!
+0201b32c: mov      x1, x20
+0201b330: bl       #0x1372fd0
+0201b334: ldr      x0, [x23]
+0201b338: bl       #0x13732b0
+0201b33c: ldr      x1, [x24]
+0201b340: mov      x2, xzr
+0201b344: mov      x20, x0
+0201b348: bl       #0x201bf84 ; CenturyGame.GameFramework.FrameTimerManager$$.ctor
+0201b34c: mov      x0, x19
+0201b350: str      x20, [x0, #0x28]!
+0201b354: mov      x1, x20
+0201b358: bl       #0x1372fd0
+0201b35c: ldr      x0, [x23]
+0201b360: bl       #0x13732b0
+0201b364: ldr      x1, [x22]
+0201b368: mov      x2, xzr
+0201b36c: mov      x20, x0
+0201b370: bl       #0x201bf84 ; CenturyGame.GameFramework.FrameTimerManager$$.ctor
+0201b374: mov      x0, x19
+0201b378: str      x20, [x0, #0x30]!
+0201b37c: mov      x1, x20
+0201b380: bl       #0x1372fd0
+0201b384: ldr      x1, [x21]
+0201b388: mov      x0, x19
+0201b38c: ldp      x20, x19, [sp, #0x40]
+0201b390: ldp      x22, x21, [sp, #0x30]
+0201b394: ldp      x24, x23, [sp, #0x20]
+0201b398: ldp      x26, x25, [sp, #0x10]
+0201b39c: ldr      x30, [sp], #0x50
+0201b3a0: b        #0x290744c ; CenturyGame.GameFramework.MonoSingleton<object>$$.ctor

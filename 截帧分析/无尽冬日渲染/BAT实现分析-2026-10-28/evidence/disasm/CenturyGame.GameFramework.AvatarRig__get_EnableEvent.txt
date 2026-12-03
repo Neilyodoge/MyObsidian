@@ -1,0 +1,5 @@
+CenturyGame.GameFramework.AvatarRig$$get_EnableEvent
+bool CenturyGame_GameFramework_AvatarRig__get_EnableEvent (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff85c0 .. 0x1ff85c8
+01ff85c0: ldrb     w0, [x0, #0xd2]
+01ff85c4: ret      

@@ -1,0 +1,88 @@
+CenturyGame.GameFramework.AvatarRig$$Play
+bool CenturyGame_GameFramework_AvatarRig__Play (CenturyGame_GameFramework_AvatarRig_o* __this, System_String_o* animName, float ratio, const MethodInfo* method);
+0x1ff64c0 .. 0x1ff6614
+01ff64c0: str      d8, [sp, #-0x30]!
+01ff64c4: stp      x30, x21, [sp, #0x10]
+01ff64c8: stp      x20, x19, [sp, #0x20]
+01ff64cc: adrp     x21, #0x34ed000
+01ff64d0: ldrb     w8, [x21, #0x7db]
+01ff64d4: mov      v8.16b, v0.16b
+01ff64d8: mov      x20, x1
+01ff64dc: mov      x19, x0
+01ff64e0: tbnz     w8, #0, #0x1ff64f8
+01ff64e4: adrp     x0, #0x32be000
+01ff64e8: ldr      x0, [x0, #0x598]
+01ff64ec: bl       #0x1373024
+01ff64f0: mov      w8, #1
+01ff64f4: strb     w8, [x21, #0x7db]
+01ff64f8: mov      w0, #0x6a4
+01ff64fc: mov      x1, xzr
+01ff6500: str      xzr, [sp, #8]
+01ff6504: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff6508: tbz      w0, #0, #0x1ff6534
+01ff650c: mov      w0, #0x6a4
+01ff6510: mov      x1, xzr
+01ff6514: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff6518: cbz      x0, #0x1ff6610
+01ff651c: mov      x1, x19
+01ff6520: mov      x2, x20
+01ff6524: mov      v0.16b, v8.16b
+01ff6528: mov      x3, xzr
+01ff652c: bl       #0x212b424 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_366
+01ff6530: b        #0x1ff65fc
+01ff6534: adrp     x8, #0x32be000
+01ff6538: ldr      x8, [x8, #0x598]
+01ff653c: ldr      x21, [x19, #0x20]
+01ff6540: ldr      x0, [x8]
+01ff6544: ldr      w8, [x0, #0xe0]
+01ff6548: cbnz     w8, #0x1ff6550
+01ff654c: bl       #0x137319c
+01ff6550: mov      x0, x21
+01ff6554: mov      x1, xzr
+01ff6558: mov      x2, xzr
+01ff655c: bl       #0x3066864 ; UnityEngine.Object$$op_Equality
+01ff6560: tbnz     w0, #0, #0x1ff65f8
+01ff6564: ldr      x0, [x19, #0x20]
+01ff6568: cbz      x0, #0x1ff6610
+01ff656c: add      x2, sp, #8
+01ff6570: mov      x1, x20
+01ff6574: bl       #0x1ff985c ; CenturyGame.GameFramework.AvatarRigConfig$$FindClipConfig
+01ff6578: tbz      w0, #0, #0x1ff65f8
+01ff657c: ldr      x1, [sp, #8]
+01ff6580: mov      x21, x19
+01ff6584: str      x1, [x21, #0x70]!
+01ff6588: mov      x0, x21
+01ff658c: bl       #0x1372fd0
+01ff6590: mov      w8, #1
+01ff6594: strb     w8, [x21, #0x24]
+01ff6598: ldr      x8, [sp, #8]
+01ff659c: cbz      x8, #0x1ff6610
+01ff65a0: ldr      s0, [x8, #0x18]
+01ff65a4: ldr      x8, [x19, #0x70]
+01ff65a8: str      wzr, [x19, #0x90]
+01ff65ac: str      wzr, [x19, #0xc0]
+01ff65b0: fmul     s0, s0, s8
+01ff65b4: str      s0, [x19, #0x8c]
+01ff65b8: strb     wzr, [x19, #0xd4]
+01ff65bc: cbz      x8, #0x1ff6610
+01ff65c0: ldr      s0, [x8, #0x1c]
+01ff65c4: ldr      x8, [x19, #0x58]
+01ff65c8: str      s0, [x19, #0xa0]
+01ff65cc: cbz      x8, #0x1ff65e8
+01ff65d0: ldr      x9, [x8, #0x18]
+01ff65d4: ldr      x0, [x8, #0x40]
+01ff65d8: ldr      x2, [x8, #0x28]
+01ff65dc: mov      x1, x20
+01ff65e0: mov      v0.16b, v8.16b
+01ff65e4: blr      x9
+01ff65e8: mov      x0, x19
+01ff65ec: bl       #0x1ff96cc ; CenturyGame.GameFramework.AvatarRig$$UpdateAnimation
+01ff65f0: mov      w0, #1
+01ff65f4: b        #0x1ff65fc
+01ff65f8: mov      w0, wzr
+01ff65fc: ldp      x20, x19, [sp, #0x20]
+01ff6600: ldp      x30, x21, [sp, #0x10]
+01ff6604: and      w0, w0, #1
+01ff6608: ldr      d8, [sp], #0x30
+01ff660c: ret      
+01ff6610: bl       #0x13732c0

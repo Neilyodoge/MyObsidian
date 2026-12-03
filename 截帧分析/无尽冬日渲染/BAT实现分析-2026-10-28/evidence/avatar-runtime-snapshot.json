@@ -1,0 +1,766 @@
+{
+  "pid": "2401",
+  "updater": "0x75d5cd007780",
+  "globalEnableJobs": true,
+  "targetCount": 2,
+  "targets": [
+    {
+      "address": "0x75d5c5c02f00",
+      "type": "AvatarRig",
+      "textureSize": [
+        48,
+        436
+      ],
+      "currentClip": "idle2",
+      "config": "0x75d5c5cd9360",
+      "bindName": "",
+      "defaultAnim": "idle",
+      "shaderOffset": [
+        0.010416666977107525,
+        0.0011467889416962862,
+        0.010416666977107525,
+        0.4126145839691162
+      ],
+      "speed": 1.0,
+      "time": 2.349998950958252,
+      "playing": true,
+      "visible": true,
+      "useJob": true,
+      "bones": 0
+    },
+    {
+      "address": "0x75d5ccd81a00",
+      "type": "AvatarRig",
+      "textureSize": [
+        6,
+        314
+      ],
+      "currentClip": "idle",
+      "config": "0x75d5c72ae600",
+      "bindName": "3d_boss_ice_turtle",
+      "defaultAnim": "idle",
+      "shaderOffset": [
+        0.004273504484444857,
+        0.0015873016091063619,
+        0.004273504484444857,
+        0.4180051386356354
+      ],
+      "speed": 1.0,
+      "time": 0.38374292850494385,
+      "playing": true,
+      "visible": true,
+      "useJob": true,
+      "bones": 2
+    }
+  ],
+  "configs": [
+    {
+      "address": "0x75d5c5cd9360",
+      "type": "AvatarRigConfig",
+      "texture": "0x75d5c74dede0",
+      "clips": [
+        {
+          "name": "idle",
+          "duration": 2.3333334922790527,
+          "xOffset": 0.010416666977107525,
+          "yOffset": 0.0034403668250888586,
+          "yLength": 0.12844036519527435,
+          "bind": 0,
+          "loop": true,
+          "autoPlayNext": true
+        },
+        {
+          "name": "attack",
+          "duration": 1.4666666984558105,
+          "xOffset": 0.010416666977107525,
+          "yOffset": 0.13417430222034454,
+          "yLength": 0.08027522265911102,
+          "bind": 0,
+          "loop": true,
+          "autoPlayNext": true
+        },
+        {
+          "name": "die",
+          "duration": 1.1666667461395264,
+          "xOffset": 0.010416666977107525,
+          "yOffset": 0.2167431116104126,
+          "yLength": 0.06422018259763718,
+          "bind": 0,
+          "loop": false,
+          "autoPlayNext": true
+        },
+        {
+          "name": "idle2",
+          "duration": 13.000000953674316,
+          "xOffset": 0.010416666977107525,
+          "yOffset": 0.283256858587265,
+          "yLength": 0.7155963182449341,
+          "bind": 0,
+          "loop": true,
+          "autoPlayNext": true
+        }
+      ],
+      "bones": [
+        "Bip001 Head",
+        "Bip001 L Calf",
+        "Bip001 L Foot",
+        "Bip001 L Forearm",
+        "Bip001 L Hand",
+        "Bip001 L Thigh",
+        "Bip001 L UpperArm",
+        "Bip001 Pelvis",
+        "Bip001 R Calf",
+        "Bip001 R Foot",
+        "Bip001 R Forearm",
+        "Bip001 R Hand",
+        "Bip001 R Thigh",
+        "Bip001 R UpperArm",
+        "Bip001 Spine",
+        "Bip001 Spine1"
+      ],
+      "bindPoses": [],
+      "boneClipOffsets": [],
+      "transitions": []
+    },
+    {
+      "address": "0x75d5c72ae600",
+      "type": "AvatarRigConfig",
+      "texture": "0x75d5c731e800",
+      "clips": [
+        {
+          "name": "attack",
+          "duration": 1.933333396911621,
+          "xOffset": 0.004273504484444857,
+          "yOffset": 0.004761904943734407,
+          "yLength": 0.14603175222873688,
+          "bind": 1,
+          "loop": true,
+          "autoPlayNext": true
+        },
+        {
+          "name": "die",
+          "duration": 3.066666841506958,
+          "xOffset": 0.004273504484444857,
+          "yOffset": 0.15396825969219208,
+          "yLength": 0.23174603283405304,
+          "bind": 2,
+          "loop": false,
+          "autoPlayNext": false
+        },
+        {
+          "name": "idle",
+          "duration": 8.033333778381348,
+          "xOffset": 0.004273504484444857,
+          "yOffset": 0.3888888955116272,
+          "yLength": 0.6095238327980042,
+          "bind": 3,
+          "loop": true,
+          "autoPlayNext": true
+        }
+      ],
+      "bones": [
+        "Bn_bone20",
+        "bone_root"
+      ],
+      "bindPoses": [
+        {
+          "name": "3d_boss_ice_turtle",
+          "offset": [
+            0.004273504484444857,
+            0.0015873016091063619
+          ]
+        }
+      ],
+      "boneClipOffsets": [
+        [
+          0.0833333358168602,
+          0.0015923567116260529,
+          0.14649681746959686
+        ],
+        [
+          0.0833333358168602,
+          0.15127389132976532,
+          0.23248407244682312
+        ],
+        [
+          0.0833333358168602,
+          0.38694268465042114,
+          0.6114649772644043
+        ]
+      ],
+      "transitions": []
+    }
+  ],
+  "patchChecks": [
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingDataJob$$FillItem",
+      "patchIndex": 22234,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingDataJob$$PreDraw",
+      "patchIndex": 22236,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingData$$Draw",
+      "patchIndex": 22232,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingData$$FillItem",
+      "patchIndex": 22230,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$AddToBatch",
+      "patchIndex": 22239,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$ApplyAnimation",
+      "patchIndex": 5943,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$Dispose",
+      "patchIndex": 5930,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$GetAnimationTime",
+      "patchIndex": 5939,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_Angle",
+      "patchIndex": 5971,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_Direction",
+      "patchIndex": 5967,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_localPosition",
+      "patchIndex": 5959,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_localScale",
+      "patchIndex": 5963,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$get_Speed",
+      "patchIndex": 5975,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$MoveLocal",
+      "patchIndex": 5945,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$Play",
+      "patchIndex": 5942,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$SetLocalPosition",
+      "patchIndex": 5934,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$SetLocalScale",
+      "patchIndex": 5936,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_Angle",
+      "patchIndex": 5973,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_Direction",
+      "patchIndex": 5969,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_localPosition",
+      "patchIndex": 5961,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_localScale",
+      "patchIndex": 5965,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$set_Speed",
+      "patchIndex": 5977,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$StopMove",
+      "patchIndex": 5950,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarInstancingObject$$UpdateData",
+      "patchIndex": 22240,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$AddTarget",
+      "patchIndex": 22188,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Complete",
+      "patchIndex": 22189,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Dispose",
+      "patchIndex": 22202,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$get_Count",
+      "patchIndex": 22194,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Init",
+      "patchIndex": 22187,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$RemoveTarget",
+      "patchIndex": 22193,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigBoneGroup$$Update",
+      "patchIndex": 22203,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$FindBoneIndex",
+      "patchIndex": 22183,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$FindClipConfig",
+      "patchIndex": 566,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$FindNextAnimation",
+      "patchIndex": 22198,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$GetBindPoses",
+      "patchIndex": 22182,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigConfig$$OnValidate",
+      "patchIndex": 22241,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$AddTarget",
+      "patchIndex": 22185,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$AddTargetBone",
+      "patchIndex": 22186,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$get_CoTime",
+      "patchIndex": 22225,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$OnCoTimer",
+      "patchIndex": 22226,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$RemoveTarget",
+      "patchIndex": 22191,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$RemoveTargetBone",
+      "patchIndex": 22192,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$Update",
+      "patchIndex": 22222,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$UpdateAvatar",
+      "patchIndex": 22223,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRigUpdater$$UpdateBones",
+      "patchIndex": 22224,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$AddEvent",
+      "patchIndex": 565,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$ApplyOffset",
+      "patchIndex": 22181,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$Awake",
+      "patchIndex": 22179,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$CheckBlock",
+      "patchIndex": 1704,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$ClearEvent",
+      "patchIndex": 4039,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$ComputeBoneXY",
+      "patchIndex": 1706,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$FindClip",
+      "patchIndex": 5880,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$ForcePose",
+      "patchIndex": 5882,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_BoneOffsets",
+      "patchIndex": 22178,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_ControllerVisible",
+      "patchIndex": 22195,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_CurrentAnimName",
+      "patchIndex": 570,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_currentClipDuration",
+      "patchIndex": 572,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$get_normalizedTime",
+      "patchIndex": 571,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$HasEvent",
+      "patchIndex": 22200,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$InvokeEvents",
+      "patchIndex": 1712,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$OnDisable",
+      "patchIndex": 22190,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$OnEnable",
+      "patchIndex": 22184,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$OnUpdate",
+      "patchIndex": 22197,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$Play",
+      "patchIndex": 1700,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$PlayImmediate",
+      "patchIndex": 5881,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$RefreshBoneTransform",
+      "patchIndex": 1709,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$RemoveEvent",
+      "patchIndex": 575,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetBlockFloatValue",
+      "patchIndex": 22201,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetBlockVectorValue",
+      "patchIndex": 1703,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetCurrentRatio",
+      "patchIndex": 22199,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetFrameByTime",
+      "patchIndex": 6549,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetPause",
+      "patchIndex": 6545,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$SetSpeed",
+      "patchIndex": 1699,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$set_ControllerVisible",
+      "patchIndex": 22196,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateAnimation",
+      "patchIndex": 1702,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateBone",
+      "patchIndex": 1705,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateBones",
+      "patchIndex": 1708,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.AvatarRig$$UpdateEvent",
+      "patchIndex": 1710,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingDataJob$$Clear",
+      "patchIndex": 22470,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingDataJob$$Dispose",
+      "patchIndex": 22469,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingDataJob$$Draw",
+      "patchIndex": 22471,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingDataJob$$FillItem",
+      "patchIndex": 22235,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingDataJob$$PreDraw",
+      "patchIndex": 22237,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingData$$Clear",
+      "patchIndex": 22238,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingData$$Dispose",
+      "patchIndex": 22466,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingData$$Draw",
+      "patchIndex": 22233,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingData$$FillItem",
+      "patchIndex": 22231,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingData$$Init",
+      "patchIndex": 22467,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingData$$PreDraw",
+      "patchIndex": 22468,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingManager$$Clear",
+      "patchIndex": 22473,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingManager$$FindBatch",
+      "patchIndex": 5931,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingManager$$LateUpdate",
+      "patchIndex": 22474,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingManager$$OnDestroy",
+      "patchIndex": 22472,
+      "patched": false,
+      "wrapper": "0x0"
+    },
+    {
+      "method": "CenturyGame.GameFramework.InstancingObject$$UpdateData",
+      "patchIndex": 5952,
+      "patched": false,
+      "wrapper": "0x0"
+    }
+  ],
+  "pagesRead": 46,
+  "shaderProperties": {
+    "offset": "_Offset",
+    "frame": "_Frame",
+    "time": "_Time"
+  }
+}

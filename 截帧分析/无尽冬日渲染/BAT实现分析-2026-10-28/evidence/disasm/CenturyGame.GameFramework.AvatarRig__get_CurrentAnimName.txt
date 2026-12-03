@@ -1,0 +1,38 @@
+CenturyGame.GameFramework.AvatarRig$$get_CurrentAnimName
+System_String_o* CenturyGame_GameFramework_AvatarRig__get_CurrentAnimName (CenturyGame_GameFramework_AvatarRig_o* __this, const MethodInfo* method);
+0x1ff8674 .. 0x1ff8700
+01ff8674: str      x30, [sp, #-0x20]!
+01ff8678: stp      x20, x19, [sp, #0x10]
+01ff867c: adrp     x20, #0x34ed000
+01ff8680: ldrb     w8, [x20, #0x7d7]
+01ff8684: mov      x19, x0
+01ff8688: tbnz     w8, #0, #0x1ff86a0
+01ff868c: adrp     x0, #0x32be000
+01ff8690: ldr      x0, [x0, #0x300]
+01ff8694: bl       #0x1373024
+01ff8698: mov      w8, #1
+01ff869c: strb     w8, [x20, #0x7d7]
+01ff86a0: mov      w0, #0x23a
+01ff86a4: mov      x1, xzr
+01ff86a8: bl       #0x2182e98 ; IFix.WrappersManagerImpl$$IsPatched
+01ff86ac: tbz      w0, #0, #0x1ff86d4
+01ff86b0: mov      w0, #0x23a
+01ff86b4: mov      x1, xzr
+01ff86b8: bl       #0x2182e1c ; IFix.WrappersManagerImpl$$GetPatch
+01ff86bc: cbz      x0, #0x1ff86fc
+01ff86c0: mov      x1, x19
+01ff86c4: ldp      x20, x19, [sp, #0x10]
+01ff86c8: mov      x2, xzr
+01ff86cc: ldr      x30, [sp], #0x20
+01ff86d0: b        #0x21160e8 ; IFix.ILFixDynamicMethodWrapper$$__Gen_Wrap_2
+01ff86d4: ldr      x8, [x19, #0x70]
+01ff86d8: cbz      x8, #0x1ff86e4
+01ff86dc: ldr      x0, [x8, #0x10]
+01ff86e0: b        #0x1ff86f0
+01ff86e4: adrp     x8, #0x32be000
+01ff86e8: ldr      x8, [x8, #0x300]
+01ff86ec: ldr      x0, [x8]
+01ff86f0: ldp      x20, x19, [sp, #0x10]
+01ff86f4: ldr      x30, [sp], #0x20
+01ff86f8: ret      
+01ff86fc: bl       #0x13732c0

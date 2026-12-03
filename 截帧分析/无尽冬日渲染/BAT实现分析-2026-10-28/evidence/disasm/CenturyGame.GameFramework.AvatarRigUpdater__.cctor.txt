@@ -1,0 +1,22 @@
+CenturyGame.GameFramework.AvatarRigUpdater$$.cctor
+void CenturyGame_GameFramework_AvatarRigUpdater___cctor (const MethodInfo* method);
+0x1ffe704 .. 0x1ffe750
+01ffe704: str      x30, [sp, #-0x20]!
+01ffe708: stp      x20, x19, [sp, #0x10]
+01ffe70c: adrp     x19, #0x34ed000
+01ffe710: adrp     x20, #0x3304000
+01ffe714: ldrb     w8, [x19, #0x809]
+01ffe718: ldr      x20, [x20, #0xdd8]
+01ffe71c: tbnz     w8, #0, #0x1ffe734
+01ffe720: adrp     x0, #0x3304000
+01ffe724: ldr      x0, [x0, #0xdd8]
+01ffe728: bl       #0x1373024
+01ffe72c: mov      w8, #1
+01ffe730: strb     w8, [x19, #0x809]
+01ffe734: ldr      x8, [x20]
+01ffe738: ldp      x20, x19, [sp, #0x10]
+01ffe73c: mov      w9, #1
+01ffe740: ldr      x8, [x8, #0xb8]
+01ffe744: strb     w9, [x8]
+01ffe748: ldr      x30, [sp], #0x20
+01ffe74c: ret      

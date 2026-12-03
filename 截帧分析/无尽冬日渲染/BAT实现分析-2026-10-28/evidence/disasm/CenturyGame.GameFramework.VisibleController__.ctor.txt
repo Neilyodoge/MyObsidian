@@ -1,0 +1,44 @@
+CenturyGame.GameFramework.VisibleController$$.ctor
+void CenturyGame_GameFramework_VisibleController___ctor (CenturyGame_GameFramework_VisibleController_o* __this, const MethodInfo* method);
+0x2026c10 .. 0x2026cb4
+02026c10: stp      x30, x21, [sp, #-0x20]!
+02026c14: stp      x20, x19, [sp, #0x10]
+02026c18: adrp     x20, #0x34ed000
+02026c1c: adrp     x21, #0x3305000
+02026c20: ldrb     w8, [x20, #0x98c]
+02026c24: ldr      x21, [x21, #0xe78]
+02026c28: mov      x19, x0
+02026c2c: tbnz     w8, #0, #0x2026c44
+02026c30: adrp     x0, #0x3305000
+02026c34: ldr      x0, [x0, #0xe78]
+02026c38: bl       #0x1373024
+02026c3c: mov      w8, #1
+02026c40: strb     w8, [x20, #0x98c]
+02026c44: ldr      x20, [x21]
+02026c48: ldr      x8, [x20, #0x38]
+02026c4c: cbnz     x8, #0x2026c5c
+02026c50: mov      x0, x20
+02026c54: bl       #0x13df6d4
+02026c58: ldr      x8, [x20, #0x38]
+02026c5c: ldr      x0, [x8, #0x10]
+02026c60: ldrb     w8, [x0, #0x135]
+02026c64: tbnz     w8, #0, #0x2026c6c
+02026c68: bl       #0x13df678
+02026c6c: ldr      w8, [x0, #0xe0]
+02026c70: cbnz     w8, #0x2026c78
+02026c74: bl       #0x137319c
+02026c78: ldr      x8, [x20, #0x38]
+02026c7c: ldr      x0, [x8, #0x10]
+02026c80: ldrb     w8, [x0, #0x135]
+02026c84: tbnz     w8, #0, #0x2026c8c
+02026c88: bl       #0x13df678
+02026c8c: ldr      x8, [x0, #0xb8]
+02026c90: mov      x0, x19
+02026c94: ldr      x1, [x8]
+02026c98: str      x1, [x0, #0x20]!
+02026c9c: bl       #0x1372fd0
+02026ca0: mov      x0, x19
+02026ca4: ldp      x20, x19, [sp, #0x10]
+02026ca8: mov      x1, xzr
+02026cac: ldp      x30, x21, [sp], #0x20
+02026cb0: b        #0x306744c ; UnityEngine.MonoBehaviour$$.ctor
